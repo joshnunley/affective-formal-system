@@ -7,6 +7,8 @@ desires, further perceptions, and acts. A small simulation runs two such people 
 Everything here is under development. Nothing has been tested against data. What the simulation shows
 follows from how each person's network is written.
 
+This is version 1, tagged `v1`. Extensions go into a later version, and version 1 stays as it is.
+
 ## Files
 
 | File | Contents |
