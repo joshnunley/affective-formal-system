@@ -35,9 +35,12 @@ COUNTS
 HOW ACTS ARE PERCEIVED
     giving, taking          through seeing and through feeling
     copulating              through feeling
-    speaking                through hearing, as the act; and through narrative, as what is told. What a person
-                            tells when they speak of a thing is what is so for them about it: that their body
-                            needs it, when it does, and each desire of theirs that concerns it.
+    speaking                through hearing, as the act; and through narrative, as what is told
+    showing                 through seeing, as the act; and through feeling, as what is shown
+                            An implication can end in telling or showing a particular clause, which may not be
+                            so for the person. Speaking of a thing or showing it, with no such clause, carries
+                            what is so for the person about the thing: that their body needs it, when it does,
+                            and each desire of theirs that concerns it.
     everything else         through seeing
 
 THINGS OUTSIDE THE SIX (first draft of the extension to what is not a basic need)
@@ -61,7 +64,8 @@ import random
 from collections import Counter, defaultdict
 from typing import Dict, List
 
-from conditionals import (Body, Clause, Did, Person, Rule, PROPERTY, SENSES, THING_OF, act_text, run, sensed_text)
+from conditionals import (Body, Clause, Did, Person, Rule, PROPERTY, SENSES, THING_OF, SHOWN_THROUGH, TOLD_THROUGH,
+                          _own, act_text, run, sensed_text, to_other)
 
 NEED_OF = {t: n for n, t in THING_OF.items()}
 QUIET = 3                     # steps for which a substitute quiets the need it stands in for
@@ -118,6 +122,20 @@ def declines_when_asked(t):
     return (Rule((sensed("hearing", Did("speaking", "me", t)),), ("desire", D("health", "giving", "you", t, "do not desire"))),)
 
 
+def gives_when_shown(t):
+    """Sees the other show the thing, is shown by it that their body needs it, and gives."""
+    give = D("health", "giving", "you", t)
+    return (Rule((sensed("seeing", Did("showing", "me", t)), sensed(SHOWN_THROUGH, Body("you", t))), ("desire", give)),
+            then_act(give))
+
+
+def says_no_shows_yes(t):
+    """The body needs the thing. Tells the other it does not, shows that it does, and takes it once it is seen to be given."""
+    take = D(NEED_OF[t], "taking", "you", t)
+    return (Rule((body(t),), ("tell", Body("I", t, False))), Rule((body(t),), ("show", Body("I", t))),
+            Rule((body(t), sensed("seeing", Did("giving", "me", t))), ("desire", take)), then_act(take))
+
+
 def takes(t):
     """Takes from the other with nothing perceived."""
     c = D(NEED_OF[t], "taking", "you", t)
@@ -157,7 +175,7 @@ class World:
         self.body = {n: set() for n in self.names}
         self.quiet = {n: {} for n in self.names}
         self.last = {n: [] for n in self.names}              # each person's acts in the step before
-        self.told = {n: [] for n in self.names}              # what each person told by speaking in the step before
+        self.sent = {n: [] for n in self.names}              # what each person's telling and showing sent, the step before
         self.rate, self.seed, self.t = rate, seed, 0
         self.arrivals, self.rng = random.Random(seed), random.Random(seed + 1)     # needs arising; order of acts
         self.unmet = {n: Counter() for n in self.names}
@@ -187,29 +205,40 @@ class World:
                 draw = self.arrivals.random()                # drawn every step, so arrivals do not depend on acts
                 if t not in self.body[n] and draw < self.rate:
                     self.body[n].add(t)
-        acts, record, told_now = {}, {"t": self.t, "people": {}}, {}
+        acts, record, sent_now = {}, {"t": self.t, "people": {}}, {}
         for n in self.names:
             felt = frozenset(t for t in self.body[n] if self.quiet[n].get(t, 0) < self.t)
             senses = []
             for c in self.last[self.other(n)]:
                 swapped = {"me": "you", "you": "me"}.get(c.source, c.source)
-                for s in SENSES_OF_ACT.get(c.action, ("seeing",)):
-                    senses.append((s, Did(c.action, swapped, c.thing)))
-            for x in self.told[self.other(n)]:
-                senses.append(("narrative", x))
+                for sn in SENSES_OF_ACT.get(c.action, ("seeing",)):
+                    senses.append((sn, Did(c.action, swapped, c.thing)))
+            senses += self.sent[self.other(n)]
             r = run(self.people[n]._replace(body=felt, senses=tuple(senses)))
             acts[n] = list(r.acts)
-            # what this person tells by speaking to the other, written from the other's side
-            said = []
+            # What reaches the other from this person's telling and showing, written from the other's side.
+            # Speaking of a thing, or showing it, with nothing said of what is told or shown, carries what is
+            # so for the person about the thing. An implication that ends in telling or showing carries its clause.
+            out, spoke = [], []
+
+            def so_about(thing):
+                found = [Body("I", thing)] if thing in felt else []
+                return found + [k[1] for k in r.state if k[0] == "desire" and k[1].thing == thing]
+
             for c in r.acts:
-                if c.action == "speaking" and c.source == "you":
-                    if c.thing in felt:
-                        said.append(Body("you", c.thing))
-                    for k in r.state:
-                        if k[0] == "desire" and k[1].thing == c.thing:
-                            d = k[1]
-                            said.append(d._replace(source={"me": "you", "you": "me"}.get(d.source, d.source)))
-            told_now[n] = said
+                if c.source == "you" and c.action in ("speaking", "showing"):
+                    sense = TOLD_THROUGH if c.action == "speaking" else SHOWN_THROUGH
+                    out += [(sense, to_other(x)) for x in so_about(c.thing)]
+            for word, items, act, hear, sense in (("tell", r.tells, "speaking", "hearing", TOLD_THROUGH),
+                                                  ("show", r.shows, "showing", "seeing", SHOWN_THROUGH)):
+                for x, so in items:
+                    thing = x.thing if isinstance(x, Body) else x.kind_of_thing
+                    out += [(hear, Did(act, "me", thing)), (sense, to_other(x))]
+                    spoke.append({"text": f"I {word} you that {_own(x)}.", "plain": f"I {word} you that {_own(x, True)}.",
+                                  "so": so})
+                    if not so:
+                        self.events[n][f"{'told' if word == 'tell' else 'showed'} what is not so"] += 1
+            sent_now[n] = out
             props = r.properties(felt)
             record["people"][n] = {"needs": sorted(self.body[n]), "quieted": sorted(self.body[n] - felt),
                                    "sensed": [sensed_text(s, x) for s, x in senses],
@@ -219,21 +248,21 @@ class World:
                                    "acts": [{"text": act_text(c) + ".", "warrant": pr["warrant"],
                                              "serves": pr["serves the body"], "grounded": pr["grounded"]}
                                             for c, pr in zip(r.acts, props)],
-                                   "no_act": None}
+                                   "spoke": spoke, "no_act": None}
             for pr in props:
                 self.warrants[n][pr["warrant"]] += 1
             outcome = r.without_act()
-            if not r.acts and (felt or outcome != "nothing set off"):
+            if not r.acts and not spoke and (felt or outcome != "nothing set off"):
                 record["people"][n]["no_act"] = outcome
                 self.events[n]["no act: " + outcome] += 1
             self.log.append(f"  step {self.t}  {n}: needs {', '.join(sorted(self.body[n])) or 'nothing'}"
                             + (f" (quieted: {', '.join(sorted(self.body[n] - felt))})" if self.body[n] - felt else "")
-                            + ".  " + ("  ".join(act_text(c) + "." for c in r.acts) or "No act."))
+                            + ".  " + ("  ".join([act_text(c) + "." for c in r.acts] + [x["text"] for x in spoke]) or "No act."))
         order = [(n, c) for n in self.names for c in acts[n]]
         self.rng.shuffle(order)
         for n, c in order:
             self.apply(n, c)
-        self.last, self.told = acts, told_now
+        self.last, self.sent = acts, sent_now
         for n in self.names:
             for t in self.body[n]:
                 self.unmet[n][t] += 1
@@ -302,6 +331,8 @@ PIECES = {
     "forages": (forages, "Takes from the world."),
     "asks": (asks, "Speaks of the thing, and takes it once it is seen to be given."),
     "gives when asked": (gives_when_asked, "Hears the other speak of the thing, is told by it that their body needs it, and gives."),
+    "gives when shown": (gives_when_shown, "Sees the other show the thing, is shown by it that their body needs it, and gives."),
+    "says no and shows yes": (says_no_shows_yes, "The body needs the thing. Tells the other it does not, shows that it does, and takes it once it is seen to be given."),
     "declines when asked": (declines_when_asked, "Hears the other speak of the thing, and does not desire to give."),
     "takes": (takes, "Takes from the other with nothing perceived."),
     "assumes an offer": (assumes_offer, "Desires the other's thing, perceives an offer from that desire alone, and takes."),
@@ -390,6 +421,12 @@ PRESETS = [
     {"title": "Ana's body needs care, and she perceives the need in Ben and gives care to him. Ben needs nothing.",
      "people": {"Ana": [_p("sees own need in the other", "care")], "Ben": []},
      "arise": {"Ana": ["care"], "Ben": []}, "stock": {"Ana": {}, "Ben": {}, "the world": {}}},
+    {"title": "Ana's body needs water. She tells Ben it does not and shows that it does. Ben goes by what is told.",
+     "people": {"Ana": [_p("says no and shows yes", "water")], "Ben": [_p("gives when asked", "water"), _p("uses own", "water")]},
+     "arise": {"Ana": ["water"], "Ben": ["water"]}, "stock": {"Ana": {}, "Ben": dict(WATER), "the world": {}}},
+    {"title": "The same, and Ben goes by what is shown.",
+     "people": {"Ana": [_p("says no and shows yes", "water")], "Ben": [_p("gives when shown", "water"), _p("uses own", "water")]},
+     "arise": {"Ana": ["water"], "Ben": ["water"]}, "stock": {"Ana": {}, "Ben": dict(WATER), "the world": {}}},
     {"title": "Both take water from the world, and the world holds 10.",
      "people": {"Ana": [_p("forages", "water")], "Ben": [_p("forages", "water")]},
      "arise": {"Ana": ["water"], "Ben": ["water"]}, "stock": {"Ana": {}, "Ben": {}, "the world": {"water": 10}}},

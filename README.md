@@ -14,7 +14,7 @@ This is version 1, tagged `v1`. Extensions go into a later version, and version 
 | File | Contents |
 |---|---|
 | [conditionals.py](conditionals.py) | The form: clauses, implications, a person's state, how a run is classified |
-| [simulation.py](simulation.py) | Two people and a world, in steps. Nine example scenarios |
+| [simulation.py](simulation.py) | Two people and a world, in steps. Eleven example scenarios |
 | [viewer.py](viewer.py) | A page for running the simulation with different choices and seeing each step |
 | [conversational/](conversational/) | An earlier formal system for conversations about needs, with its specification and output |
 
@@ -34,13 +34,13 @@ step you select, and a summary. The wording can be switched between plain and fo
 python3 simulation.py
 ```
 
-prints the nine scenarios.
+prints the eleven scenarios.
 
 ```bash
 python3 conditionals.py --cases
 ```
 
-prints fourteen people written by hand, each run from a starting state. Add `--plain` for the plain wording.
+prints seventeen people written by hand, each run from a starting state. Add `--plain` for the plain wording.
 
 ## The form
 
@@ -61,11 +61,21 @@ away; copulating; speaking; showing.
 | An act | I take water from you |
 
 **What the senses deliver.** Each sense perceives an act in its own way. Giving is seen and felt. Speaking is
-heard, as the act, and reaches narrative, as what is told. So seeing, hearing, smelling, tasting and feeling
-deliver acts ("I perceive through seeing that you approach your water"), and narrative can deliver a desire
-or a need that the other person tells. Every other perception of what another person desires is given by
-one's own network, and it names a sense too. A narrative with no act of speaking perceived behind it is
-one's own story.
+heard, as the act, and reaches narrative, as what is told. Showing is seen, as the act, and reaches feeling,
+as what is shown. So seeing, hearing, smelling and tasting deliver acts ("I perceive through seeing that you
+approach your water"), and narrative and feeling can also deliver a desire or a need that the other person
+tells or shows. Every other perception of what another person desires is given by one's own network, and it
+names a sense too. A narrative or a feeling with no act of speaking or showing perceived behind it is one's own.
+
+**Telling and showing.** These are acts that carry a clause. What is told and what is shown may differ from
+each other, and from what is so for the person:
+
+> If my body needs water, then I tell you that my body does not need water.
+>
+> If my body needs water, then I show you that my body needs water.
+
+The other person then holds two perceptions that disagree, each with its act behind it, and their network goes
+by one or the other.
 
 **Implications.** A person holds all of theirs at once. One fires when its "if" part holds in the state, and
 what it gives is added to the state.
@@ -124,8 +134,9 @@ In the simulation, taking a substitute quiets the need for a few steps. The need
 - A person's state is rebuilt at each step from the body and what was just sensed. Nothing is remembered.
 - The system can say that a warrant rests on an inference. It cannot say whether the inference is a
   reasonable one.
-- When a person speaks of a thing, they tell everything that is so for them about it. Nobody can yet say
-  something untrue, or only part. Showing has no worked-out content.
+- The system records when what is told or shown is not so for the person. Nothing on the receiving side
+  detects it.
+- That what is shown reaches feeling, and not narrative, is a choice.
 - An older sentence sampler in `conditionals.py` (run without `--cases`) predates the state picture and still
   prints some perceptions without a sense.
 - Whether any of this matches people has not been examined.

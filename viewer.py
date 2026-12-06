@@ -189,7 +189,7 @@ function chart() {
         s += `<rect x="${x}" y="${r.y}" width="${cell - 2}" height="${rowH - 2}" rx="3" fill="${un ? (q ? "url(#hatch)" : "var(--need)") : "none"}" stroke="var(--line)"/>`; });
     } else {
       s += `<text x="${left - 8}" y="${r.y + 13}" text-anchor="end">${r.n}: acts</text>`;
-      H.forEach((h, i) => h.people[r.n].acts.slice(0, 3).forEach((a, j) => { const w = WARRANTS.find(x => x[0] === wkey(a.warrant)) || WARRANTS[5];
+      H.forEach((h, i) => [...h.people[r.n].acts, ...(h.people[r.n].spoke || []).map(x => ({warrant:"none needed"}))].slice(0, 3).forEach((a, j) => { const w = WARRANTS.find(x => x[0] === wkey(a.warrant)) || WARRANTS[5];
         const x = left + i * cell + 1, yy = r.y + j * 17;
         s += `<rect x="${x}" y="${yy}" width="${cell - 2}" height="15" rx="4" fill="var(${w[2]})"/><text x="${x + (cell - 2) / 2}" y="${yy + 11.5}" text-anchor="middle" style="fill:#fff;font-size:10.5px;font-weight:600">${w[1]}</text>`; }));
     }
@@ -203,7 +203,7 @@ function chart() {
     c.onclick = () => { SEL = i; $("#sel").setAttribute("x", left + i * cell); detail(i); }; });
 }
 function brief(i) { const h = RES.history[i]; return `Step ${h.t}\n` + RES.names.map(n => { const p = h.people[n];
-  return `${n}: ${p.needs.length ? "needs " + p.needs.join(", ") : "needs nothing"}. ` + (p.acts.length ? p.acts.map(a => `${a.text} (${wname(a.warrant)})`).join(" ") : (p.no_act ? "No act: " + p.no_act + "." : "No act.")); }).join("\n"); }
+  return `${n}: ${p.needs.length ? "needs " + p.needs.join(", ") : "needs nothing"}. ` + ([...p.acts.map(a => `${a.text} (${wname(a.warrant)})`), ...(p.spoke || []).map(x => x.plain)].join(" ") || (p.no_act ? "No act: " + p.no_act + "." : "No act.")); }).join("\n"); }
 function detail(i) {
   const h = RES.history[i], d = $("#detail"); d.innerHTML = ""; d.append(el("h3", {textContent:"Step " + h.t}));
   for (const n of RES.names) { const p = h.people[n]; d.append(el("div", {className:"who", textContent:n}));
@@ -211,7 +211,8 @@ function detail(i) {
     sec("The body", p.needs.length ? p.needs.map(t => `My body needs ${t}.` + (p.quieted.includes(t) ? " (quieted by a substitute, so nothing fires on it)" : "")) : ["My body needs nothing."]);
     sec("What the senses deliver", plain() ? p.sensed_plain : p.sensed); sec("Implications that fire", plain() ? p.fired_plain : p.fired);
     sec("Acts", p.acts.map(a => `${a.text}  ${wname(a.warrant)[0].toUpperCase() + wname(a.warrant).slice(1)}. Serves the body: ${a.serves ? "yes" : "no"}. Grounded: ${a.grounded ? "yes" : "no"}.`));
-    if (!p.acts.length) sec("Acts", [p.no_act ? "No act: " + p.no_act + "." : "No act."]);
+    sec("Telling and showing", (p.spoke || []).map(x => (plain() ? x.plain : x.text) + (x.so ? "  This is so." : "  This is not so.")));
+    if (!p.acts.length && !(p.spoke || []).length) sec("Acts", [p.no_act ? "No act: " + p.no_act + "." : "No act."]);
     sec("Still unmet after this step", p.unmet_after); }
   const st = Object.entries(h.stock).map(([k, v]) => { const e = Object.entries(v); return e.length ? `${k}: ` + e.map(([t, c]) => `${t} ${c}`).join(", ") : null; }).filter(Boolean);
   if (st.length) { d.append(el("div", {className:"who", textContent:"Stocks after this step"})); d.append(el("div", {textContent:st.join(". ") + "."})); }

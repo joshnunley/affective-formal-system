@@ -56,8 +56,10 @@ CLASSIFICATION (6 December). Three levels, each defined from the one below.
     What the senses deliver (Josh, 6 December): seeing, hearing, smelling, tasting and feeling deliver
     acts of yours ("I perceive through seeing that you approach your water"). Each sense perceives an act
     in its own way: giving is seen and felt; speaking is heard, as the act, and reaches narrative, as what
-    is told. So narrative can deliver a desire of yours or a need of your body, and when it comes from you
-    an act of your speaking is perceived with it. A narrative with no such act behind it is my own story. Every other perception of what you desire comes
+    is told; showing is seen, as the act, and reaches feeling, as what is shown. So narrative and feeling
+    can deliver a desire of yours or a need of your body, and when it comes from you the act of your
+    speaking or showing is perceived with it. Without that act behind it, it is my own story or feeling.
+    What is told and what is shown may differ from each other, and from what is so for the person. Every other perception of what you desire comes
     from my network, and the network may conclude a different desire from the one stated.
     In an "if" part, "my body needs water" stands alone. A desire of mine is perceived through a sense.
     Every perception names a sense, including one the network gives. Whether it is sensed, inferred or
@@ -85,7 +87,7 @@ CLASSIFICATION (6 December). Three levels, each defined from the one below.
   yours count as a warrant; that an inferred warrant makes "ethical" read "rests on an inference";
   which acts need a warrant; what counts as a refusal; that giving a shared thing
   to the world, and copulating with the world, bring nothing; the labels for a run without an act.
-  Further choices: which thing has which property; that a person perceives their own desires through
+  Further choices: that what is shown reaches feeling; which thing has which property; that a person perceives their own desires through
   every sense unless stated otherwise; that perceptions which follow from an implication still come
   through no sense; in the examples, a desire of one's own is perceived through narrative.
   There is no world yet, so an act changes nothing and the run simply continues to its end.
@@ -515,6 +517,23 @@ def _content(x, plain: bool = False) -> str:
     return x.plain("you") if plain else x.text2("you")
 
 
+def _own(x, plain: bool = False) -> str:
+    """Something of my own that I tell or show: a need of my body, or a desire of mine."""
+    if isinstance(x, Body):
+        return x.text()
+    return x.plain("I") if plain else x.text2("I")
+
+
+def to_other(x):
+    """What I tell or show, as it reaches you: 'my body needs water' becomes 'your body needs water'."""
+    if isinstance(x, Body):
+        return x._replace(who="you")
+    return x._replace(source={"me": "you", "you": "me"}.get(x.source, x.source))
+
+
+TOLD_THROUGH, SHOWN_THROUGH = "narrative", "feeling"     # (choice) the sense that what is shown reaches
+
+
 class Rule(NamedTuple):
     """One implication of a person's network.
     Conditions:
@@ -522,7 +541,10 @@ class Rule(NamedTuple):
         ("desire", sense, Clause)          I perceive through {sense} that I desire ...
         ("perceive", sense, content)       I perceive through {sense} that you approach your water
                                            (through narrative, also: that you desire ..., that your body needs ...)
-    gives: ("desire", Clause), ("perceive", sense, content of you) or ("act", Clause).
+    gives: ("desire", Clause), ("perceive", sense, content of you), ("act", Clause),
+           ("tell", a need of my body or a desire of mine) or ("show", the same).
+    Telling and showing are acts that carry a clause (Josh, 6 December): showing shows a desire in the way
+    language tells one, and what is shown and what is told may differ from each other and from what is so.
     Every perception names a sense, including one the network gives (Josh, 6 December): "then I perceive
     through narrative that you desire ...". Whether a perception is sensed, inferred or assumed is worked
     out from what it rests on, and is not marked in the wording."""
@@ -538,8 +560,11 @@ class Rule(NamedTuple):
                 what = x.text2("I") if kind == "desire" else _content(x)
                 parts.append(f"I perceive through {sense} that {what}")
         g = self.gives
-        then = (g[1].text2("I") if g[0] == "desire" else
-                f"I perceive through {g[1]} that {_content(g[2])}" if g[0] == "perceive" else act_text(g[1]))
+        if g[0] in ("tell", "show"):
+            then = f"I {g[0]} you that {_own(g[1])}"
+        else:
+            then = (g[1].text2("I") if g[0] == "desire" else
+                    f"I perceive through {g[1]} that {_content(g[2])}" if g[0] == "perceive" else act_text(g[1]))
         return "If " + " and ".join(parts) + ", then " + then + "."
 
     def plain(self) -> str:
@@ -553,8 +578,11 @@ class Rule(NamedTuple):
             else:
                 parts.append(f"{PLAIN_SENSE_COND[sense]} {_content(x, True)}")
         g = self.gives
-        then = (g[1].plain("I") if g[0] == "desire" else
-                f"{PLAIN_SENSE_GIVEN[g[1]]} {_content(g[2], True)}" if g[0] == "perceive" else act_text(g[1]))
+        if g[0] in ("tell", "show"):
+            then = f"I {g[0]} you that {_own(g[1], True)}"
+        else:
+            then = (g[1].plain("I") if g[0] == "desire" else
+                    f"{PLAIN_SENSE_GIVEN[g[1]]} {_content(g[2], True)}" if g[0] == "perceive" else act_text(g[1]))
         return "If " + " and ".join(parts) + ", then " + then + "."
 
 
@@ -590,6 +618,8 @@ class Run(NamedTuple):
     edges: tuple                    # (from fact, to fact)
     acts: tuple                     # clauses acted on
     fired: tuple = ()               # the implications that fired, in order
+    tells: tuple = ()               # (what is told, whether it is so)
+    shows: tuple = ()               # (what is shown, whether it is so)
 
     def rests_on(self, fact) -> set:
         seen, todo = set(), [fact]
@@ -656,15 +686,17 @@ def run(p: Person) -> Run:
         lines.append((Body("I", t).text().capitalize() + ".", "state"))
     if tuple(p.inner) != tuple(SENSES):
         lines.append(("I perceive my own desires through: " + (", ".join(p.inner) or "no sense") + ".", "state"))
+    carrier = {TOLD_THROUGH: "speaking", SHOWN_THROUGH: "showing"}
     for sense, x in p.senses:
-        if sense != "narrative" and not isinstance(x, Did):
-            raise ValueError(f"only narrative delivers a desire or a body's need; {sense} delivers an act")
-        # what narrative delivers is told by you when an act of your speaking to me is perceived with it
-        told = any(isinstance(y, Did) and y.action == "speaking" and y.source == "me" for _, y in p.senses)
-        own = sense == "narrative" and not isinstance(x, Did) and not told
+        if not isinstance(x, Did) and sense not in carrier:
+            raise ValueError(f"{sense} delivers an act; a desire or a body's need is told or shown")
+        # what is told or shown comes from you when your act of speaking or showing to me is perceived with it
+        own = False
+        if not isinstance(x, Did):
+            own = not any(isinstance(y, Did) and y.action == carrier[sense] and y.source == "me" for _, y in p.senses)
         state.setdefault(("perceive", x), set()).add((sense, "assumed" if own else "sensed"))
         lines.append((f"I perceive through {sense} that {_content(x)}.",
-                      "state: my own story, with no act of speaking perceived" if own else "state: sensed"))
+                      f"state: my own, with no act of {carrier[sense]} perceived" if own else "state: sensed"))
 
     def holds(c):
         kind, sense, x = c
@@ -675,7 +707,12 @@ def run(p: Person) -> Run:
             return any(s == sense for s, _ in o), ("perceive", x)
         return (sense in p.inner and ("desire", x) in state), ("desire", x)
 
-    fired, changed, fired_rules = set(), True, []
+    def is_so(x) -> bool:
+        if isinstance(x, Body):
+            return (("body", x.thing) in state) == x.has
+        return ("desire", x) in state
+
+    fired, changed, fired_rules, tells, shows = set(), True, [], [], []
     while changed:
         changed = False
         for i, r in enumerate(p.rules):
@@ -697,13 +734,18 @@ def run(p: Person) -> Run:
                                   for _, k in hs)
                 state.setdefault(key, set()).add((r.gives[1], "inferred" if from_sensed else "assumed"))
                 extra = INFERRED if from_sensed else ASSUMED
+            elif kind in ("tell", "show"):
+                state.setdefault(key, set()).add("derived")
+                so = is_so(x)
+                (tells if kind == "tell" else shows).append((x, so))
+                extra = f"what is {'told' if kind == 'tell' else 'shown'} is {'so' if so else 'not so'} for this person"
             else:
                 state.setdefault(key, set()).add("derived")
                 extra = None
             if kind == "act" and x not in acts:
                 acts.append(x)
             lines.append((r.text(), _label(r, p.body) + (f"; {extra}" if extra else "")))
-    return Run(tuple(lines), state, tuple(edges), tuple(acts), tuple(fired_rules))
+    return Run(tuple(lines), state, tuple(edges), tuple(acts), tuple(fired_rules), tuple(tells), tuple(shows))
 
 
 def _label(r: Rule, body: frozenset) -> str:
@@ -727,6 +769,8 @@ def _label(r: Rule, body: frozenset) -> str:
         if said and isinstance(x, Clause) and x != said[0]:
             out.append("a different desire from the one stated")
         return "; ".join(out)
+    if kind in ("tell", "show"):
+        return "gives an act of " + ("telling" if kind == "tell" else "showing")
     return "gives an act"
 
 
@@ -745,7 +789,10 @@ def show(p: Person, plain: bool = False) -> None:
     yn = lambda v: ("yes" if v else "no") if isinstance(v, bool) else v
     for pr in r.properties(p.body):
         print("    => " + "; ".join(f"{k}: {yn(v)}" for k, v in pr.items()))
-    if not r.acts:
+    for word, items in (("tells", r.tells), ("shows", r.shows)):
+        for x, so in items:
+            print(f"    => {word}: {_own(x, plain)}; this is {'so' if so else 'not so'}")
+    if not r.acts and not r.tells and not r.shows:
         print(f"    => no act: {r.without_act()}")
     if r.circular():
         print(f"    => {r.circular()}")
@@ -824,6 +871,20 @@ def cases() -> List[Person]:
                       frozenset({"water"}), (("narrative", offer),),
                       (Rule((B("water"), S("narrative", offer)), ("desire", take)),
                        Rule((W(take),), ("act", take)))))
+    showed = ("seeing", Did("showing", "me", "water"))
+    told_no = ("narrative", Body("you", "water", False))
+    shown_yes = ("feeling", Body("you", "water"))
+    out.append(Person("15. Is told the other's body does not need water, is shown that it does, and goes by what is shown",
+                      frozenset(), (spoke, told_no, showed, shown_yes),
+                      (Rule((S("feeling", Body("you", "water")),), ("desire", give)),
+                       Rule((W(give),), ("act", give)))))
+    out.append(Person("16. The same, and goes by what is told",
+                      frozenset(), (spoke, told_no, showed, shown_yes),
+                      (Rule((S("narrative", Body("you", "water", False)),), ("desire", give._replace(polarity="do not desire"))),)))
+    hides = Person("17. The body needs water; tells the other it does not, and shows that it does", frozenset({"water"}), (),
+                   (Rule((B("water"),), ("tell", Body("I", "water", False))),
+                    Rule((B("water"),), ("show", Body("I", "water")))))
+    out.append(hides)
     care = Body("you", "care")
     tend = D("health", "giving", "you", "care")
     out.append(Person("13. The body needs care, and the need is perceived in the other", frozenset({"care"}), (),
