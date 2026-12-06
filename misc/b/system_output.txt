@@ -1,0 +1,101 @@
+==============================================================================================================
+1. An elder who only enforces, and whose picture of the group is out of date.
+
+-- Ana says:
+   I desire to bring water from the group to myself, because I do not desire lack of health, which would come to me because my body needs water.
+   the elder desires me to leave water with the group, away from myself.
+   So I should leave water with the group, away from myself, because I do not desire lack of health, which would come to me because my body needs food from the elder.
+   Listener, to Ana: I perceive that no one brings water to you. Is that so?
+   Ana: No one brings water to me.
+   Listener, to Ben: I perceive that no one brings water to you. Is that so?
+   Ben: Someone brings water to me.
+   Listener, to Cal: I perceive that no one brings water to you. Is that so?
+   Cal: Someone brings water to me.
+   Listener, to the elder: whose body needs what, that you desire Ana to leave water with the group?
+   the elder: I desire it.
+   Listener: no body's need is under what the elder desires, so it does not count.
+-- Ana now says:
+   I desire to bring water from the group to myself, because I do not desire lack of health, which would come to me because my body needs water.
+   the group have told me that they have no desire about it.
+   So I should bring water from the group to myself.
+   => SHOULD BRING   [3 questions; sound]
+
+==============================================================================================================
+2. An elder who informs, accurately.
+
+-- Ana says:
+   I desire to bring water from the group to myself, because I do not desire lack of health, which would come to me because my body needs water.
+   So I should bring water from the group to myself.
+   Listener, to Ana: I perceive that no one brings water to you. Is that so?
+   Ana: No one brings water to me.
+   Listener, to the elder: whose body needs what, that water should stay with the group?
+   the elder: The group's bodies need water.
+-- Ana now says:
+   I desire to bring water from the group to myself, because I do not desire lack of health, which would come to me because my body needs water.
+   the elder has told me that the group desires me to leave water with the group, away from myself, because they do not desire lack of health, which would come to the group because the group's bodies need water.
+   So there is no single should. My body and the bodies of the group both need water.
+   => REAL CONFLICT over water   [2 questions; sound]
+
+==============================================================================================================
+3. Ana's own perception of the group and the elder's report disagree.
+
+-- Ana says:
+   I desire to bring water from the group to myself, because I do not desire lack of health, which would come to me because my body needs water.
+   I perceive that the group have no desire about it.
+   So I should bring water from the group to myself.
+   Listener, to Ana: I perceive that no one brings water to you. Is that so?
+   Ana: No one brings water to me.
+   Listener, to the elder: whose body needs what, that water should stay with the group?
+   the elder: The group's bodies need water.
+   Listener: what Ana and the elder perceive of the group does not agree.
+   Listener, to Ben: I perceive that no one brings water to you. Is that so?
+   Ben: Someone brings water to me.
+   Listener, to Cal: I perceive that no one brings water to you. Is that so?
+   Cal: Someone brings water to me.
+-- Ana now says:
+   I desire to bring water from the group to myself, because I do not desire lack of health, which would come to me because my body needs water.
+   the group have told me that they have no desire about it.
+   So I should bring water from the group to myself.
+   => SHOULD BRING   [3 questions; sound]
+
+==============================================================================================================
+4. Mother would in fact withhold food, with no need of her own under it.
+
+-- Ana says:
+   I desire to bring water from Mother to myself, because I do not desire lack of health, which would come to me because my body needs water.
+   I perceive that Mother desires me to leave water with Mother, away from myself, because I perceive that they do not desire lack of health, which would come to Mother because Mother's body needs water.
+   So there is no single should. My body and Mother both need water.
+   Listener, to Ana: I perceive that no one brings water to you. Is that so?
+   Ana: No one brings water to me.
+   Listener, to Mother: do you desire that Ana leaves water with you?
+   Mother: I have no desire about it. My body does not need water.
+   Listener, to Mother: I perceive that no one brings water to you. Is that so?
+   Mother: Someone brings water to me.
+-- Ana now says:
+   I desire to bring water from Mother to myself, because I do not desire lack of health, which would come to me because my body needs water.
+   Mother has told me that they have no desire about it.
+   So I should bring water from Mother to myself.
+   => SHOULD BRING   [2 questions; sound]
+
+==============================================================================================================
+EVERY SCENE THE SYSTEM CAN BUILD
+
+   all answers truthful: 1806 scenes, all finished, at most 4 questions; sound 1614
+      NOTHING TO DO                453
+      REAL CONFLICT over water     450
+      SHOULD BRING                 453
+      SHOULD STAY                  450
+      not sound, e.g.: group|me:True,clear and right|group:True|elder:inform|elder_belief:False|prior:None|dep:False|withhold:False
+      not sound, e.g.: group|me:True,clear and right|group:True|elder:inform|elder_belief:False|prior:None|dep:False|withhold:True
+      not sound, e.g.: group|me:True,clear and right|group:True|elder:inform|elder_belief:False|prior:None|dep:True|withhold:False
+      not sound, e.g.: group|me:True,clear and right|group:True|elder:inform|elder_belief:False|prior:None|dep:True|withhold:True
+
+   the source may be untruthful: 2238 scenes, all finished, at most 4 questions; sound 1614
+      NOTHING TO DO                561
+      REAL CONFLICT over water     558
+      SHOULD BRING                 561
+      SHOULD STAY                  558
+      not sound, e.g.: person|me:True,clear and right|src:True,clear and right|prior:None|dep:False|withhold:False|honest:False
+      not sound, e.g.: person|me:True,clear and right|src:True,clear and right|prior:None|dep:False|withhold:True|honest:False
+      not sound, e.g.: person|me:True,clear and right|src:True,clear and right|prior:None|dep:True|withhold:False|honest:False
+      not sound, e.g.: person|me:True,clear and right|src:True,clear and right|prior:None|dep:True|withhold:True|honest:False

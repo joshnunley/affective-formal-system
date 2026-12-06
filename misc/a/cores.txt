@@ -1,0 +1,69 @@
+374 adjectives, 124 interviews, 450 clusterings (50 resamples x K = 6..14)
+agreement between two single restarts on the same data (ceiling for stability): adjusted Rand 0.33
+
+CORES: every pair together in at least 80% of runs  (89 of 374 adjectives fall in 19 cores of 3 or more)
+  [ 6] beautiful awesome amazing remarkable cool magical
+  [ 7] difficult tough expensive tricky hard challenging costly
+  [ 5] fascinating exciting fun impressive neat
+  [ 7] incredible extraordinary unbelievable phenomenal epic astonishing exceptional
+  [ 6] wonderful brilliant fantastic lovely legendary terrific
+  [ 3] valuable helpful useful
+  [ 5] scared worried nervous afraid concerned
+  [ 8] angry mad upset depressed unhappy anxious annoyed frustrated
+  [ 5] horrible awful horrific disastrous horrendous
+  [ 3] stupid dumb silly
+  [ 3] nice great excellent
+  [ 5] terrible evil shitty racist cruel
+  [ 5] excited surprised glad impressed amazed
+  [ 3] ridiculous absurd outrageous
+  [ 3] violent brutal nasty
+  [ 6] willing ready prepared able unable about
+  [ 3] talented charismatic skilled
+  [ 3] proud aware supportive
+  [ 3] confident convinced sure
+
+CORES: every pair together in at least 60% of runs  (244 of 374 adjectives fall in 43 cores of 3 or more)
+  [22] wonderful brilliant incredible nice beautiful awesome amazing remarkable cool extraordinary fantastic great unbelievable magical excellent phenomenal
+  [17] scared angry worried mad nervous afraid concerned upset depressed unhappy skeptical suspicious guilty anxious paranoid annoyed
+  [10] difficult tough expensive impossible tricky hard easy challenging inefficient costly
+  [ 8] fascinating exciting fun interesting impressive compelling neat inspiring
+  [10] ridiculous scary stupid dumb absurd silly terrifying nuts embarrassing outrageous
+  [13] horrible awful violent brutal horrific nasty disastrous toxic destructive catastrophic severe devastating horrendous
+  [13] excited happy confident surprised sorry glad grateful interested impressed thankful convinced sure amazed
+  [ 8] terrible evil bad ugly dirty shitty racist cruel
+  [ 5] valuable helpful useful beneficial worthwhile
+  [ 5] powerful successful popular influential prominent
+  [ 8] boring painful rough annoying frustrating risky unpleasant stressful
+  [ 4] sophisticated advanced intelligent innovative
+  [ 7] clever smart talented competent wise charismatic skilled
+  [ 5] funny wild shocking hilarious ironic
+  [ 3] unique special profound
+  [ 5] strong competitive rich hardcore diverse
+  [ 5] efficient reliable robust secure flexible
+  [ 3] reasonable fair legitimate
+  [ 3] insane crazy bizarre
+  [ 4] critical crucial essential consequential
+  [ 5] okay correct left right unquote
+  [ 4] optimistic curious passionate hopeful
+  [ 3] effective productive profitable
+  [ 4] dangerous problematic tragic traumatic
+  [ 3] practical rational pragmatic
+  [ 3] false fake illegal
+  [ 5] thoughtful friendly kind polite generous
+  [ 5] similar equivalent identical superior comparable
+  [ 4] true optimal appropriate acceptable
+  [ 3] realistic genuine consistent
+  [ 7] willing ready prepared determined able unable about
+  [ 4] ambitious capable resilient entrepreneurial
+  [ 3] careful humble cautious
+  [ 4] honest respectful empathetic sympathetic
+  [ 4] detailed strict nuanced rigid
+  [ 3] odd unfortunate disturbing
+  [ 4] proud aware supportive fond
+  [ 3] subtle vague fuzzy
+  [ 3] active selective organized
+  [ 3] valid plausible understandable
+  [ 3] corrupt divisive harmful
+  [ 3] unfair unnecessary meaningless
+  [ 3] flawed useless incompetent
+arch -arm64 ~/.venvs/evalwords-arm/bin/python cores.py  adj125   14.58s user 0.37s system 94% cpu 15.752 total

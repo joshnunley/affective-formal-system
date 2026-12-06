@@ -1,0 +1,401 @@
+my need	my state	their need	their state	relation	kind	canonical sentence	representative
+sexual	+	sexual	+	shared joy	same need	I feel sexually satisfied when others feel sexually satisfied.	fertility festivals; 'compersion', a recent coinage
+sexual	+	sexual	-	gloating or relief	same need	I feel sexually satisfied when others feel aroused and unsatisfied.	little named; possibly suppressed
+sexual	-	sexual	+	envy	same need	I feel aroused and unsatisfied when others feel sexually satisfied.	sexual jealousy; near-universal, heavily regulated
+sexual	-	sexual	-	compassion	same need	I feel aroused and unsatisfied when others feel aroused and unsatisfied.	shared vows of celibacy
+sexual	+	elimination	+	shared joy	cross	I feel sexually satisfied when others feel relieved.	
+sexual	+	elimination	-	gloating or relief	cross	I feel sexually satisfied when others feel desperate to go.	
+sexual	-	elimination	+	envy	cross	I feel aroused and unsatisfied when others feel relieved.	
+sexual	-	elimination	-	compassion	cross	I feel aroused and unsatisfied when others feel desperate to go.	
+sexual	+	food	+	shared joy	cross	I feel sexually satisfied when others feel full.	
+sexual	+	food	-	gloating or relief	cross	I feel sexually satisfied when others feel hungry.	
+sexual	-	food	+	envy	cross	I feel aroused and unsatisfied when others feel full.	
+sexual	-	food	-	compassion	cross	I feel aroused and unsatisfied when others feel hungry.	
+sexual	+	energy	+	shared joy	cross	I feel sexually satisfied when others feel energetic.	
+sexual	+	energy	-	gloating or relief	cross	I feel sexually satisfied when others feel faint.	
+sexual	-	energy	+	envy	cross	I feel aroused and unsatisfied when others feel energetic.	
+sexual	-	energy	-	compassion	cross	I feel aroused and unsatisfied when others feel faint.	
+sexual	+	touch	+	shared joy	cross	I feel sexually satisfied when others feel held.	
+sexual	+	touch	-	gloating or relief	cross	I feel sexually satisfied when others feel abandoned.	
+sexual	-	touch	+	envy	cross	I feel aroused and unsatisfied when others feel held.	
+sexual	-	touch	-	compassion	cross	I feel aroused and unsatisfied when others feel abandoned.	
+sexual	+	health	+	shared joy	cross	I feel sexually satisfied when others feel well.	
+sexual	+	health	-	gloating or relief	cross	I feel sexually satisfied when others feel hurt or sick.	
+sexual	-	health	+	envy	cross	I feel aroused and unsatisfied when others feel well.	
+sexual	-	health	-	compassion	cross	I feel aroused and unsatisfied when others feel hurt or sick.	arousal at another's fear or pain; named as sadism; suppressed
+sexual	+	hearing	+	shared joy	cross	I feel sexually satisfied when others feel soothed by a sweet sound.	
+sexual	+	hearing	-	gloating or relief	cross	I feel sexually satisfied when others feel jarred by a harsh noise.	
+sexual	-	hearing	+	envy	cross	I feel aroused and unsatisfied when others feel soothed by a sweet sound.	
+sexual	-	hearing	-	compassion	cross	I feel aroused and unsatisfied when others feel jarred by a harsh noise.	
+sexual	+	smell	+	shared joy	cross	I feel sexually satisfied when others feel drawn by a good smell.	
+sexual	+	smell	-	gloating or relief	cross	I feel sexually satisfied when others feel sickened by a foul smell.	
+sexual	-	smell	+	envy	cross	I feel aroused and unsatisfied when others feel drawn by a good smell.	
+sexual	-	smell	-	compassion	cross	I feel aroused and unsatisfied when others feel sickened by a foul smell.	
+sexual	+	sight	+	shared joy	cross	I feel sexually satisfied when others feel bathed in light.	
+sexual	+	sight	-	gloating or relief	cross	I feel sexually satisfied when others feel lost in the dark.	
+sexual	-	sight	+	envy	cross	I feel aroused and unsatisfied when others feel bathed in light.	
+sexual	-	sight	-	compassion	cross	I feel aroused and unsatisfied when others feel lost in the dark.	
+sexual	+	sleep	+	shared joy	cross	I feel sexually satisfied when others feel rested.	
+sexual	+	sleep	-	gloating or relief	cross	I feel sexually satisfied when others feel tired.	
+sexual	-	sleep	+	envy	cross	I feel aroused and unsatisfied when others feel rested.	
+sexual	-	sleep	-	compassion	cross	I feel aroused and unsatisfied when others feel tired.	
+elimination	+	sexual	+	shared joy	cross	I feel relieved when others feel sexually satisfied.	
+elimination	+	sexual	-	gloating or relief	cross	I feel relieved when others feel aroused and unsatisfied.	
+elimination	-	sexual	+	envy	cross	I feel desperate to go when others feel sexually satisfied.	
+elimination	-	sexual	-	compassion	cross	I feel desperate to go when others feel aroused and unsatisfied.	
+elimination	+	elimination	+	shared joy	same need	I feel relieved when others feel relieved.	communal latrines in Rome; now largely private, perhaps phased out
+elimination	+	elimination	-	gloating or relief	same need	I feel relieved when others feel desperate to go.	
+elimination	-	elimination	+	envy	same need	I feel desperate to go when others feel relieved.	
+elimination	-	elimination	-	compassion	same need	I feel desperate to go when others feel desperate to go.	
+elimination	+	food	+	shared joy	cross	I feel relieved when others feel full.	
+elimination	+	food	-	gloating or relief	cross	I feel relieved when others feel hungry.	
+elimination	-	food	+	envy	cross	I feel desperate to go when others feel full.	
+elimination	-	food	-	compassion	cross	I feel desperate to go when others feel hungry.	
+elimination	+	energy	+	shared joy	cross	I feel relieved when others feel energetic.	
+elimination	+	energy	-	gloating or relief	cross	I feel relieved when others feel faint.	
+elimination	-	energy	+	envy	cross	I feel desperate to go when others feel energetic.	
+elimination	-	energy	-	compassion	cross	I feel desperate to go when others feel faint.	
+elimination	+	touch	+	shared joy	cross	I feel relieved when others feel held.	
+elimination	+	touch	-	gloating or relief	cross	I feel relieved when others feel abandoned.	
+elimination	-	touch	+	envy	cross	I feel desperate to go when others feel held.	
+elimination	-	touch	-	compassion	cross	I feel desperate to go when others feel abandoned.	
+elimination	+	health	+	shared joy	cross	I feel relieved when others feel well.	
+elimination	+	health	-	gloating or relief	cross	I feel relieved when others feel hurt or sick.	
+elimination	-	health	+	envy	cross	I feel desperate to go when others feel well.	
+elimination	-	health	-	compassion	cross	I feel desperate to go when others feel hurt or sick.	
+elimination	+	hearing	+	shared joy	cross	I feel relieved when others feel soothed by a sweet sound.	
+elimination	+	hearing	-	gloating or relief	cross	I feel relieved when others feel jarred by a harsh noise.	
+elimination	-	hearing	+	envy	cross	I feel desperate to go when others feel soothed by a sweet sound.	
+elimination	-	hearing	-	compassion	cross	I feel desperate to go when others feel jarred by a harsh noise.	
+elimination	+	smell	+	shared joy	cross	I feel relieved when others feel drawn by a good smell.	
+elimination	+	smell	-	gloating or relief	cross	I feel relieved when others feel sickened by a foul smell.	
+elimination	-	smell	+	envy	cross	I feel desperate to go when others feel drawn by a good smell.	
+elimination	-	smell	-	compassion	cross	I feel desperate to go when others feel sickened by a foul smell.	
+elimination	+	sight	+	shared joy	cross	I feel relieved when others feel bathed in light.	
+elimination	+	sight	-	gloating or relief	cross	I feel relieved when others feel lost in the dark.	
+elimination	-	sight	+	envy	cross	I feel desperate to go when others feel bathed in light.	shame at being seen; privacy rules for latrines in nearly all societies
+elimination	-	sight	-	compassion	cross	I feel desperate to go when others feel lost in the dark.	
+elimination	+	sleep	+	shared joy	cross	I feel relieved when others feel rested.	
+elimination	+	sleep	-	gloating or relief	cross	I feel relieved when others feel tired.	
+elimination	-	sleep	+	envy	cross	I feel desperate to go when others feel rested.	
+elimination	-	sleep	-	compassion	cross	I feel desperate to go when others feel tired.	
+food	+	sexual	+	shared joy	cross	I feel full when others feel sexually satisfied.	
+food	+	sexual	-	gloating or relief	cross	I feel full when others feel aroused and unsatisfied.	
+food	-	sexual	+	envy	cross	I feel hungry when others feel sexually satisfied.	
+food	-	sexual	-	compassion	cross	I feel hungry when others feel aroused and unsatisfied.	
+food	+	elimination	+	shared joy	cross	I feel full when others feel relieved.	
+food	+	elimination	-	gloating or relief	cross	I feel full when others feel desperate to go.	
+food	-	elimination	+	envy	cross	I feel hungry when others feel relieved.	
+food	-	elimination	-	compassion	cross	I feel hungry when others feel desperate to go.	
+food	+	food	+	shared joy	same need	I feel full when others feel full.	feasting together; commensality; potlatch; breaking bread
+food	+	food	-	gloating or relief	same need	I feel full when others feel hungry.	eating while others starve; condemned as gluttony in most traditions; survivor guilt
+food	-	food	+	envy	same need	I feel hungry when others feel full.	hunger at another's feast; parable of the rich man and Lazarus
+food	-	food	-	compassion	same need	I feel hungry when others feel hungry.	fasting in solidarity; shared fast of Ramadan; famine
+food	+	energy	+	shared joy	cross	I feel full when others feel energetic.	
+food	+	energy	-	gloating or relief	cross	I feel full when others feel faint.	
+food	-	energy	+	envy	cross	I feel hungry when others feel energetic.	
+food	-	energy	-	compassion	cross	I feel hungry when others feel faint.	
+food	+	touch	+	shared joy	cross	I feel full when others feel held.	
+food	+	touch	-	gloating or relief	cross	I feel full when others feel abandoned.	
+food	-	touch	+	envy	cross	I feel hungry when others feel held.	
+food	-	touch	-	compassion	cross	I feel hungry when others feel abandoned.	
+food	+	health	+	shared joy	cross	I feel full when others feel well.	
+food	+	health	-	gloating or relief	cross	I feel full when others feel hurt or sick.	funeral feasts: eating as a response to a death
+food	-	health	+	envy	cross	I feel hungry when others feel well.	
+food	-	health	-	compassion	cross	I feel hungry when others feel hurt or sick.	fasting for the sick or the dead
+food	+	hearing	+	shared joy	cross	I feel full when others feel soothed by a sweet sound.	
+food	+	hearing	-	gloating or relief	cross	I feel full when others feel jarred by a harsh noise.	
+food	-	hearing	+	envy	cross	I feel hungry when others feel soothed by a sweet sound.	
+food	-	hearing	-	compassion	cross	I feel hungry when others feel jarred by a harsh noise.	
+food	+	smell	+	shared joy	cross	I feel full when others feel drawn by a good smell.	
+food	+	smell	-	gloating or relief	cross	I feel full when others feel sickened by a foul smell.	
+food	-	smell	+	envy	cross	I feel hungry when others feel drawn by a good smell.	
+food	-	smell	-	compassion	cross	I feel hungry when others feel sickened by a foul smell.	
+food	+	sight	+	shared joy	cross	I feel full when others feel bathed in light.	
+food	+	sight	-	gloating or relief	cross	I feel full when others feel lost in the dark.	
+food	-	sight	+	envy	cross	I feel hungry when others feel bathed in light.	
+food	-	sight	-	compassion	cross	I feel hungry when others feel lost in the dark.	
+food	+	sleep	+	shared joy	cross	I feel full when others feel rested.	
+food	+	sleep	-	gloating or relief	cross	I feel full when others feel tired.	
+food	-	sleep	+	envy	cross	I feel hungry when others feel rested.	
+food	-	sleep	-	compassion	cross	I feel hungry when others feel tired.	
+energy	+	sexual	+	shared joy	cross	I feel energetic when others feel sexually satisfied.	
+energy	+	sexual	-	gloating or relief	cross	I feel energetic when others feel aroused and unsatisfied.	
+energy	-	sexual	+	envy	cross	I feel faint when others feel sexually satisfied.	
+energy	-	sexual	-	compassion	cross	I feel faint when others feel aroused and unsatisfied.	
+energy	+	elimination	+	shared joy	cross	I feel energetic when others feel relieved.	
+energy	+	elimination	-	gloating or relief	cross	I feel energetic when others feel desperate to go.	
+energy	-	elimination	+	envy	cross	I feel faint when others feel relieved.	
+energy	-	elimination	-	compassion	cross	I feel faint when others feel desperate to go.	
+energy	+	food	+	shared joy	cross	I feel energetic when others feel full.	
+energy	+	food	-	gloating or relief	cross	I feel energetic when others feel hungry.	
+energy	-	food	+	envy	cross	I feel faint when others feel full.	
+energy	-	food	-	compassion	cross	I feel faint when others feel hungry.	
+energy	+	energy	+	shared joy	same need	I feel energetic when others feel energetic.	dancing; Durkheim's collective effervescence
+energy	+	energy	-	gloating or relief	same need	I feel energetic when others feel faint.	
+energy	-	energy	+	envy	same need	I feel faint when others feel energetic.	
+energy	-	energy	-	compassion	same need	I feel faint when others feel faint.	shared exhaustion in famine or forced march
+energy	+	touch	+	shared joy	cross	I feel energetic when others feel held.	
+energy	+	touch	-	gloating or relief	cross	I feel energetic when others feel abandoned.	
+energy	-	touch	+	envy	cross	I feel faint when others feel held.	
+energy	-	touch	-	compassion	cross	I feel faint when others feel abandoned.	
+energy	+	health	+	shared joy	cross	I feel energetic when others feel well.	
+energy	+	health	-	gloating or relief	cross	I feel energetic when others feel hurt or sick.	
+energy	-	health	+	envy	cross	I feel faint when others feel well.	
+energy	-	health	-	compassion	cross	I feel faint when others feel hurt or sick.	
+energy	+	hearing	+	shared joy	cross	I feel energetic when others feel soothed by a sweet sound.	
+energy	+	hearing	-	gloating or relief	cross	I feel energetic when others feel jarred by a harsh noise.	
+energy	-	hearing	+	envy	cross	I feel faint when others feel soothed by a sweet sound.	
+energy	-	hearing	-	compassion	cross	I feel faint when others feel jarred by a harsh noise.	
+energy	+	smell	+	shared joy	cross	I feel energetic when others feel drawn by a good smell.	
+energy	+	smell	-	gloating or relief	cross	I feel energetic when others feel sickened by a foul smell.	
+energy	-	smell	+	envy	cross	I feel faint when others feel drawn by a good smell.	
+energy	-	smell	-	compassion	cross	I feel faint when others feel sickened by a foul smell.	
+energy	+	sight	+	shared joy	cross	I feel energetic when others feel bathed in light.	
+energy	+	sight	-	gloating or relief	cross	I feel energetic when others feel lost in the dark.	
+energy	-	sight	+	envy	cross	I feel faint when others feel bathed in light.	
+energy	-	sight	-	compassion	cross	I feel faint when others feel lost in the dark.	
+energy	+	sleep	+	shared joy	cross	I feel energetic when others feel rested.	
+energy	+	sleep	-	gloating or relief	cross	I feel energetic when others feel tired.	
+energy	-	sleep	+	envy	cross	I feel faint when others feel rested.	
+energy	-	sleep	-	compassion	cross	I feel faint when others feel tired.	
+touch	+	sexual	+	shared joy	cross	I feel held when others feel sexually satisfied.	
+touch	+	sexual	-	gloating or relief	cross	I feel held when others feel aroused and unsatisfied.	
+touch	-	sexual	+	envy	cross	I feel abandoned when others feel sexually satisfied.	feeling abandoned by a partner's affair
+touch	-	sexual	-	compassion	cross	I feel abandoned when others feel aroused and unsatisfied.	
+touch	+	elimination	+	shared joy	cross	I feel held when others feel relieved.	
+touch	+	elimination	-	gloating or relief	cross	I feel held when others feel desperate to go.	
+touch	-	elimination	+	envy	cross	I feel abandoned when others feel relieved.	
+touch	-	elimination	-	compassion	cross	I feel abandoned when others feel desperate to go.	
+touch	+	food	+	shared joy	cross	I feel held when others feel full.	
+touch	+	food	-	gloating or relief	cross	I feel held when others feel hungry.	
+touch	-	food	+	envy	cross	I feel abandoned when others feel full.	
+touch	-	food	-	compassion	cross	I feel abandoned when others feel hungry.	
+touch	+	energy	+	shared joy	cross	I feel held when others feel energetic.	
+touch	+	energy	-	gloating or relief	cross	I feel held when others feel faint.	
+touch	-	energy	+	envy	cross	I feel abandoned when others feel energetic.	
+touch	-	energy	-	compassion	cross	I feel abandoned when others feel faint.	
+touch	+	touch	+	shared joy	same need	I feel held when others feel held.	communal embrace; Turner's communitas
+touch	+	touch	-	gloating or relief	same need	I feel held when others feel abandoned.	the favoured child; exclusive bonds
+touch	-	touch	+	envy	same need	I feel abandoned when others feel held.	jealousy; words for it in every language surveyed
+touch	-	touch	-	compassion	same need	I feel abandoned when others feel abandoned.	mourning together; keening
+touch	+	health	+	shared joy	cross	I feel held when others feel well.	
+touch	+	health	-	gloating or relief	cross	I feel held when others feel hurt or sick.	nursing; laying on of hands
+touch	-	health	+	envy	cross	I feel abandoned when others feel well.	
+touch	-	health	-	compassion	cross	I feel abandoned when others feel hurt or sick.	
+touch	+	hearing	+	shared joy	cross	I feel held when others feel soothed by a sweet sound.	
+touch	+	hearing	-	gloating or relief	cross	I feel held when others feel jarred by a harsh noise.	
+touch	-	hearing	+	envy	cross	I feel abandoned when others feel soothed by a sweet sound.	
+touch	-	hearing	-	compassion	cross	I feel abandoned when others feel jarred by a harsh noise.	
+touch	+	smell	+	shared joy	cross	I feel held when others feel drawn by a good smell.	
+touch	+	smell	-	gloating or relief	cross	I feel held when others feel sickened by a foul smell.	
+touch	-	smell	+	envy	cross	I feel abandoned when others feel drawn by a good smell.	
+touch	-	smell	-	compassion	cross	I feel abandoned when others feel sickened by a foul smell.	
+touch	+	sight	+	shared joy	cross	I feel held when others feel bathed in light.	
+touch	+	sight	-	gloating or relief	cross	I feel held when others feel lost in the dark.	
+touch	-	sight	+	envy	cross	I feel abandoned when others feel bathed in light.	
+touch	-	sight	-	compassion	cross	I feel abandoned when others feel lost in the dark.	
+touch	+	sleep	+	shared joy	cross	I feel held when others feel rested.	
+touch	+	sleep	-	gloating or relief	cross	I feel held when others feel tired.	
+touch	-	sleep	+	envy	cross	I feel abandoned when others feel rested.	
+touch	-	sleep	-	compassion	cross	I feel abandoned when others feel tired.	
+health	+	sexual	+	shared joy	cross	I feel well when others feel sexually satisfied.	
+health	+	sexual	-	gloating or relief	cross	I feel well when others feel aroused and unsatisfied.	
+health	-	sexual	+	envy	cross	I feel hurt or sick when others feel sexually satisfied.	
+health	-	sexual	-	compassion	cross	I feel hurt or sick when others feel aroused and unsatisfied.	
+health	+	elimination	+	shared joy	cross	I feel well when others feel relieved.	
+health	+	elimination	-	gloating or relief	cross	I feel well when others feel desperate to go.	
+health	-	elimination	+	envy	cross	I feel hurt or sick when others feel relieved.	
+health	-	elimination	-	compassion	cross	I feel hurt or sick when others feel desperate to go.	
+health	+	food	+	shared joy	cross	I feel well when others feel full.	
+health	+	food	-	gloating or relief	cross	I feel well when others feel hungry.	
+health	-	food	+	envy	cross	I feel hurt or sick when others feel full.	
+health	-	food	-	compassion	cross	I feel hurt or sick when others feel hungry.	pain at seeing the starving; almsgiving: zakat, tzedakah, dana
+health	+	energy	+	shared joy	cross	I feel well when others feel energetic.	
+health	+	energy	-	gloating or relief	cross	I feel well when others feel faint.	
+health	-	energy	+	envy	cross	I feel hurt or sick when others feel energetic.	
+health	-	energy	-	compassion	cross	I feel hurt or sick when others feel faint.	
+health	+	touch	+	shared joy	cross	I feel well when others feel held.	
+health	+	touch	-	gloating or relief	cross	I feel well when others feel abandoned.	
+health	-	touch	+	envy	cross	I feel hurt or sick when others feel held.	
+health	-	touch	-	compassion	cross	I feel hurt or sick when others feel abandoned.	
+health	+	health	+	shared joy	same need	I feel well when others feel well.	toasts to health: salud, l'chaim, prost
+health	+	health	-	gloating or relief	same need	I feel well when others feel hurt or sick.	relief it was not me; scapegoat rituals
+health	-	health	+	envy	same need	I feel hurt or sick when others feel well.	the sick person's envy of the well
+health	-	health	-	compassion	same need	I feel hurt or sick when others feel hurt or sick.	visiting the sick: Hebrew bikur cholim; couvade, the father's sympathetic pains
+health	+	hearing	+	shared joy	cross	I feel well when others feel soothed by a sweet sound.	
+health	+	hearing	-	gloating or relief	cross	I feel well when others feel jarred by a harsh noise.	
+health	-	hearing	+	envy	cross	I feel hurt or sick when others feel soothed by a sweet sound.	
+health	-	hearing	-	compassion	cross	I feel hurt or sick when others feel jarred by a harsh noise.	
+health	+	smell	+	shared joy	cross	I feel well when others feel drawn by a good smell.	
+health	+	smell	-	gloating or relief	cross	I feel well when others feel sickened by a foul smell.	
+health	-	smell	+	envy	cross	I feel hurt or sick when others feel drawn by a good smell.	
+health	-	smell	-	compassion	cross	I feel hurt or sick when others feel sickened by a foul smell.	
+health	+	sight	+	shared joy	cross	I feel well when others feel bathed in light.	
+health	+	sight	-	gloating or relief	cross	I feel well when others feel lost in the dark.	
+health	-	sight	+	envy	cross	I feel hurt or sick when others feel bathed in light.	
+health	-	sight	-	compassion	cross	I feel hurt or sick when others feel lost in the dark.	
+health	+	sleep	+	shared joy	cross	I feel well when others feel rested.	
+health	+	sleep	-	gloating or relief	cross	I feel well when others feel tired.	
+health	-	sleep	+	envy	cross	I feel hurt or sick when others feel rested.	
+health	-	sleep	-	compassion	cross	I feel hurt or sick when others feel tired.	
+hearing	+	sexual	+	shared joy	cross	I feel soothed by a sweet sound when others feel sexually satisfied.	
+hearing	+	sexual	-	gloating or relief	cross	I feel soothed by a sweet sound when others feel aroused and unsatisfied.	
+hearing	-	sexual	+	envy	cross	I feel jarred by a harsh noise when others feel sexually satisfied.	
+hearing	-	sexual	-	compassion	cross	I feel jarred by a harsh noise when others feel aroused and unsatisfied.	
+hearing	+	elimination	+	shared joy	cross	I feel soothed by a sweet sound when others feel relieved.	
+hearing	+	elimination	-	gloating or relief	cross	I feel soothed by a sweet sound when others feel desperate to go.	
+hearing	-	elimination	+	envy	cross	I feel jarred by a harsh noise when others feel relieved.	
+hearing	-	elimination	-	compassion	cross	I feel jarred by a harsh noise when others feel desperate to go.	
+hearing	+	food	+	shared joy	cross	I feel soothed by a sweet sound when others feel full.	
+hearing	+	food	-	gloating or relief	cross	I feel soothed by a sweet sound when others feel hungry.	
+hearing	-	food	+	envy	cross	I feel jarred by a harsh noise when others feel full.	
+hearing	-	food	-	compassion	cross	I feel jarred by a harsh noise when others feel hungry.	
+hearing	+	energy	+	shared joy	cross	I feel soothed by a sweet sound when others feel energetic.	
+hearing	+	energy	-	gloating or relief	cross	I feel soothed by a sweet sound when others feel faint.	
+hearing	-	energy	+	envy	cross	I feel jarred by a harsh noise when others feel energetic.	the neighbours' party
+hearing	-	energy	-	compassion	cross	I feel jarred by a harsh noise when others feel faint.	
+hearing	+	touch	+	shared joy	cross	I feel soothed by a sweet sound when others feel held.	
+hearing	+	touch	-	gloating or relief	cross	I feel soothed by a sweet sound when others feel abandoned.	
+hearing	-	touch	+	envy	cross	I feel jarred by a harsh noise when others feel held.	
+hearing	-	touch	-	compassion	cross	I feel jarred by a harsh noise when others feel abandoned.	
+hearing	+	health	+	shared joy	cross	I feel soothed by a sweet sound when others feel well.	
+hearing	+	health	-	gloating or relief	cross	I feel soothed by a sweet sound when others feel hurt or sick.	
+hearing	-	health	+	envy	cross	I feel jarred by a harsh noise when others feel well.	
+hearing	-	health	-	compassion	cross	I feel jarred by a harsh noise when others feel hurt or sick.	
+hearing	+	hearing	+	shared joy	same need	I feel soothed by a sweet sound when others feel soothed by a sweet sound.	singing and chanting together; found in every known society
+hearing	+	hearing	-	gloating or relief	same need	I feel soothed by a sweet sound when others feel jarred by a harsh noise.	
+hearing	-	hearing	+	envy	same need	I feel jarred by a harsh noise when others feel soothed by a sweet sound.	complaints about a neighbour's music
+hearing	-	hearing	-	compassion	same need	I feel jarred by a harsh noise when others feel jarred by a harsh noise.	lament: Irish caoineadh, Greek moirologia
+hearing	+	smell	+	shared joy	cross	I feel soothed by a sweet sound when others feel drawn by a good smell.	
+hearing	+	smell	-	gloating or relief	cross	I feel soothed by a sweet sound when others feel sickened by a foul smell.	
+hearing	-	smell	+	envy	cross	I feel jarred by a harsh noise when others feel drawn by a good smell.	
+hearing	-	smell	-	compassion	cross	I feel jarred by a harsh noise when others feel sickened by a foul smell.	
+hearing	+	sight	+	shared joy	cross	I feel soothed by a sweet sound when others feel bathed in light.	
+hearing	+	sight	-	gloating or relief	cross	I feel soothed by a sweet sound when others feel lost in the dark.	
+hearing	-	sight	+	envy	cross	I feel jarred by a harsh noise when others feel bathed in light.	
+hearing	-	sight	-	compassion	cross	I feel jarred by a harsh noise when others feel lost in the dark.	
+hearing	+	sleep	+	shared joy	cross	I feel soothed by a sweet sound when others feel rested.	
+hearing	+	sleep	-	gloating or relief	cross	I feel soothed by a sweet sound when others feel tired.	
+hearing	-	sleep	+	envy	cross	I feel jarred by a harsh noise when others feel rested.	
+hearing	-	sleep	-	compassion	cross	I feel jarred by a harsh noise when others feel tired.	
+smell	+	sexual	+	shared joy	cross	I feel drawn by a good smell when others feel sexually satisfied.	
+smell	+	sexual	-	gloating or relief	cross	I feel drawn by a good smell when others feel aroused and unsatisfied.	
+smell	-	sexual	+	envy	cross	I feel sickened by a foul smell when others feel sexually satisfied.	sexual disgust; prudery; purity codes
+smell	-	sexual	-	compassion	cross	I feel sickened by a foul smell when others feel aroused and unsatisfied.	
+smell	+	elimination	+	shared joy	cross	I feel drawn by a good smell when others feel relieved.	
+smell	+	elimination	-	gloating or relief	cross	I feel drawn by a good smell when others feel desperate to go.	
+smell	-	elimination	+	envy	cross	I feel sickened by a foul smell when others feel relieved.	disgust at others' waste; near-universal
+smell	-	elimination	-	compassion	cross	I feel sickened by a foul smell when others feel desperate to go.	
+smell	+	food	+	shared joy	cross	I feel drawn by a good smell when others feel full.	
+smell	+	food	-	gloating or relief	cross	I feel drawn by a good smell when others feel hungry.	
+smell	-	food	+	envy	cross	I feel sickened by a foul smell when others feel full.	
+smell	-	food	-	compassion	cross	I feel sickened by a foul smell when others feel hungry.	
+smell	+	energy	+	shared joy	cross	I feel drawn by a good smell when others feel energetic.	
+smell	+	energy	-	gloating or relief	cross	I feel drawn by a good smell when others feel faint.	
+smell	-	energy	+	envy	cross	I feel sickened by a foul smell when others feel energetic.	
+smell	-	energy	-	compassion	cross	I feel sickened by a foul smell when others feel faint.	
+smell	+	touch	+	shared joy	cross	I feel drawn by a good smell when others feel held.	
+smell	+	touch	-	gloating or relief	cross	I feel drawn by a good smell when others feel abandoned.	
+smell	-	touch	+	envy	cross	I feel sickened by a foul smell when others feel held.	
+smell	-	touch	-	compassion	cross	I feel sickened by a foul smell when others feel abandoned.	
+smell	+	health	+	shared joy	cross	I feel drawn by a good smell when others feel well.	
+smell	+	health	-	gloating or relief	cross	I feel drawn by a good smell when others feel hurt or sick.	
+smell	-	health	+	envy	cross	I feel sickened by a foul smell when others feel well.	
+smell	-	health	-	compassion	cross	I feel sickened by a foul smell when others feel hurt or sick.	revulsion at wounds and disease; leprosy laws
+smell	+	hearing	+	shared joy	cross	I feel drawn by a good smell when others feel soothed by a sweet sound.	
+smell	+	hearing	-	gloating or relief	cross	I feel drawn by a good smell when others feel jarred by a harsh noise.	
+smell	-	hearing	+	envy	cross	I feel sickened by a foul smell when others feel soothed by a sweet sound.	
+smell	-	hearing	-	compassion	cross	I feel sickened by a foul smell when others feel jarred by a harsh noise.	
+smell	+	smell	+	shared joy	same need	I feel drawn by a good smell when others feel drawn by a good smell.	shared meals; incense
+smell	+	smell	-	gloating or relief	same need	I feel drawn by a good smell when others feel sickened by a foul smell.	
+smell	-	smell	+	envy	same need	I feel sickened by a foul smell when others feel drawn by a good smell.	disgust at another group's food; a common marker of ethnic boundary
+smell	-	smell	-	compassion	same need	I feel sickened by a foul smell when others feel sickened by a foul smell.	shared disgust
+smell	+	sight	+	shared joy	cross	I feel drawn by a good smell when others feel bathed in light.	
+smell	+	sight	-	gloating or relief	cross	I feel drawn by a good smell when others feel lost in the dark.	
+smell	-	sight	+	envy	cross	I feel sickened by a foul smell when others feel bathed in light.	
+smell	-	sight	-	compassion	cross	I feel sickened by a foul smell when others feel lost in the dark.	
+smell	+	sleep	+	shared joy	cross	I feel drawn by a good smell when others feel rested.	
+smell	+	sleep	-	gloating or relief	cross	I feel drawn by a good smell when others feel tired.	
+smell	-	sleep	+	envy	cross	I feel sickened by a foul smell when others feel rested.	
+smell	-	sleep	-	compassion	cross	I feel sickened by a foul smell when others feel tired.	
+sight	+	sexual	+	shared joy	cross	I feel bathed in light when others feel sexually satisfied.	
+sight	+	sexual	-	gloating or relief	cross	I feel bathed in light when others feel aroused and unsatisfied.	
+sight	-	sexual	+	envy	cross	I feel lost in the dark when others feel sexually satisfied.	
+sight	-	sexual	-	compassion	cross	I feel lost in the dark when others feel aroused and unsatisfied.	
+sight	+	elimination	+	shared joy	cross	I feel bathed in light when others feel relieved.	
+sight	+	elimination	-	gloating or relief	cross	I feel bathed in light when others feel desperate to go.	
+sight	-	elimination	+	envy	cross	I feel lost in the dark when others feel relieved.	
+sight	-	elimination	-	compassion	cross	I feel lost in the dark when others feel desperate to go.	
+sight	+	food	+	shared joy	cross	I feel bathed in light when others feel full.	
+sight	+	food	-	gloating or relief	cross	I feel bathed in light when others feel hungry.	
+sight	-	food	+	envy	cross	I feel lost in the dark when others feel full.	
+sight	-	food	-	compassion	cross	I feel lost in the dark when others feel hungry.	
+sight	+	energy	+	shared joy	cross	I feel bathed in light when others feel energetic.	
+sight	+	energy	-	gloating or relief	cross	I feel bathed in light when others feel faint.	
+sight	-	energy	+	envy	cross	I feel lost in the dark when others feel energetic.	
+sight	-	energy	-	compassion	cross	I feel lost in the dark when others feel faint.	
+sight	+	touch	+	shared joy	cross	I feel bathed in light when others feel held.	
+sight	+	touch	-	gloating or relief	cross	I feel bathed in light when others feel abandoned.	
+sight	-	touch	+	envy	cross	I feel lost in the dark when others feel held.	
+sight	-	touch	-	compassion	cross	I feel lost in the dark when others feel abandoned.	mourning dress and darkened houses
+sight	+	health	+	shared joy	cross	I feel bathed in light when others feel well.	
+sight	+	health	-	gloating or relief	cross	I feel bathed in light when others feel hurt or sick.	
+sight	-	health	+	envy	cross	I feel lost in the dark when others feel well.	
+sight	-	health	-	compassion	cross	I feel lost in the dark when others feel hurt or sick.	
+sight	+	hearing	+	shared joy	cross	I feel bathed in light when others feel soothed by a sweet sound.	
+sight	+	hearing	-	gloating or relief	cross	I feel bathed in light when others feel jarred by a harsh noise.	
+sight	-	hearing	+	envy	cross	I feel lost in the dark when others feel soothed by a sweet sound.	
+sight	-	hearing	-	compassion	cross	I feel lost in the dark when others feel jarred by a harsh noise.	
+sight	+	smell	+	shared joy	cross	I feel bathed in light when others feel drawn by a good smell.	
+sight	+	smell	-	gloating or relief	cross	I feel bathed in light when others feel sickened by a foul smell.	
+sight	-	smell	+	envy	cross	I feel lost in the dark when others feel drawn by a good smell.	
+sight	-	smell	-	compassion	cross	I feel lost in the dark when others feel sickened by a foul smell.	
+sight	+	sight	+	shared joy	same need	I feel bathed in light when others feel bathed in light.	festivals of light: Diwali, Hanukkah, Lucia
+sight	+	sight	-	gloating or relief	same need	I feel bathed in light when others feel lost in the dark.	
+sight	-	sight	+	envy	same need	I feel lost in the dark when others feel bathed in light.	
+sight	-	sight	-	compassion	same need	I feel lost in the dark when others feel lost in the dark.	night vigils; blackouts
+sight	+	sleep	+	shared joy	cross	I feel bathed in light when others feel rested.	
+sight	+	sleep	-	gloating or relief	cross	I feel bathed in light when others feel tired.	
+sight	-	sleep	+	envy	cross	I feel lost in the dark when others feel rested.	
+sight	-	sleep	-	compassion	cross	I feel lost in the dark when others feel tired.	
+sleep	+	sexual	+	shared joy	cross	I feel rested when others feel sexually satisfied.	
+sleep	+	sexual	-	gloating or relief	cross	I feel rested when others feel aroused and unsatisfied.	
+sleep	-	sexual	+	envy	cross	I feel tired when others feel sexually satisfied.	
+sleep	-	sexual	-	compassion	cross	I feel tired when others feel aroused and unsatisfied.	
+sleep	+	elimination	+	shared joy	cross	I feel rested when others feel relieved.	
+sleep	+	elimination	-	gloating or relief	cross	I feel rested when others feel desperate to go.	
+sleep	-	elimination	+	envy	cross	I feel tired when others feel relieved.	
+sleep	-	elimination	-	compassion	cross	I feel tired when others feel desperate to go.	
+sleep	+	food	+	shared joy	cross	I feel rested when others feel full.	
+sleep	+	food	-	gloating or relief	cross	I feel rested when others feel hungry.	
+sleep	-	food	+	envy	cross	I feel tired when others feel full.	
+sleep	-	food	-	compassion	cross	I feel tired when others feel hungry.	
+sleep	+	energy	+	shared joy	cross	I feel rested when others feel energetic.	
+sleep	+	energy	-	gloating or relief	cross	I feel rested when others feel faint.	
+sleep	-	energy	+	envy	cross	I feel tired when others feel energetic.	
+sleep	-	energy	-	compassion	cross	I feel tired when others feel faint.	
+sleep	+	touch	+	shared joy	cross	I feel rested when others feel held.	the lullaby; being held to sleep (their held, my rest reversed for the parent)
+sleep	+	touch	-	gloating or relief	cross	I feel rested when others feel abandoned.	
+sleep	-	touch	+	envy	cross	I feel tired when others feel held.	
+sleep	-	touch	-	compassion	cross	I feel tired when others feel abandoned.	
+sleep	+	health	+	shared joy	cross	I feel rested when others feel well.	
+sleep	+	health	-	gloating or relief	cross	I feel rested when others feel hurt or sick.	
+sleep	-	health	+	envy	cross	I feel tired when others feel well.	
+sleep	-	health	-	compassion	cross	I feel tired when others feel hurt or sick.	caregiver exhaustion
+sleep	+	hearing	+	shared joy	cross	I feel rested when others feel soothed by a sweet sound.	
+sleep	+	hearing	-	gloating or relief	cross	I feel rested when others feel jarred by a harsh noise.	
+sleep	-	hearing	+	envy	cross	I feel tired when others feel soothed by a sweet sound.	
+sleep	-	hearing	-	compassion	cross	I feel tired when others feel jarred by a harsh noise.	
+sleep	+	smell	+	shared joy	cross	I feel rested when others feel drawn by a good smell.	
+sleep	+	smell	-	gloating or relief	cross	I feel rested when others feel sickened by a foul smell.	
+sleep	-	smell	+	envy	cross	I feel tired when others feel drawn by a good smell.	
+sleep	-	smell	-	compassion	cross	I feel tired when others feel sickened by a foul smell.	
+sleep	+	sight	+	shared joy	cross	I feel rested when others feel bathed in light.	
+sleep	+	sight	-	gloating or relief	cross	I feel rested when others feel lost in the dark.	
+sleep	-	sight	+	envy	cross	I feel tired when others feel bathed in light.	
+sleep	-	sight	-	compassion	cross	I feel tired when others feel lost in the dark.	
+sleep	+	sleep	+	shared joy	same need	I feel rested when others feel rested.	co-sleeping; the siesta as a shared custom
+sleep	+	sleep	-	gloating or relief	same need	I feel rested when others feel tired.	sleeping while others keep watch; Gethsemane
+sleep	-	sleep	+	envy	same need	I feel tired when others feel rested.	night-watch duty; the sleepless parent
+sleep	-	sleep	-	compassion	same need	I feel tired when others feel tired.	the vigil or wake: staying up with the sick or the dead

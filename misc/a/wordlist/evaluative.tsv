@@ -1,0 +1,1507 @@
+abandon	-	1	
+abhors	-	3	
+abject	-	3	
+abstruse	-	2	
+absurd	-	3	
+abuse	-	3	
+accept	+	1	machine accepts an input
+acceptable	+	2	
+acceptance	+	1	
+accepted	+	1	
+accessible	+	1	reachable, in technical sense
+accident	-	1	
+accidentally	-	1	
+accomplish	+	1	
+accomplished	+	2	
+accuracy	+	1	numerical accuracy as a measure
+accurate	+	2	
+accurately	+	2	
+achieve	+	1	
+achieved	+	1	
+achievement	+	2	
+achievements	+	2	
+achieving	+	1	
+adaptable	+	2	
+addicted	-	2	
+adeptly	+	3	
+admire	+	3	
+advance	+	1	
+advanced	+	1	advanced level, descriptive
+advancement	+	2	
+advances	+	1	
+advantage	+	2	
+advantageous	+	3	
+advantages	+	2	
+adversarial	-	1	adversarial examples, adversary in cryptography
+aesthetic	+	2	
+aesthetical	+	1	
+aesthetically	+	2	
+aesthetics	+	1	
+afficionados	+	1	
+affirmed	+	1	
+afraid	-	3	
+agitated	-	3	
+agree	+	2	two values agree, i.e. match
+agreed	+	2	
+agreeing	+	2	
+agreement	+	2	agreement of values
+agrees	+	2	values agree, i.e. match
+aha	+	2	
+airtight	+	2	
+alarmed	-	3	
+alarming	-	3	
+alive	+	1	
+alone	-	1	
+amateur	-	1	
+amateurs	-	1	
+amazed	+	3	
+amazing	+	3	
+amazingly	+	3	
+ambiguity	-	1	
+ambiguous	-	1	
+ambition	+	2	
+ambitious	+	2	
+amenable	+	1	amenable group
+ample	+	1	
+amuse	+	3	
+amusing	+	3	
+anarchy	-	2	
+annoy	-	3	
+annoying	-	3	
+anomalies	-	1	
+antagonism	-	3	
+anxiety	-	3	
+apologize	-	1	
+appeal	+	2	appeal to a theorem
+appealed	+	2	
+appealing	+	3	appealing to a result
+appreciate	+	3	
+appreciated	+	3	
+appreciation	+	3	
+approachable	+	2	
+appropriate	+	2	
+aptitudes	+	1	
+arbitrarily	-	1	technical: for any choice
+arbitrary	-	1	technical: any, unrestricted
+articulate	+	1	verb: to state
+artificial	-	1	artificial intelligence
+artistic	+	1	
+ass	-	2	
+asset	+	2	financial asset
+attitude	0	1	
+attitudes	0	1	
+attract	+	1	attracting fixed point
+attracted	+	2	
+attractive	+	3	attractive force
+attuned	+	1	
+average	0	1	arithmetic mean
+award	+	1	
+awarded	+	1	
+awards	+	1	
+awesome	+	3	
+awful	-	3	
+awfully	-	2	intensifier
+backward	-	1	direction
+backwards	-	1	direction
+bad	-	3	
+barrier	-	1	barrier in complexity or physics
+barriers	-	1	barrier in complexity or physics
+basic	0	1	elementary, descriptive
+battling	-	1	
+beautiful	+	3	
+beautifully	+	3	
+beauty	+	3	
+bedrock	+	1	
+beholden	-	1	
+belittling	-	3	
+benefactors	+	2	
+benefit	+	3	
+bespoke	+	1	
+best	+	3	best possible bound
+better	+	3	better bound
+bewildering	-	2	
+biases	-	2	statistical or model bias
+bingo	+	2	
+bizarre	0	3	
+blame	-	3	
+bleak	-	3	
+blind	-	1	blindfold chess, blind signature
+blinders	-	2	
+blocked	-	1	
+bode	0	1	
+boldly	+	2	
+bonehead	-	3	
+bored	-	3	
+boredom	-	3	
+boring	-	3	
+bother	-	2	
+bothered	-	2	
+bothers	-	2	
+bottleneck	-	2	
+boy	0	1	a male child
+bravado	-	2	
+breach	-	2	security breach
+breakdown	-	1	breakdown into parts
+breakthrough	+	3	
+breakthroughs	+	3	
+bright	+	2	light or colour
+brightly	+	1	light or colour
+brilliant	+	3	
+brittle	-	2	
+broke	-	1	broke a cipher or symmetry
+broken	-	2	broken cipher, broken symmetry
+brooding	-	2	
+brute	-	1	brute force search
+bug	-	2	software defect
+bugs	-	2	software defects
+bullshit	-	3	
+burden	-	3	
+busy	-	1	busy beaver
+calm	+	2	
+calms	+	2	
+canonical	+	1	canonical form or map
+capable	+	2	
+care	+	2	
+cared	+	2	
+careful	+	2	
+carefully	+	2	
+carelessly	-	3	
+cares	+	2	
+caution	0	1	
+cautious	0	2	
+cavalier	-	3	
+celebrate	+	3	
+celebrated	+	3	
+celebration	+	3	
+celebrations	+	3	
+censored	-	2	
+central	+	1	central limit theorem, centre
+challenge	0	2	challenge problem, cryptographic challenge
+challenged	0	2	
+challenges	0	2	
+challenging	0	2	
+chaos	-	2	chaos theory
+chaotic	-	2	chaotic dynamical system
+cheap	0	2	low computational cost
+cheaper	0	1	lower cost
+cheat	-	3	
+cheater	-	3	
+cheating	-	3	
+cheats	-	3	
+choking	-	1	
+circular	-	1	shape; circular argument
+circumspect	0	1	
+clarified	+	1	
+clarifying	+	2	
+clash	-	2	
+classic	+	2	standard, well known
+classical	0	1	classical versus quantum or modern
+clean	+	2	
+cleaner	+	2	
+clear	+	2	
+clearly	+	1	discourse marker in proofs
+clever	+	3	
+clicked	+	1	clicked a button
+clouded	-	2	
+clunky	-	3	
+collaborative	+	1	
+collapse	-	1	hierarchy or wavefunction collapse
+colorful	+	1	literally coloured
+colossal	0	1	size
+comfortable	+	3	
+comforting	+	3	
+committed	+	1	commitment scheme
+compatible	+	1	compatible structures
+compelling	+	3	
+competent	+	2	
+competitive	0	1	competitions, descriptive
+complex	-	1	complex numbers
+complexities	-	1	complexity classes
+complicated	-	2	
+complications	-	2	
+comprehensible	+	2	
+concern	-	2	concerns, i.e. is about
+concerned	-	2	concerned with, i.e. about
+concerns	-	2	concerns, i.e. is about
+conclusive	+	2	
+concrete	+	1	opposite of abstract
+confidence	+	1	statistical confidence
+confident	+	2	
+confidently	+	2	
+conflate	-	1	
+conflating	-	1	
+conflicting	-	1	
+confused	-	3	
+confusing	-	3	
+confusion	-	3	
+conservative	0	1	conservative extension or estimate
+consistency	+	1	logical consistency
+consistent	+	1	logically consistent
+consolations	+	2	
+conspiracies	-	2	
+conspiracy	-	2	
+constructive	+	1	constructive mathematics
+consuming	-	1	
+contamination	-	2	data contamination
+content	+	1	usually subject matter
+contention	-	1	
+contentious	-	3	
+contradictory	-	1	logical contradiction
+contrarian	0	2	
+contribution	+	1	
+contributions	+	1	
+contrived	-	3	
+controversial	-	2	
+controversy	-	2	
+convenient	+	2	
+conventional	0	1	
+convinced	+	1	
+convincing	+	2	
+cool	+	3	temperature
+correct	+	3	formally correct proof
+corrected	+	1	error correction
+correcting	+	1	error-correcting codes
+correction	+	1	error correction, correction term
+correctly	+	3	
+correctness	+	2	formal correctness
+corrects	+	1	error correction
+corruptions	-	2	data corruption
+cost	-	1	computational cost
+costly	-	2	
+costs	-	1	computational cost
+counterintuitive	0	2	
+coup	+	1	
+craft	+	1	
+craftsmanship	+	2	
+crank	-	2	turn the crank
+crap	-	3	
+crash	-	1	
+crashed	-	1	
+crashing	-	1	
+crazy	0	3	
+creaky	-	2	
+creative	+	3	
+creativity	+	3	
+credibility	+	2	
+credit	+	2	financial or course credit
+crises	-	3	
+crisis	-	3	foundational crisis as a name
+critical	0	2	critical point; also crucial
+critically	0	1	
+criticism	-	2	
+critique	-	1	
+crowning	+	2	
+crucial	+	3	
+crude	-	2	crude estimate
+crux	+	1	
+cry	-	2	
+cure	+	1	
+curiosity	+	2	
+curious	+	2	
+cute	+	3	
+damn	0	2	
+danger	-	3	
+dangerous	-	3	
+dangers	-	3	
+dark	-	1	dark matter, colour
+darn	0	2	
+dead	-	1	dead end
+dear	+	2	
+death	-	1	
+debatable	0	2	
+decent	+	3	
+decisive	+	2	
+decisively	+	2	
+decline	-	1	
+dedicated	+	2	dedicated to a purpose
+deep	+	2	deep learning, depth
+deepened	+	1	
+deeper	+	2	depth, literal
+deepest	+	2	
+deeply	+	1	
+defeat	-	2	
+defeats	-	2	
+delay	-	1	
+delicate	0	2	delicate argument, i.e. subtle
+deliciousness	+	3	
+demon	-	1	Maxwell's demon
+denigrating	-	3	
+deny	-	1	
+depth	+	1	circuit depth, literal depth
+derogatory	-	3	
+deserves	+	2	
+desire	+	2	
+desperate	-	3	
+destroy	-	2	
+destroyed	-	2	
+destroying	-	2	
+destroys	-	2	
+destructive	-	3	destructive interference
+detour	-	1	
+devastating	-	3	
+devious	-	3	
+devoid	-	2	
+devote	+	1	
+devoted	+	2	
+difficult	-	2	
+difficulties	-	2	
+difficulty	-	2	
+dirty	-	2	
+disabuse	-	1	
+disadvantage	-	3	
+disagree	-	2	
+disappointed	-	3	
+disappointment	-	3	
+disaster	-	3	
+disastrous	-	3	
+disgusting	-	3	
+disillusioned	-	3	
+disjointed	-	2	
+dismissively	-	3	
+disorder	-	1	physical disorder
+disordered	-	1	disordered systems
+dispute	-	2	
+disputed	-	2	
+disqualifying	-	2	
+disruption	-	2	
+dissatisfied	-	3	
+disservice	-	3	
+distinguished	+	2	distinguished element or point
+diversity	+	1	
+divine	+	2	
+divisive	-	3	
+doable	+	2	
+dodge	-	1	
+doomed	-	3	
+doubt	-	2	
+doubters	-	2	
+downhill	-	1	direction
+downside	-	3	
+downsides	-	3	
+drag	-	1	physical drag, drag a point
+dragged	-	1	
+dramatic	0	2	
+dramatically	0	2	
+dread	-	3	
+dreaded	-	3	
+dream	+	2	
+dreamed	+	2	
+dreaming	+	1	
+dreams	+	2	
+dry	-	1	
+dull	-	3	
+dumb	-	3	
+ease	+	2	
+easier	+	2	
+easiest	+	2	
+easily	+	2	
+easy	+	2	
+eccentric	0	2	orbital eccentricity
+economical	+	2	
+educated	+	1	educated guess
+effective	+	2	effective bound, i.e. computable
+effectively	+	1	in effect; computably
+effectiveness	+	2	
+efficiency	+	2	computational efficiency
+efficient	+	2	polynomial-time
+efficiently	+	2	in polynomial time
+elaborate	0	1	verb: to expand on
+elegance	+	3	
+elegant	+	3	
+elementary	0	1	elementary proof or function
+elite	+	2	
+eloquent	+	3	
+embarrassing	-	3	
+embrace	+	2	
+eminently	+	2	
+emotional	0	2	
+empathy	+	2	
+empowering	+	3	
+empty	-	1	empty set
+encourage	+	2	
+encouraged	+	2	
+encourages	+	2	
+encumbered	-	2	
+endorse	+	3	
+enduring	+	2	
+enemies	-	3	
+enemy	-	3	
+engage	+	1	
+engaging	+	2	
+enigma	0	1	Enigma cipher machine
+enjoy	+	3	enjoys a property
+enjoyable	+	3	
+enjoyed	+	3	
+enjoying	+	3	
+enjoys	+	3	enjoys a property
+enormous	0	1	size
+enormously	0	1	intensifier
+enriched	+	1	enriched category
+enrichment	+	1	
+entertaining	+	3	
+enthusiasm	+	3	
+enthusiastic	+	3	
+enthusiasts	+	2	
+entitled	-	1	titled
+error	-	2	error term, error correction
+errors	-	2	error rates
+esoteric	-	2	
+essence	+	1	
+essential	+	2	essential singularity
+essentials	+	1	
+eureka	+	2	
+excellent	+	3	
+exceptional	+	2	exceptional cases or groups
+exceptionally	+	2	
+excited	+	3	excited state
+exciting	+	3	
+exhausted	-	2	exhausted all cases
+exhausting	-	3	
+exhaustion	-	2	method of exhaustion
+exotic	0	2	exotic spheres
+expense	-	1	
+expensive	-	2	computationally expensive
+experienced	+	1	verb: underwent
+expert	+	2	
+expertise	+	2	
+experts	+	2	
+exploit	0	1	use; security exploit
+exploits	0	1	uses; security exploits
+expressive	+	1	expressive power of a language
+extraordinarily	+	2	
+extreme	0	1	extreme value
+fail	-	2	a condition fails
+failed	-	2	
+failing	-	2	
+fails	-	2	a condition fails
+failure	-	3	
+fair	+	2	fair coin
+faith	+	1	
+fake	-	3	
+fallacy	-	3	
+false	-	2	logical truth value
+falsity	-	1	logical truth value
+fame	+	2	
+familiar	+	1	
+famous	+	2	
+famously	+	2	
+fan	+	2	
+fanatic	0	2	
+fancier	0	2	
+fancy	0	2	
+fantastic	+	3	
+fantastically	+	3	
+fascinated	+	3	
+fascinating	+	3	
+fashioned	-	1	
+fast	+	1	speed, descriptive
+faster	+	1	speed, descriptive
+fastest	+	1	speed, descriptive
+fault	-	3	fault tolerance
+favor	+	2	
+favoring	+	2	
+favorite	+	3	
+fear	-	3	
+fearlessness	+	2	
+feasibility	+	1	computational feasibility
+feasible	+	2	feasible computation or region
+feat	+	2	
+feeling	0	1	
+feelings	0	1	
+fertile	+	2	
+fight	-	2	
+fighting	-	2	
+fights	-	2	
+fine	+	2	fine-grained, fine structure
+finicky	-	3	
+fitting	+	1	curve fitting
+flaw	-	3	
+flawed	-	3	
+flawless	+	3	
+flaws	-	3	
+flexibility	+	2	
+flexible	+	2	
+flippantly	-	3	
+floored	0	2	
+flourish	+	2	
+fluent	+	2	
+fog	-	1	
+fogies	-	2	
+fond	+	3	
+fool	-	3	
+fooled	-	2	
+fooling	-	2	
+foolishly	-	3	
+fools	-	3	
+forced	-	1	forced by the axioms
+fortitude	+	2	
+fortunate	+	3	
+fortunately	+	3	
+fortunes	+	1	
+fought	-	2	
+foundational	+	1	foundations of mathematics
+fragile	-	2	
+frank	+	1	also a first name
+free	+	1	free group, free variable
+freedom	+	2	degrees of freedom
+freely	+	1	freely generated
+frenetic	-	2	
+friction	-	1	physical friction
+friend	+	2	
+friendly	+	3	
+friends	+	2	
+friendship	+	2	
+friendships	+	2	
+frivolous	-	3	
+fruitful	+	3	
+frustrated	-	3	frustrated system in physics
+frustrating	-	3	
+frustration	-	3	
+fudge	-	2	
+fulfilled	+	2	condition fulfilled
+fulfilling	+	3	
+fulfillment	+	3	
+fulfills	+	1	fulfills a condition
+fun	+	3	
+fundamental	+	2	fundamental group or theorem
+fundamentally	+	1	
+fundamentals	+	1	
+funny	+	3	
+fuss	-	2	
+fuzzy	-	1	fuzzy logic
+gain	+	1	
+gaining	+	1	
+galvanize	+	2	
+gamed	-	2	
+gaming	-	1	playing games
+gap	-	1	spectral gap, gap in proof
+gaps	-	1	gaps between primes
+garbage	-	3	
+generic	0	1	generic point or filter
+generous	+	3	
+genius	+	3	
+genuine	+	2	
+genuinely	+	2	
+germane	+	1	
+glad	+	3	
+glazed	-	1	
+god	0	1	
+gold	+	1	gold medal
+golden	+	1	golden ratio
+good	+	3	
+goodness	+	2	
+goons	-	3	
+gosh	0	2	
+gospel	0	1	
+graceful	+	3	
+gracefully	+	3	
+grand	+	2	grand unified theory
+grander	+	2	
+grateful	+	3	
+gratified	+	3	
+great	+	3	
+greater	0	1	greater than, comparison
+greatest	+	2	greatest common divisor
+greatly	+	1	
+greatness	+	3	
+greats	+	3	
+greedy	-	1	greedy algorithm
+greybeards	0	1	
+grin	+	1	
+grind	-	2	
+grinding	-	2	
+gritty	0	1	
+grounded	+	1	
+hallucinated	-	2	AI model output error
+hallucinating	-	2	AI model output error
+happy	+	3	
+hard	-	2	NP-hard; hard versus soft
+hardcore	0	2	
+harder	-	2	
+hardest	-	2	
+hardness	0	1	computational hardness
+harmful	-	3	
+harmonies	+	2	musical harmony
+harmony	+	2	musical harmony
+hate	-	3	
+health	+	1	
+healthier	+	2	
+healthy	+	2	
+heartbreaking	-	3	
+heaven	+	2	
+heavens	0	1	the sky, astronomy
+heavy	-	1	weight
+heck	0	2	
+hell	0	2	
+help	+	2	
+helped	+	2	
+helpful	+	3	
+helping	+	2	
+helps	+	2	
+hero	+	3	
+highbrow	0	2	
+highlight	+	1	
+highlights	+	1	
+holistic	+	1	
+hone	+	1	
+honed	+	1	
+honest	+	3	honest verifier or party
+honestly	+	1	discourse marker
+hope	+	2	
+hopeful	+	3	
+hopefully	+	2	
+hopeless	-	3	
+hoping	+	2	
+horrendous	-	3	
+horrible	-	3	
+humble	+	2	
+humility	+	2	
+hurdle	-	2	
+hurdles	-	2	
+hurts	-	3	
+hyping	-	2	
+hysterical	0	2	
+iconic	+	2	
+ideal	+	2	ideal of a ring
+idealistic	0	2	
+idealize	0	1	
+idealized	0	1	simplified model
+ideally	+	2	
+ideals	0	1	ideals of a ring
+illuminating	+	3	
+illusion	-	2	
+imagination	+	1	
+impact	+	1	physical impact
+impactful	+	3	
+importance	+	3	
+important	+	3	
+imposing	0	1	imposing a condition
+impossibilities	-	1	impossibility results
+impossibility	-	1	impossibility theorems
+impossible	-	2	provably impossible
+imposter	-	2	
+impractical	-	3	
+imprecise	-	2	
+impressed	+	3	
+impression	0	1	
+improbable	0	1	low probability
+improve	+	2	improve a bound
+improved	+	2	
+improvement	+	2	
+improvements	+	2	
+improves	+	2	
+improving	+	2	
+inability	-	2	
+incidental	-	1	
+incoherence	-	3	
+incoherent	-	3	
+incompatible	-	1	incompatible axioms
+incomplete	-	1	incompleteness in logic
+incomprehensible	-	3	
+inconceivable	0	2	
+inconsistencies	-	1	logical inconsistency
+inconsistency	-	1	logical inconsistency
+inconsistent	-	1	logically inconsistent
+incorrect	-	3	
+incredible	+	3	
+incredibly	+	2	intensifier
+incremental	-	1	step by step
+indestructibility	+	1	set-theoretic indestructibility
+indestructible	+	1	indestructible large cardinal
+inefficient	-	2	
+infeasible	-	2	computationally infeasible
+inflate	-	1	
+influential	+	2	
+informative	+	2	
+ingenious	+	3	
+ingenuity	+	3	
+inhibits	-	1	
+insane	0	3	
+insight	+	2	
+insightful	+	3	
+insights	+	2	
+inspirations	+	2	
+inspire	+	3	
+inspired	+	3	
+inspiring	+	3	
+instructive	+	3	
+insult	-	3	
+insulted	-	3	
+insulting	-	3	
+intellectual	0	1	
+intellectualism	0	1	
+intellectually	0	1	
+intelligence	+	1	artificial intelligence
+intelligent	+	2	
+intelligently	+	2	
+intelligible	+	2	
+interest	+	2	financial interest
+interested	+	2	
+interesting	+	3	
+interestingly	+	3	
+interests	+	1	
+interfere	-	1	wave interference
+interfered	-	1	
+interference	-	1	wave interference
+intimidating	-	3	
+intractable	-	2	computational intractability
+intrigued	+	3	
+intriguing	+	3	
+intuitive	+	2	
+intuitively	+	1	
+invalid	-	2	logically invalid
+invalidates	-	2	
+invaluable	+	3	
+inventive	+	3	
+inviting	+	2	
+involved	0	1	usually takes part in
+ironically	0	1	
+irony	0	1	
+irrational	-	1	irrational numbers
+irrationality	-	1	irrationality of a number
+irrelevant	-	2	
+isolated	-	1	isolated point
+isolation	-	1	
+issue	-	1	journal issue
+issues	-	1	
+jackpot	+	2	
+jargon	-	2	
+jealously	-	3	
+joke	0	2	
+jolly	+	3	
+joy	+	3	
+joyful	+	3	
+judgment	0	1	
+justice	+	2	
+justification	+	1	
+justifications	+	1	
+justified	+	2	
+justify	+	1	
+keen	+	2	
+key	+	2	cryptographic key
+kidding	0	1	
+kill	-	1	kill a term
+kindly	+	2	
+knowledgeable	+	3	
+lack	-	2	
+landmark	+	2	
+laughs	+	1	
+laughter	+	1	
+lazy	-	3	lazy evaluation
+leading	+	1	leading term
+leak	-	1	information leak
+legal	+	1	legal move
+legendary	+	3	
+legitimate	+	2	
+lengthy	-	1	
+lesser	-	1	
+letdown	-	3	
+lie	-	1	Lie group; lie on
+lies	-	1	lies on a line
+liked	+	3	
+likes	+	3	
+limitations	-	2	
+limited	-	2	
+lionizing	0	2	
+lively	+	3	
+lonely	-	3	
+loose	-	1	loose bound
+lose	-	2	
+losing	-	2	losing position in a game
+loss	-	2	loss function
+lost	-	2	
+lousy	-	3	
+love	+	3	
+loved	+	3	
+lovely	+	3	
+loves	+	3	
+luck	+	2	
+luckily	+	3	
+lucky	+	3	
+luddite	-	2	
+lying	-	2	lying on a line
+magic	+	2	
+magical	+	3	
+mainstream	0	1	
+major	+	2	college major
+master	+	1	master's degree
+mastering	+	1	
+matter	+	1	physical matter
+matters	+	2	topics
+mature	+	2	
+matured	+	2	
+meaningful	+	3	
+meaningfully	+	3	
+meaningless	-	3	
+mechanical	0	1	mechanics; mechanical proof checking
+medal	+	1	
+medalist	+	1	
+medalists	+	1	
+medals	+	1	
+mere	-	2	
+merits	+	2	
+mess	-	3	
+messier	-	3	
+messiness	-	3	
+messy	-	3	
+methodical	+	2	
+mild	0	1	mild assumption
+milestone	+	2	
+milestones	+	2	
+minefield	-	3	
+minor	-	1	graph minor, matrix minor
+miracle	+	3	
+misconceptions	-	3	
+misinterpreted	-	2	
+misleading	-	3	
+misplaced	-	2	
+miss	-	1	
+misses	-	1	
+missing	-	1	
+mistake	-	3	
+mistaken	-	3	
+mistakes	-	3	
+mocked	-	3	
+modern	+	1	
+modest	0	2	
+momentous	+	3	
+monolithic	-	1	
+monsters	-	2	Monster group; pathological examples
+monumental	+	3	
+moral	+	1	moral of a story
+morality	0	1	
+motivated	+	2	mathematically motivated definition
+motivates	+	2	
+motivation	+	2	motivation for a definition
+mucking	-	1	
+mysteries	0	2	
+mysterious	0	2	
+mystery	0	2	
+naive	-	2	naive set theory
+narrow	-	1	width
+nasty	-	3	
+natural	+	2	natural numbers
+naturally	+	1	
+naught	-	1	zero
+neat	+	3	
+nebulous	-	2	
+necessary	+	1	necessary condition
+negative	-	2	negative numbers
+negatively	-	2	negatively curved
+negatives	-	1	negative numbers, false negatives
+neglect	-	2	neglect small terms
+neglecting	-	2	neglecting small terms
+negligent	-	3	
+nerve	0	1	nerve cell
+nervous	-	3	nervous system
+nice	+	3	
+niche	0	1	
+noise	-	1	signal noise
+noisy	-	1	noisy data or channel
+nonsense	-	3	
+nontrivial	+	2	mathematical non-triviality
+normal	0	1	normal subgroup, distribution, vector
+notably	+	1	
+notch	0	1	
+novel	+	2	a book
+nuance	+	1	
+nuanced	+	2	
+nugget	+	1	
+obfuscation	-	1	cryptographic program obfuscation
+objecting	-	2	
+objective	0	1	objective function
+obnoxious	-	3	
+obnoxiousness	-	3	
+obscure	-	2	
+obscuring	-	2	
+obscurity	-	2	
+obsessed	0	2	
+obsolete	-	3	
+obstacle	-	2	
+obstructing	-	2	
+obstruction	-	1	obstruction theory
+obstructions	-	1	topological obstructions
+obvious	0	2	
+obviously	0	1	discourse marker
+odd	0	2	odd numbers
+offense	-	2	
+opaque	-	2	
+opaqueness	-	2	
+openness	+	2	topological openness
+opinion	0	1	
+opinions	0	1	
+opportunities	+	2	
+opportunity	+	2	
+opposed	-	2	as opposed to
+oppressed	-	3	
+optimal	+	2	optimization term
+optimistic	+	3	
+optimists	+	2	
+optimum	+	1	optimization term
+ordinary	0	1	ordinary differential equation
+organic	+	1	organic chemistry
+organically	+	1	
+organized	+	1	
+original	+	2	first or initial
+orthodoxy	0	1	
+ought	0	1	
+outdated	-	3	
+outlier	0	1	statistical outlier
+outperform	+	2	
+outstanding	+	2	unresolved, as in outstanding problem
+overblown	-	3	
+overboard	-	2	
+overcome	+	2	
+overfitted	-	1	machine learning term
+overfitting	-	1	machine learning term
+overhead	-	1	computational overhead; above
+overloaded	-	2	overloaded notation
+overlook	-	2	
+overlords	-	2	
+overly	-	2	
+oversimplified	-	3	
+overspecialized	-	3	
+overwhelming	0	2	overwhelming probability
+painfully	-	3	
+painstaking	0	2	
+panacea	0	2	
+panic	-	3	
+panned	-	2	camera panned
+paradise	+	3	
+paradoxical	0	1	logical paradox
+paralysis	-	2	
+paranoid	-	3	
+passion	+	3	
+passionate	+	3	
+pathological	-	2	pathological example in mathematics
+patience	+	2	
+patient	+	2	medical patient
+patronizing	-	3	
+peace	+	2	
+pedantic	-	3	
+pedantically	-	3	
+perfect	+	3	perfect number, set or matching
+perfectly	+	2	
+peripheral	-	1	
+perish	-	2	
+persevere	+	2	
+persevered	+	2	
+persisted	+	1	
+persistent	+	1	persistent homology
+picky	-	2	
+pinnacle	+	2	
+pioneer	+	2	
+piques	+	1	
+pitfalls	-	3	
+pithy	+	2	
+pivotal	+	3	
+plain	0	1	plaintext, plain language
+plaintively	-	2	
+plausible	+	2	
+playful	+	3	
+plaything	0	1	
+pleasant	+	3	
+please	+	1	politeness marker
+pleased	+	3	
+pleases	+	3	
+pleasing	+	3	
+pleasure	+	3	
+pleasures	+	3	
+plenty	+	1	
+plus	+	1	addition
+polarizes	-	2	polarization of light
+polish	+	1	Polish nationality or space
+pollute	-	3	
+pooh	-	2	
+poohed	-	2	
+poor	-	3	
+popular	+	2	
+popularity	+	2	
+popularizing	+	1	
+positive	+	2	positive numbers
+positively	+	2	positively curved
+positivity	+	1	positivity of a quantity
+potential	+	1	physical potential
+pothead	-	2	
+power	+	1	exponent; computing power
+powerful	+	3	
+powerfully	+	3	
+practical	+	2	
+pragmatic	+	2	
+precise	+	2	
+precisely	+	1	exactly
+predictable	0	1	able to be predicted
+prefer	+	3	
+preference	+	2	
+preferred	+	3	preferred basis or direction
+prejudice	-	3	
+premium	+	1	
+pressing	0	1	
+pressure	-	2	physical pressure
+pressures	-	2	physical pressure
+prestigious	+	3	
+pretend	-	1	
+pretending	-	1	
+pretends	-	1	
+pretext	-	2	
+pretexts	-	2	
+pretty	+	1	hedge, as in pretty much
+primitive	-	1	primitive root or notion
+privilege	+	2	
+privileged	+	2	privileged access or coordinates
+privileges	+	1	
+prize	+	1	
+prizes	+	1	
+pro	+	1	professional
+problem	-	1	mathematical problem
+problematic	-	3	
+problems	-	1	mathematical problems
+productive	+	3	
+professional	+	1	
+profound	+	3	
+progress	+	2	
+prominent	+	2	
+promise	+	2	promise problem
+promote	+	1	
+promoting	+	1	
+promotion	+	1	
+prone	-	1	
+proper	+	2	proper subset
+properly	+	2	properly contained
+protective	+	1	
+proud	+	3	
+pure	+	2	pure mathematics
+purists	0	2	
+purity	+	2	
+purported	-	2	
+puzzling	0	2	
+quality	+	1	
+quick	+	1	
+quip	0	1	
+racism	-	3	
+radical	0	2	radical of a number or ideal
+radically	0	1	
+railroading	-	2	
+rational	+	1	rational numbers
+rationalization	-	1	
+rationalize	-	1	rationalize a denominator
+readable	+	2	
+real	+	1	real numbers
+realistic	+	2	
+reasonable	+	3	
+reasonably	+	2	
+rebellion	0	1	
+receptive	+	2	
+recognition	+	2	pattern recognition
+recognized	+	1	identified
+recommend	+	3	
+recommended	+	3	
+redundancy	-	1	redundancy in error-correcting codes
+refreshing	+	3	
+refuse	-	2	
+regrettably	-	3	
+relax	+	1	relax a condition
+relevance	+	2	
+relevant	+	2	
+reliability	+	2	
+reliable	+	3	
+reliably	+	2	
+relief	+	3	
+relieve	+	2	
+remarkable	+	3	
+remarkably	+	3	
+repetitive	-	2	
+reputation	0	1	
+resist	-	1	
+resistance	-	1	electrical resistance
+resonated	+	2	
+respect	+	2	with respect to
+respectable	+	3	
+respected	+	3	
+responsible	+	1	responsible for, i.e. causes
+responsibly	+	2	
+restrictive	-	2	
+reusable	+	1	
+revealing	+	1	
+revolutionary	+	3	
+reward	+	2	reward in reinforcement learning
+rewarding	+	3	
+rich	+	2	rich structure
+richer	+	2	
+richness	+	2	
+rid	-	1	
+riddled	-	2	
+ridiculed	-	3	
+ridiculous	-	3	
+ridiculously	-	2	intensifier
+rigged	-	3	
+rigging	-	2	
+rightly	+	3	
+rigid	-	1	rigid motion, rigidity
+rigor	+	2	
+rigorous	+	2	
+rigorously	+	2	
+ripe	+	2	
+risk	-	2	
+roadblock	-	3	
+robust	+	2	robustness as technical property
+robustly	+	2	
+romantic	0	2	
+rote	-	2	
+rough	-	1	approximate
+roundly	0	1	
+routine	0	1	subroutine, procedure
+rubbish	-	3	
+rude	-	3	
+rumors	-	1	
+rush	-	1	
+sad	-	3	
+sadly	-	3	
+safe	+	3	safe prime
+safest	+	3	
+safety	+	2	AI safety as a field
+salivating	+	2	
+salvaged	+	1	
+satisfaction	+	3	
+satisfactory	+	3	
+satisfied	+	2	a condition is satisfied
+satisfies	+	1	satisfies an equation
+satisfy	+	1	satisfy an equation
+satisfying	+	3	satisfying a condition
+scalable	+	1	
+scary	-	3	
+scholarly	+	1	
+secretive	-	2	
+secure	+	2	cryptographically secure
+securely	+	2	cryptographic security
+security	+	1	cryptographic security
+sense	+	1	in the sense of
+sensible	+	3	
+sensitive	0	1	sensitive dependence
+serious	0	2	
+seriously	0	2	
+severe	-	3	
+sexy	+	3	
+shaken	-	2	
+shallow	-	2	shallow circuit or water
+shame	-	3	
+sharp	+	2	sharp bound
+sharpening	+	1	sharpening a bound
+sharpens	+	1	
+sharper	+	1	sharper bound
+sharply	0	1	
+sheer	0	1	
+shining	+	2	
+shock	0	2	shock wave
+shocked	0	2	
+shocking	0	2	
+shocks	0	1	shock waves
+shy	-	1	
+significance	+	2	statistical significance
+significant	+	2	statistically significant
+silly	-	3	
+simple	+	2	simple group
+simpler	+	2	
+simplest	+	2	
+simplicity	+	2	
+simplification	0	1	
+simplified	0	1	
+simplify	+	1	
+simplifying	+	1	
+simplistic	-	3	
+sins	-	2	
+skeptic	-	2	
+skeptical	-	2	
+skepticism	-	2	
+skill	+	2	
+skills	+	2	
+slippery	-	2	
+slop	-	3	
+sloppy	-	3	
+slow	-	1	speed, descriptive
+slowing	-	1	
+slowly	-	1	slowly growing function
+smart	+	3	
+smarter	+	3	
+smartest	+	3	
+smooth	+	1	smooth manifold or function
+smoothly	+	2	smoothly varying
+sneaky	-	2	
+snobbery	-	3	
+solid	+	2	solid body
+solitary	0	1	solitary wave
+solitude	0	1	
+sophisticated	+	2	
+sorry	-	2	
+sound	+	1	noise; logical soundness
+sparkling	+	2	
+special	+	2	special case, special relativity
+spectacular	+	3	
+spectacularly	+	2	
+speculation	0	1	
+speculative	0	2	
+speedup	+	1	algorithmic speedup
+speedups	+	1	algorithmic speedup
+spirit	+	1	
+splash	+	1	
+stable	+	1	stable equilibrium
+stalling	-	2	
+stamina	+	2	
+steady	+	1	steady state
+stereotypical	-	2	
+stolen	-	2	
+straightforward	+	2	
+strain	-	1	physical strain
+strange	0	3	strange attractor
+strength	+	2	physical strength
+strengthening	+	1	strengthening a theorem
+strengths	+	2	
+stress	-	2	emphasis; physical stress
+stretch	-	1	stretch a shape
+strides	+	2	
+strikes	0	1	
+striking	+	3	
+strives	+	2	
+striving	+	2	
+strong	+	2	strong induction, strong force
+stronger	+	1	stronger statement or axiom
+strongly	0	1	strongly connected
+struck	0	1	
+struggle	-	2	
+struggled	-	2	
+struggles	-	2	
+struggling	-	2	
+stubborn	-	2	
+stuck	-	3	
+stumble	-	1	
+stumbled	-	1	
+stunning	+	3	
+stupid	-	3	
+stupider	-	3	
+sturdy	+	2	
+subjective	0	2	
+subtle	0	2	subtle point in an argument
+succeed	+	3	
+succeeded	+	3	
+succeeds	+	3	
+success	+	3	success probability
+successful	+	3	
+suffered	-	3	
+suffering	-	3	
+suffers	-	3	suffers from a limitation
+sufficient	+	1	sufficient condition
+suit	+	1	suit of cards
+suitable	+	2	
+super	+	2	prefix or intensifier
+supercharge	+	2	
+superficially	-	2	
+superhuman	+	2	
+support	+	2	support of a function
+supporter	+	2	
+supportive	+	3	
+supports	+	1	
+surprise	0	3	
+surprised	0	3	
+surprises	0	2	
+surprising	0	3	
+surprisingly	0	2	
+surreal	0	2	surreal numbers
+suspect	-	2	I suspect, i.e. guess
+suspecting	-	1	
+suspicion	-	2	
+suspicious	-	3	
+swift	+	1	
+symbiosis	+	2	
+synergy	+	2	
+taboos	-	2	
+takedown	-	1	
+tame	0	1	tame versus wild embeddings
+tangible	+	1	
+tangled	-	1	tangled knots
+tantalizing	+	3	
+taste	0	2	
+tautology	-	1	logical tautology
+tease	0	1	tease apart
+technical	0	1	descriptive: specialised
+tedious	-	3	
+temper	0	1	
+temptation	0	2	
+tenacity	+	3	
+tension	-	2	physical tension
+terrible	-	3	
+thank	+	3	
+thankfully	+	3	
+thanks	+	3	
+thief	-	2	
+thorough	+	3	
+threat	-	3	
+thumbs	+	1	
+tight	+	1	tight bound
+timely	+	2	
+tolerant	+	2	fault tolerant
+top	+	1	position
+tough	-	2	
+tougher	-	2	
+towering	+	2	
+toy	0	1	toy model
+traction	+	1	
+transcended	+	1	
+transcending	+	1	
+transfixed	+	2	
+transparent	+	2	
+trapped	-	2	trapped surface or particle
+trauma	-	3	
+traumatic	-	3	
+treat	+	1	to handle
+tremendous	+	2	
+tremendously	+	2	
+trick	0	2	proof technique
+tricking	-	2	
+tricks	0	2	proof techniques
+tricky	-	2	
+trite	-	3	
+trivial	-	2	mathematically trivial, i.e. immediate
+trolled	-	2	
+trouble	-	3	
+troubled	-	3	
+true	+	2	logical truth value
+truism	-	1	
+truly	+	2	
+trust	+	2	trust assumptions in cryptography
+trustable	+	2	
+trustless	0	1	cryptographic protocol term
+trustworthiness	+	2	
+trustworthy	+	3	
+truth	+	2	logical truth
+truths	+	1	logical truths
+turbulence	-	1	fluid dynamics
+turbulent	-	1	fluid dynamics
+twisted	-	1	geometric twist
+ugly	-	3	
+ultimate	+	1	
+unable	-	2	
+unbreakable	+	2	unbreakable cipher
+uncertain	-	1	
+uncertainty	-	1	uncertainty principle
+unclear	-	2	
+uncomfortable	-	3	
+undeniable	+	1	
+understandable	+	2	
+unending	-	1	
+unexpected	0	2	
+unexpectedly	0	2	
+unfeasible	-	2	
+unfortunate	-	3	
+unfortunately	-	3	
+unhappy	-	3	
+unheard	0	1	
+unhelpful	-	3	
+unified	+	1	unified theory
+unifying	+	1	
+uninteresting	-	3	
+unique	+	1	mathematical uniqueness
+uniquely	0	1	uniquely determined
+unity	+	1	the number one
+unpredictable	-	1	
+unrealistic	-	3	
+unreasonable	-	3	
+unreasonably	-	2	unreasonable effectiveness, admiring
+unreliable	-	3	
+unrequited	-	2	
+unsatisfying	-	3	
+unsecured	-	1	
+unsolvable	-	1	provably unsolvable
+untruth	-	2	
+unusual	0	2	
+unwelcome	-	3	
+upset	-	3	
+upside	+	2	upside down
+urge	0	1	
+usable	+	2	
+useful	+	3	
+usefulness	+	3	
+useless	-	3	
+utility	+	1	utility function
+utopia	+	2	
+vacuous	-	2	vacuously true
+vague	-	2	
+vaguely	-	1	
+valid	+	2	logical validity
+validate	+	1	
+validated	+	1	
+validating	+	1	
+validation	+	1	validation set
+validity	+	1	logical validity
+valuable	+	3	
+value	+	1	numerical value
+valued	+	2	real-valued
+values	0	1	numerical values
+viability	+	1	
+viable	+	2	
+vibrant	+	3	
+victim	-	2	
+victories	+	3	
+violates	-	2	violates a condition
+violation	-	2	violation of a condition
+viral	0	1	
+vision	+	1	eyesight, computer vision
+vociferously	0	1	
+vogue	0	1	
+vulnerable	-	2	security vulnerability
+wacky	0	3	
+wanna	+	1	
+want	+	1	
+wanted	+	1	
+wanting	+	1	
+wants	+	1	
+war	-	2	
+warm	+	1	temperature
+warranted	+	2	
+wars	-	2	
+waste	-	3	
+wasting	-	3	
+weak	-	2	weak force, weak topology
+weakened	-	2	weakened hypothesis
+weaker	-	2	weaker statement or axiom
+weakness	-	3	
+weaknesses	-	3	
+wealth	+	1	
+wealthy	+	1	
+weird	0	3	
+weirdly	0	3	
+welcome	+	3	
+welcomed	+	3	
+whatever	-	1	pronoun, any
+willfully	-	2	
+willing	+	2	
+win	+	2	winning a game
+winning	+	2	winning strategy
+wins	+	2	
+wisdom	+	3	
+wise	+	3	suffix, as in pairwise
+wisest	+	3	
+wish	+	2	
+wizards	+	2	
+won	+	2	
+wonder	+	2	verb: ask oneself
+wondered	0	1	
+wonderful	+	3	
+wonderfulness	+	3	
+wondering	0	1	
+workable	+	2	
+worried	-	3	
+worry	-	3	
+worrying	-	3	
+worse	-	3	
+worship	+	2	
+worst	-	3	worst case analysis
+worth	+	2	
+worthwhile	+	3	
+wow	+	3	
+wracking	-	2	
+wrestle	-	1	
+wrinkles	0	1	
+wrong	-	3	
+yada	-	1	
+yell	-	2	
+yelling	-	2	

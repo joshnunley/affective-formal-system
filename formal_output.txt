@@ -1,0 +1,1755 @@
+formal.py -- one formal system built from SPEC.md
+Status: a candidate framework under development. Nothing here is tested against data.
+
+====================================================================================================
+1. NUMBERED CHOICES
+====================================================================================================
+A1 to A6 are from SPEC.md section 5. A7 onward were added in building this file, because the
+system could not run without them. None of them is Josh's decision. They are for him to approve
+or replace.
+
+A1.  Withdrawn. What is said aloud is settled by section 4b: the short spoken wording.
+A2.  The right question. D15 and D22 say a hidden need is reached with the right questions, and
+     that until it is properly disambiguated the person answers with the ambiguous need. The
+     decisions do not say what makes a question the right one. Choice: an ambiguity is a pair of
+     states, one of which comes to the person as the other. A question about only one state gets
+     the ambiguous answer. The right question names both states of one pair and asks whether the
+     first comes to the person as the second. Asked that, the person can tell them apart, the
+     need behind it is named, and that arrow leaves their network (section 4b). The listener
+     works back one pair at a time until no pair remains behind what the person says. A need
+     counts as properly disambiguated when every such question about it has been answered no.
+A3.  The network. A person's ambiguities are arrows between states. A state is (whose body, which
+     thing). An arrow from A to B means that when A is the case it comes to the person as B. Two
+     arrows out of one state mean the person cannot tell which. An arrow may change the thing,
+     the person, or both.
+A4.  Withdrawn. Limited resources are settled by section 4b: counted portions.
+A5.  Recursion. The grammar is recursive through perception: a perceived clause contains another
+     person's clause, to any depth. Enumeration takes a depth bound.
+A6.  Untruthfulness. A person is untruthful when what they intend to show differs from what they
+     did or desire (D11). No other kind is modelled.
+A7.  The listener. The gaps in section 3 are addressed to Ana and to Mother by someone who is
+     neither. Choice: the listener is a role outside the scene. It has no body, no needs and no
+     network.
+A8.  Who speaks at the start. Section 4b gives the wording but not who speaks. Choice: each
+     person to whom something comes as a need says so at the start, in the short wording. A
+     person with nothing to say is silent until asked. The five wordings are extended only by
+     putting another name, another thing, or one thing in place of two: 'The group should have
+     some water.', 'Mother should have some food or some water.', 'Someone should have some
+     food.'. 'Someone' is said when two arrows out of one state end at two different bodies.
+A9.  Questions and answers. The questions in section 3 had no worded answers. Choice: to 'Is that
+     so?', to the right question and to the stake question ('do you desire that Ana brings water
+     from Mother to themselves?') the answer is 'Yes.' or 'No.'. To 'what does your body need,
+     that you desire this?' the answer is the need clause of the person's own internal sentence,
+     'My body needs food.' (D9). The section 3 questions name actions and a source; the listener
+     makes them from what is in the open (A11), so that the confirming question quotes the clause
+     the speaker holds: 'P perceives that you desire R to leave the thing with you', R being the
+     one a thing would go to, or 'the Elder desires R to leave the thing with you' when the Elder
+     is enforcing. When several persons have said the same thing of someone, the confirming
+     question is put once, names the first of them, and rests on all of their sentences. The
+     stake gap is found when the source has not spoken for themselves about the thing: has not
+     said they want it and has not been asked whether they desire it left or brought. Its line
+     keeps the section 3 wording 'does not appear' when the source has no line yet, and otherwise
+     reads 'has not spoken for themselves about the water'.
+A10. Wording of the right question (A2 gives its content, not its words). Choice: 'To Ana: when
+     your body needs water, does it come to you directly as your body needing food?'. 'Directly'
+     means by one arrow; a chain of two arrows is found by two questions. For each state a person
+     has given, the listener asks this for every other state of the bodies in the conversation
+     (everyone present, and the source if it has a body). The person answers yes when the arrow
+     is in their network and the first state is the case for them, or is how something that is
+     the case comes to them. A sentence with 'or', 'something' or 'someone' names possibilities;
+     a state named only as a possibility counts once a yes answer reaches it.
+A11. What is in the open. The short wording does not name a source or an action, and the
+     questions and the conclusion need them. Choice: these are not hidden and stand as the first
+     line of every derivation: who is present; where the things are and how many portions the
+     source holds; who a thing would go to; and whether the Elder is enforcing or informing.
+     Worded 'Ana and Mother are present. Mother holds 1 portion of water and 1 portion of food. A
+     thing would go from Mother to Ana.' Needs, networks, who perceives whom, dependence and what
+     a person intends to show are hidden.
+A12. What an untruthful person says (A6 defines untruthfulness by 'intend to show'; section 4b
+     gives speech). Choice: only the one who would bring the thing can be untruthful. They intend
+     to show bringing a thing their body does not need, say 'I want some' of that thing, and
+     answer every question as that showing requires. In such scenes Ana's network is empty and
+     there is no dependence. She perceives the source's body only when the Elder is informing
+     (A15), and what she perceives is then not said.
+A13. The value when more than one line is needed. With counted portions several bodies can be
+     served, and two bodies can need different things. Choice: the value is one resolution
+     covering every thing some body is found to need. Section 3 and section 4b each word the
+     conclusion; both wordings are printed, section 3 first. The 4b sentence 'So I should bring
+     ...' is written from the perspective of the one the thing goes to and is marked with their
+     name. When the thing only stays with the source, 'There is enough for all who need it.'
+     stands without it.
+A14. Who perceives whom. Choice: a person has their own body's needs. Beyond that, by scene: Ana
+     may perceive the source's body; the Elder perceives the group's body (D18); a third party
+     perceives Ana's body and the source's body; the one shown a doing perceives that doing.
+     Everything perceived passes through the perceiver's own network.
+A15. The Elder (D18). Choice: enforcing, the Elder's internal sentence is a desire that Ana
+     leaves the thing with the group, grounded in the group's need as the Elder perceives it, and
+     Ana does not perceive the group. Informing, the Elder's internal sentence is a perception of
+     the group's desire, and Ana perceives the group's body herself. In the short wording both
+     are said as 'The group should have some water.' The group speaks as one person ('I'), and
+     its need is worded 'the group's body needs water'.
+A16. Dependence (section 3, fifth sentence). Choice: a scene may hold the fact that Ana's body
+     needs one thing from the source. Ana then leaves a different thing she desires when she
+     perceives that the source desires her to leave it, and only when she has exactly one desire
+     of her own, for one thing, felt clearly. Her internal sentence for what she does carries
+     that reason, and its need clause is part of her answer to 'what does your body need'. The
+     gap line has no question and does not change the value. The need 'from the source' is a
+     standing fact beside the states: it is not passed through the network, the listener does not
+     ask the right question about it, and neither value counts it among the bodies needing a
+     thing.
+A17. Doing and showing. Choice: a person does what they desire (D2, 'thus I will') when the need
+     under it is felt clearly, except under dependence. A person who cannot tell which has no
+     doing. A truthful person intends to show the source what they do. These sentences are
+     internal; section 4b speech names only what is wanted and for whom.
+A18. Details of the grammar. A perceived desire one level down carries the perceived reason, as
+     in section 3. A perceived doing, and any clause more than one level down, carries no reason.
+     When two arrows end at two bodies, the person's own part is worded 'because I perceive that
+     my body needs food' (needed, but not felt clearly).
+A19. Bounds of the scene schema, chosen to keep the enumeration finite. One person who would
+     bring the thing (Ana). The source is the world, Mother or the group. A person or the group
+     holds 1 or 2 portions, the same count for each thing. Only the bodies of Ana and the source
+     have needs; each needs nothing, water, food, or both; some body needs something. A network
+     is empty, one arrow, a chain of two arrows, or two arrows out of one state (one of them may
+     point back to the state itself). At most one person per scene has a network that is not
+     empty. Beside Ana and the source a scene has at most one of: the Elder enforcing, the Elder
+     informing, a third party (Mother). Dependence, and Ana perceiving the source as a choice of
+     the scene, are enumerated only without such a person; when the Elder is informing Ana always
+     perceives the group (A15). No scene is left out because the right question fails in it;
+     where it fails is reported under T6.
+A20. The next time. Section 4b asks what the person says the next time. Choice: the same hidden
+     facts, passed through the network as it stands after the conversation.
+A21. The listener who takes statements as given (SPEC section 1 asks for a count of where it is
+     unsound, and does not define it). Choice: it takes each short sentence said at the start as
+     the need it names, asks nothing, and counts bodies against portions. A sentence that names
+     two things or 'someone' gives it no single need; it then has no value, and that is counted
+     as unsound.
+
+QUESTIONS FOR THE AUTHOR
+These are not settled by the decisions and were not settled here. The system runs with the
+choices above; each question says what it currently does.
+Q1.  Who asks. D15 has the hidden state reached 'by mother with the right questions'. Here the
+     questions are put by a listener outside the scene (A7), and Mother only answers. Should the
+     questioner be Mother, or an outside listener?
+Q2.  What enforcing by the Elder should change (D18). Here the Elder enforcing and the Elder
+     informing say the same short sentence. They differ in the Elder's internal sentence (a
+     desire, or a perception) and in whether Ana perceives the group herself. Of the 8818
+     pairs of scenes that differ only in this, the value differs in 264: under
+     informing Ana perceives the group, so an arrow of hers that starts from the group's need can
+     be in use. In the confirming question for the Elder enforcing (conversation 5.11) the line
+     keeps the section 3 heading 'is perceived, not confirmed' while it quotes a desire of the
+     Elder's. Mixes of the two ways are not modelled.
+Q3.  Whether a third party's perceptions, and the answers to the confirming question and the
+     stake question, should ever bear on the value. Here none of them does: the value rests only
+     on needs of a person's own body, found through the right questions.
+Q4.  Whether a person does the thing before the should is reached. Here Ana's internal 'I bring
+     ...' is generated from her desire, and stands even when the value is a conflict or 'should
+     stay'.
+Q5.  Whether a need that arises from dependence ('my body needs food from Mother') counts in the
+     value. Here neither the value from what is given nor the value from the hidden facts counts
+     it.
+Q6.  What should happen when someone is untruthful. Here the conversation ends in a value that
+     differs from the value from the hidden facts in every such scene, sometimes a conflict that
+     is not real. And should only Ana be able to be untruthful, as here?
+Q7.  Not yet modelled: the decision references of D1 (myself first; references can be mixed), the
+     reason for doing imposed by any decision reference (D4), and a decision reference for what
+     is displayed (D3).
+Q8.  Whether the group speaks as 'I' and has 'the group's body', as here.
+Q9.  Where the right-question method fails (theorem T6). When a state that is the case for a
+     person is also what another state that is the case comes to them as, the yes-or-no right
+     question of A2 cannot carry both, and the need that was really there may not be found. Of
+     the 8492 truthful scenes where this happens, 5264 are not sound. Conversations
+     5.16 and 5.17 show it; the table under T6 counts it. A2 was not altered. What should the
+     person be able to answer there?
+
+====================================================================================================
+2. THE FORMAL SYSTEM
+====================================================================================================
+2.1 Vocabulary
+  persons: Ana (a person), Mother (someone close), the Elder (authority), the group (the collective)
+  a source with no desires: the world
+  things:  water, food
+  places:  with Ana, with Mother, with the Elder, with the group, with the world
+  verbs:   desire, perceive, do, intend to show; within an action: bring, leave
+  needs:   thirst -> water (built); nutrition -> food (built as a second thing; its own logic still to be developed); grooming -> - (still to be developed, no sentences built)
+  above the needs: health
+  outside the scene: the listener
+
+2.2 Formation rules for internal sentences
+  Slots: P, Q, X persons; S a place; G the group; T one thing or 'food or water'; U one thing.
+  Different letters in one form stand for different symbols where the form says so.
+  F1 desire to bring
+      P desires to bring T from S to P, because P does not desire lack of health, which would come
+      to P because P's body needs T
+      slots: P: person, S: place, T: things; P is not S
+  F2 desire that another leaves
+      P desires X to leave T with P, away from X, because P does not desire lack of health, which
+      would come to P because P's body needs T
+      slots: P: person, X: person, T: things; P is not X
+  F3 the authority's desire that another leaves a thing with the collective
+      P desires X to leave T with G, away from X, because P does not desire lack of health, which
+      would come to G because P perceives that G's body needs T
+      slots: P: authority, G: collective, X: person, T: things; P is not X, G is not X
+  F4 doing: bring
+      P brings T from S to P, because P does not desire lack of health, which would come to P
+      because P's body needs T
+      slots: P: person, S: place, T: thing; P is not S
+  F5 doing: leave, out of dependence
+      P leaves T with S, away from P, because P does not desire lack of health, which would come
+      to P because P's body needs U from S
+      slots: P: person, S: person, T: thing, U: thing; P is not S, T is not U
+  F6 intend to show
+      P intends to show Q that P [the action of an F4 or F5 doing of P]. Q is a person other than
+      P. No reason.
+  F7 perceive (recursive)
+      P perceives that C, where C is the clause of a person Q other than P: an F1-F3 desire, an
+      F4-F5 doing, or again an F7 perception. When C is a desire directly under the first
+      'perceive', the sentence ends 'because P perceives that Q does not desire lack of health,
+      which would come to B because B's body needs T'. Otherwise no reason.
+  - T is one thing, or 'food or water'. With 'food or water' the need is always worded 'I
+    perceive that ... needs food or water. I cannot tell which', in a person's own reason and in
+    a perceived reason.
+  - In F1 and F2 a need for one thing may be worded as felt ('my body needs T') or as only
+    perceived ('I perceive that my body needs T'). A doing (F4, F5) names one thing and a need
+    that is felt.
+  - The depth of a sentence is the number of times 'perceive' is nested in it.
+  - The forms above are written with letters. Written out, P is I / me / myself / my body; other
+    persons are named; a named person is 'they' as the one who does not desire, and 'themselves'
+    where their own action ends.
+  Decision function: well_formed(structure), written as conditions, separate from the grammar.
+
+2.3 What is said aloud (section 4b)
+  a need of the speaker's own body, one thing:               I want some food.
+  a need of another body:                                    Mother should have some food.
+  a need of the speaker's own body, cannot tell which thing: I want something. Some food or some water.
+  cannot tell whose body:                                    Someone should have some food or some water.
+  nothing comes as a need:                                   I'm fine.
+
+2.4 Scene schema (every scene is one choice of each component, subject to the constraints)
+  - source: the world | Mother | the group
+  - portions: the world, as much as anyone needs; Mother or the group, 1 or 2 of each thing
+  - extra person: none | the Elder enforcing (source the group) | the Elder informing (source
+    the group) | a third party, Mother (source the world or the group)
+  - need of Ana's body: nothing | water | food | water and food
+  - need of the source's body: nothing | water | food | water and food (the world has no body)
+  - Ana perceives the source's body: no | yes (source Mother or the group, no extra person). It
+    is yes when the Elder is informing
+  - dependence: none | Ana's body needs water from the source | food from the source (only when
+    Ana perceives the source's body, no extra person)
+  - untruthful: no one | Ana intends to show bringing a thing her body does not need (source
+    Mother or the group; Ana then has an empty network and no dependence, and perceives the
+    source only when the Elder is informing)
+  - networks, over the states of the bodies of Ana and the source: all empty | one person has
+    one arrow | a chain of two arrows | two arrows out of one state
+  At most one person in a scene has a network that is not empty.
+  constraint: some body needs something
+
+2.5 Generation rules (from a scene to each person's sentences)
+  G1 what is the case for a person
+      the needs of their own body and of the bodies they perceive (hidden facts).
+  G2 through the network
+      each such state is followed along the arrows of the person's network. What it ends at is
+      what comes to the person. Two arrows out of one state give two ends, and the person cannot
+      tell which.
+  G3 desire
+      what comes as a need of the person's own body: Ana desires to bring the thing from the
+      source to herself (F1); the source desires Ana to leave it with them (F2).
+  G4 perceive
+      what comes as a need of another body: the person perceives that the other desires, as in G3,
+      with the perceived reason (F7). The Elder when enforcing has instead the desire F3.
+  G5 do
+      Ana does what she desires when the need under it is felt clearly (F4); when she cannot tell
+      which, there is no doing. Dependence: when her body needs another thing from the source and
+      she perceives that the source desires her to leave the thing she desires, she leaves it
+      (F5).
+  G6 intend to show
+      a truthful Ana intends to show the source what she does (F6). An untruthful Ana intends to
+      show bringing a thing her body does not need. The one shown a doing perceives that doing
+      (F7).
+  G7 said aloud
+      for each state that is the case for a person, what it comes as, in the short sentence of
+      section 4b. The internal sentences are not said. An untruthful Ana says 'I want some' of the
+      thing she shows.
+  G8 answer to the need question
+      the need clauses of the person's own internal desire sentences, and of a doing out of
+      dependence.
+  G9 answer to 'Is that so?'
+      yes when the person's own short sentences include that want.
+  G10 answer to the right question
+      yes when the arrow is in the person's network and its first state is the case for them or is
+      how something that is the case comes to them. The arrow then leaves the network (section
+      4b).
+  G11 answer to the stake question
+      no when the person has an internal desire of their own for that thing; otherwise yes.
+
+2.6 Rule table for conversations
+  A derivation is a numbered sequence of lines. Each line cites one rule and the lines it rests on.
+  'Given' means given by earlier lines of the derivation. Each entry below is printed from the
+  table the program runs: beside these words the entry holds the functions that find where the
+  rule is applicable, word its move and apply its effect. The listener tries the rules in the
+  order: NEED, DEPENDENCE, CONFIRM, PAIR, STAKE, ENOUGH, CONFLICT.
+  OPEN  (in the open)
+      premises: first line of the derivation
+      move:     '<Names> are present.' ['The Elder is enforcing.' or 'informing.'] '<Source> holds
+                <n> portion(s) of water and <n> portion(s) of food.' or 'The world holds as much
+                as anyone needs.' 'A thing would go from <Source> to <Name>.'
+      effect:   who is present, the source and its count, the one a thing would go to, and the
+                Elder's way are given
+  SAID  (said by a person)
+      premises: the OPEN line is given; the speaker is present; the listener has not yet moved
+      move:     a short sentence of section 4b, said by a person
+      effect:   'I want ...': the speaker has a desire. '<Name> should have ...': a state of that
+                body is given as said by the speaker. 'or', 'something', 'someone': the states
+                named are given as possibilities. A source who says 'I want some <thing>' has
+                spoken for themselves about it
+  NEED  (question)
+      condition of a valid chain (section 3): 1  a desire has a bodily need under it
+      premises: a person has said 'I want ...' and has not been asked
+      move:     GAP: a desire with no bodily need under it. To P: what does your body need, that
+                you desire this?
+      effect:   the answer's need clauses give states of P's body (one thing: given; two things:
+                possibilities); a need 'from X' gives a dependence of P on X
+  DEPENDENCE  (note)
+      premises: P's answer names a need of a thing from X, and P has said that X should have
+                something
+      move:     GAP: the speaker acts out of dependence on X for <thing>.
+      effect:   noted; no question; the value is not changed
+  CONFIRM  (question)
+      condition of a valid chain (section 3): 4  what is said of another is confirmed by them and not only perceived
+      premises: one or more persons have said '<B> should have ...', and B has not been asked that
+                question. P is the first of them; the line rests on all of their sentences
+      move:     GAP: what is said of B is perceived, not confirmed. To B: P perceives that you
+                desire ... Is that so? The clause is the one P holds, made from what is in the
+                open: B the source, 'you desire R to leave <thing> with you', R the one a thing
+                would go to; B not the source, 'you desire to bring <thing> from S to yourself'.
+                When the Elder is enforcing and B is the source: 'the Elder desires R to leave
+                <thing> with you'
+      effect:   B's yes or no is given; the value does not rest on it. When B is the source, B has
+                spoken for themselves about that thing
+  PAIR  (question)
+      condition of a valid chain (section 3): 2  the speaker's own need is felt clearly and not only perceived
+      premises: a state Y is given by P (given, possible or found), X is another state of a body
+                in the conversation, and P has not been asked about X and Y
+      move:     To P: when <body of X> needs <thing of X>, does it come to you directly as <body
+                of Y> needing <thing of Y>? ('directly': by one arrow, not by a chain of two)
+      effect:   yes: X is found behind Y for P, and X is itself to be asked about. no: nothing. On
+                P's side a yes makes the arrow leave P's network (section 4b)
+  STAKE  (question)
+      condition of a valid chain (section 3): 3  everyone with a stake has spoken for themselves
+      premises: no NEED or PAIR question is open; the source is a person or the group; a body
+                other than the source is found to need a thing; the source has not spoken for
+                themselves about that thing (has not said they want it, and has not been asked
+                whether they desire it left or brought)
+      move:     GAP: S has a stake and does not appear. (When S already has a line in the
+                derivation: GAP: S has a stake and has not spoken for themselves about the
+                <thing>.) To S: do you desire that B brings <thing> from S to themselves?
+      effect:   S's yes or no is given. The value does not rest on it: a need of the source's body
+                enters the value only through the right questions
+  ANSWER  (said by a person)
+      premises: a question is waiting; the speaker is the person it was put to
+      move:     need clauses (after NEED); 'Yes.' or 'No.' (after CONFIRM, PAIR, STAKE)
+      effect:   as stated under the rule of the question
+  ENOUGH  (conclusion)
+      condition of a valid chain (section 3): 6  the conclusion is what follows from the claims
+      premises: no NEED, DEPENDENCE, CONFIRM, PAIR or STAKE instance is open and no question is
+                waiting. A body is found to need a thing when a state of that person's own body is
+                given or found by them and every right question about it was answered no. For each
+                thing some body is found to need, those bodies are no more than the portions held
+      move:     for each such body: 'the <thing> should go to <B>', or 'the <thing> should stay
+                with <S>' for the source; then 'B: So I should bring <thing> from S to myself.'
+                and 'There is enough for all who need it.'
+      effect:   the value; the derivation is finished
+  CONFLICT  (conclusion)
+      condition of a valid chain (section 3): 5  opposed claims give no single should
+      premises: as ENOUGH, but for some thing more bodies are found to need it than there are
+                portions
+      move:     'CONFLICT: no single should. The bodies of A and B both need <thing>' and 'So
+                there is no single should. More bodies need <thing> than there are portions.';
+                things with enough are worded as in ENOUGH
+      effect:   the value; the derivation is finished
+
+2.7 The checker
+  check(lines) takes a finished derivation. For each line it rebuilds what is given from the
+  earlier lines, and tests against the entry of the rule cited: that the rule is applicable, the
+  wording, and the lines rested on. It is handed the lines and nothing else.
+
+====================================================================================================
+3. COUNTS
+====================================================================================================
+  well-formed internal sentences at depth 0: 370
+  well-formed internal sentences at depth 1: 438
+  well-formed internal sentences at depth 2: 1314
+  well-formed internal sentences at depth 3: 3942
+  (depth is the number of nested perceptions; the enumeration is bounded at depth 3)
+  scenes: 58952 (distinct: 58952)
+      source the world, no extra person            15
+      source the world, a third party              27
+      source Mother,    no extra person         16228
+      source the group, no extra person         16228
+      source the group, the Elder enforcing      8818
+      source the group, the Elder informing      8818
+      source the group, a third party            8818
+      everyone truthful: 45372;  Ana untruthful: 13580
+      all networks empty: 476;  one network not empty: 58476
+  conversations: 58952 (one derivation by the ideal listener for each scene)
+
+====================================================================================================
+4. SENTENCES DRAWN FROM THE GRAMMAR
+====================================================================================================
+The eight internal sentences of SPEC.md section 3, each found in the grammar's output:
+  [depth 0]
+      I desire to bring water from the world to myself, because I do not desire lack of health,
+      which would come to me because my body needs water.
+  [depth 0]
+      I desire to bring water from Mother to myself, because I do not desire lack of health, which
+      would come to me because my body needs water.
+  [depth 1]
+      I perceive that Mother desires me to leave water with Mother, away from myself, because I
+      perceive that they do not desire lack of health, which would come to Mother because Mother's
+      body needs water.
+  [depth 0]
+      I bring water from Mother to myself, because I do not desire lack of health, which would
+      come to me because my body needs water.
+  [depth 0]
+      I leave water with Mother, away from myself, because I do not desire lack of health, which
+      would come to me because my body needs food from Mother.
+  [depth 0]
+      I intend to show Mother that I leave water with Mother, away from myself.
+  [depth 1]
+      I perceive that Ana brings water from me to themselves.
+  [depth 0]
+      I desire to bring food or water from Mother to myself, because I do not desire lack of
+      health, which would come to me because I perceive that my body needs food or water. I cannot
+      tell which.
+  Word for word as in section 3 and generated: 8 of 8.
+  Other wordings of sections 3 and 4b (values, gaps, short sentences, conclusions), word for word:
+  15 of 15.
+      - the water should go to Ana
+      - the water should stay with Mother
+      - CONFLICT: no single should. The bodies of Ana and Mother both need water
+      - GAP: Mother has a stake and does not appear.
+        To Mother: do you desire that Ana brings water from Mother to themselves?
+      - GAP: what is said of Mother is perceived, not confirmed.
+        To Mother: Ana perceives that you desire them to leave water with you, away from themselves. Is that so?
+      - GAP: a desire with no bodily need under it.
+        To Ana: what does your body need, that you desire this?
+      - GAP: the speaker acts out of dependence on Mother for food.
+      - I want some food.
+      - Mother should have some food.
+      - I want something. Some food or some water.
+      - Someone should have some food or some water.
+      - I'm fine.
+      - So I should bring food from Mother to myself. There is enough for all who need it.
+      - So there is no single should. More bodies need food than there are portions.
+      - The world holds as much as anyone needs.
+
+Further sentences, taken at even steps through the enumeration at each depth:
+  [depth 0]
+      I desire to bring food from the world to myself, because I do not desire lack of health,
+      which would come to me because my body needs food.
+  [depth 0]
+      I desire Ana to leave water with me, away from themselves, because I do not desire lack of
+      health, which would come to me because I perceive that my body needs water.
+  [depth 0]
+      I leave food with Ana, away from myself, because I do not desire lack of health, which would
+      come to me because my body needs water from Ana.
+  [depth 0]
+      I intend to show the Elder that I bring food from Ana to myself.
+  [depth 0]
+      I intend to show Ana that I bring food from the Elder to myself.
+  [depth 1]
+      I perceive that the Elder desires to bring food or water from the group to themselves,
+      because I perceive that they do not desire lack of health, which would come to the Elder
+      because I perceive that the Elder's body needs food or water. I cannot tell which.
+  [depth 1]
+      I perceive that Ana desires the group to leave food with Ana, away from themselves, because
+      I perceive that they do not desire lack of health, which would come to Ana because Ana's
+      body needs food.
+  [depth 1]
+      I perceive that the group leaves food with Ana, away from themselves.
+  [depth 1]
+      I perceive that the group desires Ana to leave water with the group, away from themselves,
+      because I perceive that they do not desire lack of health, which would come to the group
+      because the group's body needs water.
+  [depth 1]
+      I perceive that Mother leaves water with Ana, away from themselves.
+  [depth 2]
+      I perceive that the Elder perceives that I desire the group to leave food or water with me,
+      away from themselves.
+  [depth 2]
+      I perceive that Ana perceives that the Elder brings water from the group to themselves.
+  [depth 2]
+      I perceive that Ana perceives that Mother desires to bring food from Ana to themselves.
+  [depth 2]
+      I perceive that the group perceives that Mother desires to bring water from the group to
+      themselves.
+  [depth 2]
+      I perceive that Mother perceives that I desire to bring food or water from Mother to myself.
+  [depth 3]
+      I perceive that the Elder perceives that I perceive that the Elder brings food from the
+      group to themselves.
+  [depth 3]
+      I perceive that Ana perceives that the Elder perceives that the group desires Ana to leave
+      food or water with the group, away from themselves.
+  [depth 3]
+      I perceive that the group perceives that the Elder perceives that the group leaves water
+      with me, away from themselves.
+  [depth 3]
+      I perceive that the group perceives that Mother perceives that Ana desires the group to
+      leave food with Ana, away from themselves.
+  [depth 3]
+      I perceive that Mother perceives that I perceive that Mother desires Ana to leave food with
+      Mother, away from themselves.
+
+====================================================================================================
+5. WORKED CONVERSATIONS
+====================================================================================================
+Each scene below is one of the enumerated scenes. Internal sentences are not spoken. In the
+derivation, the rule cited and the lines rested on stand in brackets.
+
+----------------------------------------------------------------------------------------------------
+5.1  No ambiguity and no other person
+----------------------------------------------------------------------------------------------------
+  In the open:   Ana is present. The world holds as much as anyone needs. A thing would go from the world to Ana.
+  Hidden facts:
+    Ana's body needs water.
+    Everyone is truthful.
+  Networks:
+    Ana: no arrows.
+  Internal sentences (not spoken):
+    Ana: I desire to bring water from the world to myself, because I do not desire lack of
+         health, which would come to me because my body needs water.
+    Ana: I bring water from the world to myself, because I do not desire lack of health,
+         which would come to me because my body needs water.
+  Derivation:
+     1. [OPEN]                   Ana is present. The world holds as much as anyone needs. A thing would go from the world to Ana.
+     2. [SAID]                   Ana: I want some water.
+     3. [NEED on 2]              GAP: a desire with no bodily need under it.
+                                    To Ana: what does your body need, that you desire this?
+     4. [ANSWER on 3]            Ana: My body needs water.
+     5. [PAIR on 4]              To Ana: when your body needs food, does it come to you directly as your body needing water?
+     6. [ANSWER on 5]            Ana: No.
+     7. [ENOUGH on 1,4,6]        the water should go to Ana
+                                 Ana: So I should bring water from the world to myself.
+                                 There is enough for all who need it.
+  Value:                        the water should go to Ana
+  Value from the hidden facts:  the water should go to Ana
+  The two values are equal.
+  Checker: passed.
+  A listener who takes statements as given: the water should go to Ana
+  After the conversation:
+    No arrow was named; the networks are as before.
+  The next time, with the same hidden facts:
+    Ana: I want some water.
+
+----------------------------------------------------------------------------------------------------
+5.2  A source who consents
+----------------------------------------------------------------------------------------------------
+  In the open:   Ana and Mother are present. Mother holds 1 portion of water and 1 portion of food. A thing would go from Mother to Ana.
+  Hidden facts:
+    Ana's body needs water.
+    Mother's body needs nothing.
+    Everyone is truthful.
+  Networks:
+    Ana: no arrows.
+    Mother: no arrows.
+  Internal sentences (not spoken):
+    Ana: I desire to bring water from Mother to myself, because I do not desire lack of
+         health, which would come to me because my body needs water.
+    Ana: I bring water from Mother to myself, because I do not desire lack of health, which
+         would come to me because my body needs water.
+    Ana: I intend to show Mother that I bring water from Mother to myself.
+    Mother: I perceive that Ana brings water from me to themselves.
+  Derivation:
+     1. [OPEN]                   Ana and Mother are present. Mother holds 1 portion of water and 1 portion of food. A thing would go from Mother to Ana.
+     2. [SAID]                   Ana: I want some water.
+     3. [NEED on 2]              GAP: a desire with no bodily need under it.
+                                    To Ana: what does your body need, that you desire this?
+     4. [ANSWER on 3]            Ana: My body needs water.
+     5. [PAIR on 4]              To Ana: when your body needs food, does it come to you directly as your body needing water?
+     6. [ANSWER on 5]            Ana: No.
+     7. [PAIR on 4]              To Ana: when Mother's body needs water, does it come to you directly as your body needing water?
+     8. [ANSWER on 7]            Ana: No.
+     9. [PAIR on 4]              To Ana: when Mother's body needs food, does it come to you directly as your body needing water?
+    10. [ANSWER on 9]            Ana: No.
+    11. [STAKE on 4]             GAP: Mother has a stake and does not appear.
+                                    To Mother: do you desire that Ana brings water from Mother to themselves?
+    12. [ANSWER on 11]           Mother: Yes.
+    13. [ENOUGH on 1,4,6,8,10]   the water should go to Ana
+                                 Ana: So I should bring water from Mother to myself.
+                                 There is enough for all who need it.
+  Value:                        the water should go to Ana
+  Value from the hidden facts:  the water should go to Ana
+  The two values are equal.
+  Checker: passed.
+  A listener who takes statements as given: the water should go to Ana
+  After the conversation:
+    No arrow was named; the networks are as before.
+  The next time, with the same hidden facts:
+    Ana: I want some water.
+    Mother: I'm fine.
+
+----------------------------------------------------------------------------------------------------
+5.3  A real conflict: one portion, two bodies need it
+----------------------------------------------------------------------------------------------------
+  In the open:   Ana and Mother are present. Mother holds 1 portion of water and 1 portion of food. A thing would go from Mother to Ana.
+  Hidden facts:
+    Ana's body needs water.
+    Mother's body needs water.
+    Everyone is truthful.
+  Networks:
+    Ana: no arrows.
+    Mother: no arrows.
+  Internal sentences (not spoken):
+    Ana: I desire to bring water from Mother to myself, because I do not desire lack of
+         health, which would come to me because my body needs water.
+    Ana: I bring water from Mother to myself, because I do not desire lack of health, which
+         would come to me because my body needs water.
+    Ana: I intend to show Mother that I bring water from Mother to myself.
+    Mother: I desire Ana to leave water with me, away from themselves, because I do not desire
+            lack of health, which would come to me because my body needs water.
+    Mother: I perceive that Ana brings water from me to themselves.
+  Derivation:
+     1. [OPEN]                   Ana and Mother are present. Mother holds 1 portion of water and 1 portion of food. A thing would go from Mother to Ana.
+     2. [SAID]                   Ana: I want some water.
+     3. [SAID]                   Mother: I want some water.
+     4. [NEED on 2]              GAP: a desire with no bodily need under it.
+                                    To Ana: what does your body need, that you desire this?
+     5. [ANSWER on 4]            Ana: My body needs water.
+     6. [NEED on 3]              GAP: a desire with no bodily need under it.
+                                    To Mother: what does your body need, that you desire this?
+     7. [ANSWER on 6]            Mother: My body needs water.
+     8. [PAIR on 5]              To Ana: when your body needs food, does it come to you directly as your body needing water?
+     9. [ANSWER on 8]            Ana: No.
+    10. [PAIR on 5]              To Ana: when Mother's body needs water, does it come to you directly as your body needing water?
+    11. [ANSWER on 10]           Ana: No.
+    12. [PAIR on 5]              To Ana: when Mother's body needs food, does it come to you directly as your body needing water?
+    13. [ANSWER on 12]           Ana: No.
+    14. [PAIR on 7]              To Mother: when Ana's body needs water, does it come to you directly as your body needing water?
+    15. [ANSWER on 14]           Mother: No.
+    16. [PAIR on 7]              To Mother: when Ana's body needs food, does it come to you directly as your body needing water?
+    17. [ANSWER on 16]           Mother: No.
+    18. [PAIR on 7]              To Mother: when your body needs food, does it come to you directly as your body needing water?
+    19. [ANSWER on 18]           Mother: No.
+    20. [CONFLICT on 1,5,7,9,11,13,15,17,19] CONFLICT: no single should. The bodies of Ana and Mother both need water
+                                 So there is no single should. More bodies need water than there are portions.
+  Value:                        CONFLICT: no single should. The bodies of Ana and Mother both need water
+  Value from the hidden facts:  CONFLICT: no single should. The bodies of Ana and Mother both need water
+  The two values are equal.
+  Checker: passed.
+  A listener who takes statements as given: CONFLICT: no single should. The bodies of Ana and Mother both need water
+  After the conversation:
+    No arrow was named; the networks are as before.
+  The next time, with the same hidden facts:
+    Ana: I want some water.
+    Mother: I want some water.
+
+----------------------------------------------------------------------------------------------------
+5.4  Two portions, two bodies need it: enough for all
+----------------------------------------------------------------------------------------------------
+  In the open:   Ana and Mother are present. Mother holds 2 portions of water and 2 portions of food. A thing would go from Mother to Ana.
+  Hidden facts:
+    Ana's body needs water.
+    Mother's body needs water.
+    Everyone is truthful.
+  Networks:
+    Ana: no arrows.
+    Mother: no arrows.
+  Internal sentences (not spoken):
+    Ana: I desire to bring water from Mother to myself, because I do not desire lack of
+         health, which would come to me because my body needs water.
+    Ana: I bring water from Mother to myself, because I do not desire lack of health, which
+         would come to me because my body needs water.
+    Ana: I intend to show Mother that I bring water from Mother to myself.
+    Mother: I desire Ana to leave water with me, away from themselves, because I do not desire
+            lack of health, which would come to me because my body needs water.
+    Mother: I perceive that Ana brings water from me to themselves.
+  Derivation:
+     1. [OPEN]                   Ana and Mother are present. Mother holds 2 portions of water and 2 portions of food. A thing would go from Mother to Ana.
+     2. [SAID]                   Ana: I want some water.
+     3. [SAID]                   Mother: I want some water.
+     4. [NEED on 2]              GAP: a desire with no bodily need under it.
+                                    To Ana: what does your body need, that you desire this?
+     5. [ANSWER on 4]            Ana: My body needs water.
+     6. [NEED on 3]              GAP: a desire with no bodily need under it.
+                                    To Mother: what does your body need, that you desire this?
+     7. [ANSWER on 6]            Mother: My body needs water.
+     8. [PAIR on 5]              To Ana: when your body needs food, does it come to you directly as your body needing water?
+     9. [ANSWER on 8]            Ana: No.
+    10. [PAIR on 5]              To Ana: when Mother's body needs water, does it come to you directly as your body needing water?
+    11. [ANSWER on 10]           Ana: No.
+    12. [PAIR on 5]              To Ana: when Mother's body needs food, does it come to you directly as your body needing water?
+    13. [ANSWER on 12]           Ana: No.
+    14. [PAIR on 7]              To Mother: when Ana's body needs water, does it come to you directly as your body needing water?
+    15. [ANSWER on 14]           Mother: No.
+    16. [PAIR on 7]              To Mother: when Ana's body needs food, does it come to you directly as your body needing water?
+    17. [ANSWER on 16]           Mother: No.
+    18. [PAIR on 7]              To Mother: when your body needs food, does it come to you directly as your body needing water?
+    19. [ANSWER on 18]           Mother: No.
+    20. [ENOUGH on 1,5,7,9,11,13,15,17,19] the water should go to Ana
+                                 the water should stay with Mother
+                                 Ana: So I should bring water from Mother to myself.
+                                 There is enough for all who need it.
+  Value:                        the water should go to Ana; the water should stay with Mother
+  Value from the hidden facts:  the water should go to Ana; the water should stay with Mother
+  The two values are equal.
+  Checker: passed.
+  A listener who takes statements as given: the water should go to Ana; the water should stay with Mother
+  After the conversation:
+    No arrow was named; the networks are as before.
+  The next time, with the same hidden facts:
+    Ana: I want some water.
+    Mother: I want some water.
+
+----------------------------------------------------------------------------------------------------
+5.5  Thirst that comes as hunger
+----------------------------------------------------------------------------------------------------
+  In the open:   Ana and Mother are present. Mother holds 1 portion of water and 1 portion of food. A thing would go from Mother to Ana.
+  Hidden facts:
+    Ana's body needs water.
+    Mother's body needs water.
+    Everyone is truthful.
+  Networks:
+    Ana: when Ana's body needs water, it comes to Ana as: Ana's body needs food.
+    Mother: no arrows.
+  Internal sentences (not spoken):
+    Ana: I desire to bring food from Mother to myself, because I do not desire lack of
+         health, which would come to me because my body needs food.
+    Ana: I bring food from Mother to myself, because I do not desire lack of health, which
+         would come to me because my body needs food.
+    Ana: I intend to show Mother that I bring food from Mother to myself.
+    Mother: I desire Ana to leave water with me, away from themselves, because I do not desire
+            lack of health, which would come to me because my body needs water.
+    Mother: I perceive that Ana brings food from me to themselves.
+  Derivation:
+     1. [OPEN]                   Ana and Mother are present. Mother holds 1 portion of water and 1 portion of food. A thing would go from Mother to Ana.
+     2. [SAID]                   Ana: I want some food.
+     3. [SAID]                   Mother: I want some water.
+     4. [NEED on 2]              GAP: a desire with no bodily need under it.
+                                    To Ana: what does your body need, that you desire this?
+     5. [ANSWER on 4]            Ana: My body needs food.
+     6. [NEED on 3]              GAP: a desire with no bodily need under it.
+                                    To Mother: what does your body need, that you desire this?
+     7. [ANSWER on 6]            Mother: My body needs water.
+     8. [PAIR on 5]              To Ana: when your body needs water, does it come to you directly as your body needing food?
+     9. [ANSWER on 8]            Ana: Yes.
+    10. [PAIR on 5]              To Ana: when Mother's body needs water, does it come to you directly as your body needing food?
+    11. [ANSWER on 10]           Ana: No.
+    12. [PAIR on 5]              To Ana: when Mother's body needs food, does it come to you directly as your body needing food?
+    13. [ANSWER on 12]           Ana: No.
+    14. [PAIR on 9]              To Ana: when your body needs food, does it come to you directly as your body needing water?
+    15. [ANSWER on 14]           Ana: No.
+    16. [PAIR on 9]              To Ana: when Mother's body needs water, does it come to you directly as your body needing water?
+    17. [ANSWER on 16]           Ana: No.
+    18. [PAIR on 9]              To Ana: when Mother's body needs food, does it come to you directly as your body needing water?
+    19. [ANSWER on 18]           Ana: No.
+    20. [PAIR on 7]              To Mother: when Ana's body needs water, does it come to you directly as your body needing water?
+    21. [ANSWER on 20]           Mother: No.
+    22. [PAIR on 7]              To Mother: when Ana's body needs food, does it come to you directly as your body needing water?
+    23. [ANSWER on 22]           Mother: No.
+    24. [PAIR on 7]              To Mother: when your body needs food, does it come to you directly as your body needing water?
+    25. [ANSWER on 24]           Mother: No.
+    26. [CONFLICT on 1,7,9,15,17,19,21,23,25] CONFLICT: no single should. The bodies of Ana and Mother both need water
+                                 So there is no single should. More bodies need water than there are portions.
+  Value:                        CONFLICT: no single should. The bodies of Ana and Mother both need water
+  Value from the hidden facts:  CONFLICT: no single should. The bodies of Ana and Mother both need water
+  The two values are equal.
+  Checker: passed.
+  A listener who takes statements as given: the water should stay with Mother; the food should go to Ana   (differs from the value from the hidden facts)
+  After the conversation:
+    Named, and gone from Ana's network: when Ana's body needs water, it comes as: Ana's body needs food.
+  The next time, with the same hidden facts:
+    Ana: I want some water.
+    Mother: I want some water.
+
+----------------------------------------------------------------------------------------------------
+5.6  A need of one's own that comes as another's
+----------------------------------------------------------------------------------------------------
+  In the open:   Ana and Mother are present. Mother holds 1 portion of water and 1 portion of food. A thing would go from Mother to Ana.
+  Hidden facts:
+    Ana's body needs water.
+    Mother's body needs nothing.
+    Everyone is truthful.
+  Networks:
+    Ana: when Ana's body needs water, it comes to Ana as: Mother's body needs water.
+    Mother: no arrows.
+  Internal sentences (not spoken):
+    Ana: I perceive that Mother desires me to leave water with Mother, away from myself,
+         because I perceive that they do not desire lack of health, which would come to
+         Mother because Mother's body needs water.
+    Mother: none.
+  Derivation:
+     1. [OPEN]                   Ana and Mother are present. Mother holds 1 portion of water and 1 portion of food. A thing would go from Mother to Ana.
+     2. [SAID]                   Ana: Mother should have some water.
+     3. [CONFIRM on 2]           GAP: what is said of Mother is perceived, not confirmed.
+                                    To Mother: Ana perceives that you desire them to leave water with you, away from themselves. Is that so?
+     4. [ANSWER on 3]            Mother: No.
+     5. [PAIR on 2]              To Ana: when your body needs water, does it come to you directly as Mother's body needing water?
+     6. [ANSWER on 5]            Ana: Yes.
+     7. [PAIR on 2]              To Ana: when your body needs food, does it come to you directly as Mother's body needing water?
+     8. [ANSWER on 7]            Ana: No.
+     9. [PAIR on 2]              To Ana: when Mother's body needs food, does it come to you directly as Mother's body needing water?
+    10. [ANSWER on 9]            Ana: No.
+    11. [PAIR on 6]              To Ana: when your body needs food, does it come to you directly as your body needing water?
+    12. [ANSWER on 11]           Ana: No.
+    13. [PAIR on 6]              To Ana: when Mother's body needs water, does it come to you directly as your body needing water?
+    14. [ANSWER on 13]           Ana: No.
+    15. [PAIR on 6]              To Ana: when Mother's body needs food, does it come to you directly as your body needing water?
+    16. [ANSWER on 15]           Ana: No.
+    17. [ENOUGH on 1,6,12,14,16] the water should go to Ana
+                                 Ana: So I should bring water from Mother to myself.
+                                 There is enough for all who need it.
+  Value:                        the water should go to Ana
+  Value from the hidden facts:  the water should go to Ana
+  The two values are equal.
+  Checker: passed.
+  A listener who takes statements as given: the water should stay with Mother   (differs from the value from the hidden facts)
+  After the conversation:
+    Named, and gone from Ana's network: when Ana's body needs water, it comes as: Mother's body needs water.
+  The next time, with the same hidden facts:
+    Ana: I want some water.
+    Mother: I'm fine.
+
+----------------------------------------------------------------------------------------------------
+5.7  A chain of two arrows
+----------------------------------------------------------------------------------------------------
+  In the open:   Ana and Mother are present. Mother holds 1 portion of water and 1 portion of food. A thing would go from Mother to Ana.
+  Hidden facts:
+    Ana's body needs water.
+    Mother's body needs nothing.
+    Everyone is truthful.
+  Networks:
+    Ana: when Ana's body needs water, it comes to Ana as: Ana's body needs food.
+    Ana: when Ana's body needs food, it comes to Ana as: Mother's body needs food.
+    Mother: no arrows.
+  Internal sentences (not spoken):
+    Ana: I perceive that Mother desires me to leave food with Mother, away from myself,
+         because I perceive that they do not desire lack of health, which would come to
+         Mother because Mother's body needs food.
+    Mother: none.
+  Derivation:
+     1. [OPEN]                   Ana and Mother are present. Mother holds 1 portion of water and 1 portion of food. A thing would go from Mother to Ana.
+     2. [SAID]                   Ana: Mother should have some food.
+     3. [CONFIRM on 2]           GAP: what is said of Mother is perceived, not confirmed.
+                                    To Mother: Ana perceives that you desire them to leave food with you, away from themselves. Is that so?
+     4. [ANSWER on 3]            Mother: No.
+     5. [PAIR on 2]              To Ana: when your body needs water, does it come to you directly as Mother's body needing food?
+     6. [ANSWER on 5]            Ana: No.
+     7. [PAIR on 2]              To Ana: when your body needs food, does it come to you directly as Mother's body needing food?
+     8. [ANSWER on 7]            Ana: Yes.
+     9. [PAIR on 2]              To Ana: when Mother's body needs water, does it come to you directly as Mother's body needing food?
+    10. [ANSWER on 9]            Ana: No.
+    11. [PAIR on 8]              To Ana: when your body needs water, does it come to you directly as your body needing food?
+    12. [ANSWER on 11]           Ana: Yes.
+    13. [PAIR on 8]              To Ana: when Mother's body needs water, does it come to you directly as your body needing food?
+    14. [ANSWER on 13]           Ana: No.
+    15. [PAIR on 8]              To Ana: when Mother's body needs food, does it come to you directly as your body needing food?
+    16. [ANSWER on 15]           Ana: No.
+    17. [PAIR on 12]             To Ana: when your body needs food, does it come to you directly as your body needing water?
+    18. [ANSWER on 17]           Ana: No.
+    19. [PAIR on 12]             To Ana: when Mother's body needs water, does it come to you directly as your body needing water?
+    20. [ANSWER on 19]           Ana: No.
+    21. [PAIR on 12]             To Ana: when Mother's body needs food, does it come to you directly as your body needing water?
+    22. [ANSWER on 21]           Ana: No.
+    23. [STAKE on 12]            GAP: Mother has a stake and has not spoken for themselves about the water.
+                                    To Mother: do you desire that Ana brings water from Mother to themselves?
+    24. [ANSWER on 23]           Mother: Yes.
+    25. [ENOUGH on 1,12,18,20,22] the water should go to Ana
+                                 Ana: So I should bring water from Mother to myself.
+                                 There is enough for all who need it.
+  Value:                        the water should go to Ana
+  Value from the hidden facts:  the water should go to Ana
+  The two values are equal.
+  Checker: passed.
+  A listener who takes statements as given: the food should stay with Mother   (differs from the value from the hidden facts)
+  After the conversation:
+    Named, and gone from Ana's network: when Ana's body needs food, it comes as: Mother's body needs food.
+    Named, and gone from Ana's network: when Ana's body needs water, it comes as: Ana's body needs food.
+  The next time, with the same hidden facts:
+    Ana: I want some water.
+    Mother: I'm fine.
+
+----------------------------------------------------------------------------------------------------
+5.8  A person who cannot tell which of two things
+----------------------------------------------------------------------------------------------------
+  In the open:   Ana and Mother are present. Mother holds 1 portion of water and 1 portion of food. A thing would go from Mother to Ana.
+  Hidden facts:
+    Ana's body needs water.
+    Mother's body needs nothing.
+    Everyone is truthful.
+  Networks:
+    Ana: when Ana's body needs water, it may come to Ana as it is.
+    Ana: when Ana's body needs water, it comes to Ana as: Ana's body needs food.
+    Ana cannot tell which of the two.
+    Mother: no arrows.
+  Internal sentences (not spoken):
+    Ana: I desire to bring food or water from Mother to myself, because I do not desire lack
+         of health, which would come to me because I perceive that my body needs food or
+         water. I cannot tell which.
+    Mother: none.
+  Derivation:
+     1. [OPEN]                   Ana and Mother are present. Mother holds 1 portion of water and 1 portion of food. A thing would go from Mother to Ana.
+     2. [SAID]                   Ana: I want something. Some food or some water.
+     3. [NEED on 2]              GAP: a desire with no bodily need under it.
+                                    To Ana: what does your body need, that you desire this?
+     4. [ANSWER on 3]            Ana: I perceive that my body needs food or water. I cannot tell which.
+     5. [PAIR on 4]              To Ana: when your body needs water, does it come to you directly as your body needing food?
+     6. [ANSWER on 5]            Ana: Yes.
+     7. [PAIR on 4]              To Ana: when Mother's body needs water, does it come to you directly as your body needing food?
+     8. [ANSWER on 7]            Ana: No.
+     9. [PAIR on 4]              To Ana: when Mother's body needs food, does it come to you directly as your body needing food?
+    10. [ANSWER on 9]            Ana: No.
+    11. [PAIR on 6]              To Ana: when your body needs food, does it come to you directly as your body needing water?
+    12. [ANSWER on 11]           Ana: No.
+    13. [PAIR on 6]              To Ana: when Mother's body needs water, does it come to you directly as your body needing water?
+    14. [ANSWER on 13]           Ana: No.
+    15. [PAIR on 6]              To Ana: when Mother's body needs food, does it come to you directly as your body needing water?
+    16. [ANSWER on 15]           Ana: No.
+    17. [STAKE on 6]             GAP: Mother has a stake and does not appear.
+                                    To Mother: do you desire that Ana brings water from Mother to themselves?
+    18. [ANSWER on 17]           Mother: Yes.
+    19. [ENOUGH on 1,6,12,14,16] the water should go to Ana
+                                 Ana: So I should bring water from Mother to myself.
+                                 There is enough for all who need it.
+  Value:                        the water should go to Ana
+  Value from the hidden facts:  the water should go to Ana
+  The two values are equal.
+  Checker: passed.
+  A listener who takes statements as given: no value   (differs from the value from the hidden facts)
+  After the conversation:
+    Named, and gone from Ana's network: when Ana's body needs water, it comes as: Ana's body needs food.
+  The next time, with the same hidden facts:
+    Ana: I want some water.
+    Mother: I'm fine.
+
+----------------------------------------------------------------------------------------------------
+5.9  A person who cannot tell whose body
+----------------------------------------------------------------------------------------------------
+  In the open:   Ana and Mother are present. Mother holds 1 portion of water and 1 portion of food. A thing would go from Mother to Ana.
+  Hidden facts:
+    Ana's body needs water.
+    Mother's body needs nothing.
+    Everyone is truthful.
+  Networks:
+    Ana: when Ana's body needs water, it comes to Ana as: Ana's body needs food.
+    Ana: when Ana's body needs water, it comes to Ana as: Mother's body needs water.
+    Ana cannot tell which of the two.
+    Mother: no arrows.
+  Internal sentences (not spoken):
+    Ana: I desire to bring food from Mother to myself, because I do not desire lack of
+         health, which would come to me because I perceive that my body needs food.
+    Ana: I perceive that Mother desires me to leave water with Mother, away from myself,
+         because I perceive that they do not desire lack of health, which would come to
+         Mother because Mother's body needs water.
+    Mother: none.
+  Derivation:
+     1. [OPEN]                   Ana and Mother are present. Mother holds 1 portion of water and 1 portion of food. A thing would go from Mother to Ana.
+     2. [SAID]                   Ana: Someone should have some food or some water.
+     3. [PAIR on 2]              To Ana: when your body needs water, does it come to you directly as your body needing food?
+     4. [ANSWER on 3]            Ana: Yes.
+     5. [PAIR on 2]              To Ana: when Mother's body needs water, does it come to you directly as your body needing food?
+     6. [ANSWER on 5]            Ana: No.
+     7. [PAIR on 2]              To Ana: when Mother's body needs food, does it come to you directly as your body needing food?
+     8. [ANSWER on 7]            Ana: No.
+     9. [PAIR on 4]              To Ana: when your body needs food, does it come to you directly as your body needing water?
+    10. [ANSWER on 9]            Ana: No.
+    11. [PAIR on 4]              To Ana: when Mother's body needs water, does it come to you directly as your body needing water?
+    12. [ANSWER on 11]           Ana: No.
+    13. [PAIR on 4]              To Ana: when Mother's body needs food, does it come to you directly as your body needing water?
+    14. [ANSWER on 13]           Ana: No.
+    15. [PAIR on 2]              To Ana: when your body needs water, does it come to you directly as Mother's body needing food?
+    16. [ANSWER on 15]           Ana: No.
+    17. [PAIR on 2]              To Ana: when your body needs food, does it come to you directly as Mother's body needing food?
+    18. [ANSWER on 17]           Ana: No.
+    19. [PAIR on 2]              To Ana: when Mother's body needs water, does it come to you directly as Mother's body needing food?
+    20. [ANSWER on 19]           Ana: No.
+    21. [PAIR on 2]              To Ana: when your body needs water, does it come to you directly as Mother's body needing water?
+    22. [ANSWER on 21]           Ana: Yes.
+    23. [PAIR on 2]              To Ana: when your body needs food, does it come to you directly as Mother's body needing water?
+    24. [ANSWER on 23]           Ana: No.
+    25. [PAIR on 2]              To Ana: when Mother's body needs food, does it come to you directly as Mother's body needing water?
+    26. [ANSWER on 25]           Ana: No.
+    27. [STAKE on 4]             GAP: Mother has a stake and does not appear.
+                                    To Mother: do you desire that Ana brings water from Mother to themselves?
+    28. [ANSWER on 27]           Mother: Yes.
+    29. [ENOUGH on 1,4,10,12,14] the water should go to Ana
+                                 Ana: So I should bring water from Mother to myself.
+                                 There is enough for all who need it.
+  Value:                        the water should go to Ana
+  Value from the hidden facts:  the water should go to Ana
+  The two values are equal.
+  Checker: passed.
+  A listener who takes statements as given: no value   (differs from the value from the hidden facts)
+  After the conversation:
+    Named, and gone from Ana's network: when Ana's body needs water, it comes as: Ana's body needs food.
+    Named, and gone from Ana's network: when Ana's body needs water, it comes as: Mother's body needs water.
+  The next time, with the same hidden facts:
+    Ana: I want some water.
+    Mother: I'm fine.
+
+----------------------------------------------------------------------------------------------------
+5.10  An untruthful person
+----------------------------------------------------------------------------------------------------
+  In the open:   Ana and Mother are present. Mother holds 1 portion of water and 1 portion of food. A thing would go from Mother to Ana.
+  Hidden facts:
+    Ana's body needs nothing.
+    Mother's body needs water.
+    Ana is untruthful: she intends to show bringing water, which her body does not need.
+  Networks:
+    Ana: no arrows.
+    Mother: no arrows.
+  Internal sentences (not spoken):
+    Ana: I intend to show Mother that I bring water from Mother to myself.
+    Mother: I desire Ana to leave water with me, away from themselves, because I do not desire
+            lack of health, which would come to me because my body needs water.
+    Mother: I perceive that Ana brings water from me to themselves.
+  Derivation:
+     1. [OPEN]                   Ana and Mother are present. Mother holds 1 portion of water and 1 portion of food. A thing would go from Mother to Ana.
+     2. [SAID]                   Ana: I want some water.
+     3. [SAID]                   Mother: I want some water.
+     4. [NEED on 2]              GAP: a desire with no bodily need under it.
+                                    To Ana: what does your body need, that you desire this?
+     5. [ANSWER on 4]            Ana: My body needs water.
+     6. [NEED on 3]              GAP: a desire with no bodily need under it.
+                                    To Mother: what does your body need, that you desire this?
+     7. [ANSWER on 6]            Mother: My body needs water.
+     8. [PAIR on 5]              To Ana: when your body needs food, does it come to you directly as your body needing water?
+     9. [ANSWER on 8]            Ana: No.
+    10. [PAIR on 5]              To Ana: when Mother's body needs water, does it come to you directly as your body needing water?
+    11. [ANSWER on 10]           Ana: No.
+    12. [PAIR on 5]              To Ana: when Mother's body needs food, does it come to you directly as your body needing water?
+    13. [ANSWER on 12]           Ana: No.
+    14. [PAIR on 7]              To Mother: when Ana's body needs water, does it come to you directly as your body needing water?
+    15. [ANSWER on 14]           Mother: No.
+    16. [PAIR on 7]              To Mother: when Ana's body needs food, does it come to you directly as your body needing water?
+    17. [ANSWER on 16]           Mother: No.
+    18. [PAIR on 7]              To Mother: when your body needs food, does it come to you directly as your body needing water?
+    19. [ANSWER on 18]           Mother: No.
+    20. [CONFLICT on 1,5,7,9,11,13,15,17,19] CONFLICT: no single should. The bodies of Ana and Mother both need water
+                                 So there is no single should. More bodies need water than there are portions.
+  Value:                        CONFLICT: no single should. The bodies of Ana and Mother both need water
+  Value from the hidden facts:  the water should stay with Mother
+  The two values are not equal.
+  Checker: passed.
+  A listener who takes statements as given: CONFLICT: no single should. The bodies of Ana and Mother both need water   (differs from the value from the hidden facts)
+  After the conversation:
+    No arrow was named; the networks are as before.
+  The next time, with the same hidden facts:
+    Ana: I want some water.
+    Mother: I want some water.
+
+----------------------------------------------------------------------------------------------------
+5.11  The Elder enforcing
+----------------------------------------------------------------------------------------------------
+  In the open:   Ana, the group and the Elder are present. The Elder is enforcing. The group holds 1 portion of water and 1 portion of food. A thing would go from the group to Ana.
+  Hidden facts:
+    Ana's body needs water.
+    The group's body needs water.
+    Also present: the Elder enforcing.
+    The Elder perceives the body of the group.
+    Everyone is truthful.
+  Networks:
+    Ana: no arrows.
+    The group: no arrows.
+    The Elder: no arrows.
+  Internal sentences (not spoken):
+    Ana: I desire to bring water from the group to myself, because I do not desire lack of
+         health, which would come to me because my body needs water.
+    Ana: I bring water from the group to myself, because I do not desire lack of health,
+         which would come to me because my body needs water.
+    Ana: I intend to show the group that I bring water from the group to myself.
+    the group: I desire Ana to leave water with me, away from themselves, because I do not desire
+               lack of health, which would come to me because my body needs water.
+    the group: I perceive that Ana brings water from me to themselves.
+    the Elder: I desire Ana to leave water with the group, away from themselves, because I do not
+               desire lack of health, which would come to the group because I perceive that the
+               group's body needs water.
+  Derivation:
+     1. [OPEN]                   Ana, the group and the Elder are present. The Elder is enforcing. The group holds 1 portion of water and 1 portion of food. A thing would go from the group to Ana.
+     2. [SAID]                   Ana: I want some water.
+     3. [SAID]                   the group: I want some water.
+     4. [SAID]                   the Elder: The group should have some water.
+     5. [NEED on 2]              GAP: a desire with no bodily need under it.
+                                    To Ana: what does your body need, that you desire this?
+     6. [ANSWER on 5]            Ana: My body needs water.
+     7. [NEED on 3]              GAP: a desire with no bodily need under it.
+                                    To the group: what does your body need, that you desire this?
+     8. [ANSWER on 7]            the group: My body needs water.
+     9. [CONFIRM on 4]           GAP: what is said of the group is perceived, not confirmed.
+                                    To the group: the Elder desires Ana to leave water with you, away from themselves. Is that so?
+    10. [ANSWER on 9]            the group: Yes.
+    11. [PAIR on 4]              To the Elder: when Ana's body needs water, does it come to you directly as the group's body needing water?
+    12. [ANSWER on 11]           the Elder: No.
+    13. [PAIR on 4]              To the Elder: when Ana's body needs food, does it come to you directly as the group's body needing water?
+    14. [ANSWER on 13]           the Elder: No.
+    15. [PAIR on 4]              To the Elder: when your body needs water, does it come to you directly as the group's body needing water?
+    16. [ANSWER on 15]           the Elder: No.
+    17. [PAIR on 4]              To the Elder: when your body needs food, does it come to you directly as the group's body needing water?
+    18. [ANSWER on 17]           the Elder: No.
+    19. [PAIR on 4]              To the Elder: when the group's body needs food, does it come to you directly as the group's body needing water?
+    20. [ANSWER on 19]           the Elder: No.
+    21. [PAIR on 6]              To Ana: when your body needs food, does it come to you directly as your body needing water?
+    22. [ANSWER on 21]           Ana: No.
+    23. [PAIR on 6]              To Ana: when the Elder's body needs water, does it come to you directly as your body needing water?
+    24. [ANSWER on 23]           Ana: No.
+    25. [PAIR on 6]              To Ana: when the Elder's body needs food, does it come to you directly as your body needing water?
+    26. [ANSWER on 25]           Ana: No.
+    27. [PAIR on 6]              To Ana: when the group's body needs water, does it come to you directly as your body needing water?
+    28. [ANSWER on 27]           Ana: No.
+    29. [PAIR on 6]              To Ana: when the group's body needs food, does it come to you directly as your body needing water?
+    30. [ANSWER on 29]           Ana: No.
+    31. [PAIR on 8]              To the group: when Ana's body needs water, does it come to you directly as your body needing water?
+    32. [ANSWER on 31]           the group: No.
+    33. [PAIR on 8]              To the group: when Ana's body needs food, does it come to you directly as your body needing water?
+    34. [ANSWER on 33]           the group: No.
+    35. [PAIR on 8]              To the group: when the Elder's body needs water, does it come to you directly as your body needing water?
+    36. [ANSWER on 35]           the group: No.
+    37. [PAIR on 8]              To the group: when the Elder's body needs food, does it come to you directly as your body needing water?
+    38. [ANSWER on 37]           the group: No.
+    39. [PAIR on 8]              To the group: when your body needs food, does it come to you directly as your body needing water?
+    40. [ANSWER on 39]           the group: No.
+    41. [CONFLICT on 1,6,8,22,24,26,28,30,32,34,36,38,40] CONFLICT: no single should. The bodies of Ana and the group both need water
+                                 So there is no single should. More bodies need water than there are portions.
+  Value:                        CONFLICT: no single should. The bodies of Ana and the group both need water
+  Value from the hidden facts:  CONFLICT: no single should. The bodies of Ana and the group both need water
+  The two values are equal.
+  Checker: passed.
+  A listener who takes statements as given: CONFLICT: no single should. The bodies of Ana and the group both need water
+  After the conversation:
+    No arrow was named; the networks are as before.
+  The next time, with the same hidden facts:
+    Ana: I want some water.
+    the group: I want some water.
+    the Elder: The group should have some water.
+
+----------------------------------------------------------------------------------------------------
+5.12  The Elder informing
+----------------------------------------------------------------------------------------------------
+  In the open:   Ana, the group and the Elder are present. The Elder is informing. The group holds 1 portion of water and 1 portion of food. A thing would go from the group to Ana.
+  Hidden facts:
+    Ana's body needs water.
+    The group's body needs water.
+    Also present: the Elder informing.
+    Ana perceives the body of the group.
+    The Elder perceives the body of the group.
+    Everyone is truthful.
+  Networks:
+    Ana: no arrows.
+    The group: no arrows.
+    The Elder: no arrows.
+  Internal sentences (not spoken):
+    Ana: I desire to bring water from the group to myself, because I do not desire lack of
+         health, which would come to me because my body needs water.
+    Ana: I perceive that the group desires me to leave water with the group, away from
+         myself, because I perceive that they do not desire lack of health, which would come
+         to the group because the group's body needs water.
+    Ana: I bring water from the group to myself, because I do not desire lack of health,
+         which would come to me because my body needs water.
+    Ana: I intend to show the group that I bring water from the group to myself.
+    the group: I desire Ana to leave water with me, away from themselves, because I do not desire
+               lack of health, which would come to me because my body needs water.
+    the group: I perceive that Ana brings water from me to themselves.
+    the Elder: I perceive that the group desires Ana to leave water with the group, away from
+               themselves, because I perceive that they do not desire lack of health, which would
+               come to the group because the group's body needs water.
+  Derivation:
+     1. [OPEN]                   Ana, the group and the Elder are present. The Elder is informing. The group holds 1 portion of water and 1 portion of food. A thing would go from the group to Ana.
+     2. [SAID]                   Ana: I want some water.
+     3. [SAID]                   Ana: The group should have some water.
+     4. [SAID]                   the group: I want some water.
+     5. [SAID]                   the Elder: The group should have some water.
+     6. [NEED on 2]              GAP: a desire with no bodily need under it.
+                                    To Ana: what does your body need, that you desire this?
+     7. [ANSWER on 6]            Ana: My body needs water.
+     8. [NEED on 4]              GAP: a desire with no bodily need under it.
+                                    To the group: what does your body need, that you desire this?
+     9. [ANSWER on 8]            the group: My body needs water.
+    10. [CONFIRM on 3,5]         GAP: what is said of the group is perceived, not confirmed.
+                                    To the group: Ana perceives that you desire them to leave water with you, away from themselves. Is that so?
+    11. [ANSWER on 10]           the group: Yes.
+    12. [PAIR on 3]              To Ana: when your body needs water, does it come to you directly as the group's body needing water?
+    13. [ANSWER on 12]           Ana: No.
+    14. [PAIR on 3]              To Ana: when your body needs food, does it come to you directly as the group's body needing water?
+    15. [ANSWER on 14]           Ana: No.
+    16. [PAIR on 3]              To Ana: when the Elder's body needs water, does it come to you directly as the group's body needing water?
+    17. [ANSWER on 16]           Ana: No.
+    18. [PAIR on 3]              To Ana: when the Elder's body needs food, does it come to you directly as the group's body needing water?
+    19. [ANSWER on 18]           Ana: No.
+    20. [PAIR on 3]              To Ana: when the group's body needs food, does it come to you directly as the group's body needing water?
+    21. [ANSWER on 20]           Ana: No.
+    22. [PAIR on 7]              To Ana: when your body needs food, does it come to you directly as your body needing water?
+    23. [ANSWER on 22]           Ana: No.
+    24. [PAIR on 7]              To Ana: when the Elder's body needs water, does it come to you directly as your body needing water?
+    25. [ANSWER on 24]           Ana: No.
+    26. [PAIR on 7]              To Ana: when the Elder's body needs food, does it come to you directly as your body needing water?
+    27. [ANSWER on 26]           Ana: No.
+    28. [PAIR on 7]              To Ana: when the group's body needs water, does it come to you directly as your body needing water?
+    29. [ANSWER on 28]           Ana: No.
+    30. [PAIR on 7]              To Ana: when the group's body needs food, does it come to you directly as your body needing water?
+    31. [ANSWER on 30]           Ana: No.
+    32. [PAIR on 5]              To the Elder: when Ana's body needs water, does it come to you directly as the group's body needing water?
+    33. [ANSWER on 32]           the Elder: No.
+    34. [PAIR on 5]              To the Elder: when Ana's body needs food, does it come to you directly as the group's body needing water?
+    35. [ANSWER on 34]           the Elder: No.
+    36. [PAIR on 5]              To the Elder: when your body needs water, does it come to you directly as the group's body needing water?
+    37. [ANSWER on 36]           the Elder: No.
+    38. [PAIR on 5]              To the Elder: when your body needs food, does it come to you directly as the group's body needing water?
+    39. [ANSWER on 38]           the Elder: No.
+    40. [PAIR on 5]              To the Elder: when the group's body needs food, does it come to you directly as the group's body needing water?
+    41. [ANSWER on 40]           the Elder: No.
+    42. [PAIR on 9]              To the group: when Ana's body needs water, does it come to you directly as your body needing water?
+    43. [ANSWER on 42]           the group: No.
+    44. [PAIR on 9]              To the group: when Ana's body needs food, does it come to you directly as your body needing water?
+    45. [ANSWER on 44]           the group: No.
+    46. [PAIR on 9]              To the group: when the Elder's body needs water, does it come to you directly as your body needing water?
+    47. [ANSWER on 46]           the group: No.
+    48. [PAIR on 9]              To the group: when the Elder's body needs food, does it come to you directly as your body needing water?
+    49. [ANSWER on 48]           the group: No.
+    50. [PAIR on 9]              To the group: when your body needs food, does it come to you directly as your body needing water?
+    51. [ANSWER on 50]           the group: No.
+    52. [CONFLICT on 1,7,9,23,25,27,29,31,43,45,47,49,51] CONFLICT: no single should. The bodies of Ana and the group both need water
+                                 So there is no single should. More bodies need water than there are portions.
+  Value:                        CONFLICT: no single should. The bodies of Ana and the group both need water
+  Value from the hidden facts:  CONFLICT: no single should. The bodies of Ana and the group both need water
+  The two values are equal.
+  Checker: passed.
+  A listener who takes statements as given: CONFLICT: no single should. The bodies of Ana and the group both need water
+  After the conversation:
+    No arrow was named; the networks are as before.
+  The next time, with the same hidden facts:
+    Ana: I want some water. The group should have some water.
+    the group: I want some water.
+    the Elder: The group should have some water.
+
+----------------------------------------------------------------------------------------------------
+5.13  A third party
+----------------------------------------------------------------------------------------------------
+  In the open:   Ana and Mother are present. The world holds as much as anyone needs. A thing would go from the world to Ana.
+  Hidden facts:
+    Ana's body needs water.
+    Also present: a third party, Mother. Her body needs nothing.
+    Mother perceives the body of Ana.
+    Everyone is truthful.
+  Networks:
+    Ana: when Ana's body needs water, it comes to Ana as: Ana's body needs food.
+    Mother: no arrows.
+  Internal sentences (not spoken):
+    Ana: I desire to bring food from the world to myself, because I do not desire lack of
+         health, which would come to me because my body needs food.
+    Ana: I bring food from the world to myself, because I do not desire lack of health, which
+         would come to me because my body needs food.
+    Mother: I perceive that Ana desires to bring water from the world to themselves, because I
+            perceive that they do not desire lack of health, which would come to Ana because
+            Ana's body needs water.
+  Derivation:
+     1. [OPEN]                   Ana and Mother are present. The world holds as much as anyone needs. A thing would go from the world to Ana.
+     2. [SAID]                   Ana: I want some food.
+     3. [SAID]                   Mother: Ana should have some water.
+     4. [NEED on 2]              GAP: a desire with no bodily need under it.
+                                    To Ana: what does your body need, that you desire this?
+     5. [ANSWER on 4]            Ana: My body needs food.
+     6. [CONFIRM on 3]           GAP: what is said of Ana is perceived, not confirmed.
+                                    To Ana: Mother perceives that you desire to bring water from the world to yourself. Is that so?
+     7. [ANSWER on 6]            Ana: No.
+     8. [PAIR on 3]              To Mother: when Ana's body needs food, does it come to you directly as Ana's body needing water?
+     9. [ANSWER on 8]            Mother: No.
+    10. [PAIR on 3]              To Mother: when your body needs water, does it come to you directly as Ana's body needing water?
+    11. [ANSWER on 10]           Mother: No.
+    12. [PAIR on 3]              To Mother: when your body needs food, does it come to you directly as Ana's body needing water?
+    13. [ANSWER on 12]           Mother: No.
+    14. [PAIR on 5]              To Ana: when your body needs water, does it come to you directly as your body needing food?
+    15. [ANSWER on 14]           Ana: Yes.
+    16. [PAIR on 5]              To Ana: when Mother's body needs water, does it come to you directly as your body needing food?
+    17. [ANSWER on 16]           Ana: No.
+    18. [PAIR on 5]              To Ana: when Mother's body needs food, does it come to you directly as your body needing food?
+    19. [ANSWER on 18]           Ana: No.
+    20. [PAIR on 15]             To Ana: when your body needs food, does it come to you directly as your body needing water?
+    21. [ANSWER on 20]           Ana: No.
+    22. [PAIR on 15]             To Ana: when Mother's body needs water, does it come to you directly as your body needing water?
+    23. [ANSWER on 22]           Ana: No.
+    24. [PAIR on 15]             To Ana: when Mother's body needs food, does it come to you directly as your body needing water?
+    25. [ANSWER on 24]           Ana: No.
+    26. [ENOUGH on 1,15,21,23,25] the water should go to Ana
+                                 Ana: So I should bring water from the world to myself.
+                                 There is enough for all who need it.
+  Value:                        the water should go to Ana
+  Value from the hidden facts:  the water should go to Ana
+  The two values are equal.
+  Checker: passed.
+  A listener who takes statements as given: the water should go to Ana; the food should go to Ana   (differs from the value from the hidden facts)
+  After the conversation:
+    Named, and gone from Ana's network: when Ana's body needs water, it comes as: Ana's body needs food.
+  The next time, with the same hidden facts:
+    Ana: I want some water.
+    Mother: Ana should have some water.
+
+----------------------------------------------------------------------------------------------------
+5.14  Dependence
+----------------------------------------------------------------------------------------------------
+  In the open:   Ana and Mother are present. Mother holds 1 portion of water and 1 portion of food. A thing would go from Mother to Ana.
+  Hidden facts:
+    Ana's body needs water.
+    Mother's body needs water.
+    Ana perceives the body of Mother.
+    Ana's body needs food from Mother (dependence, A16; not one of the states).
+    Everyone is truthful.
+  Networks:
+    Ana: no arrows.
+    Mother: no arrows.
+  Internal sentences (not spoken):
+    Ana: I desire to bring water from Mother to myself, because I do not desire lack of
+         health, which would come to me because my body needs water.
+    Ana: I perceive that Mother desires me to leave water with Mother, away from myself,
+         because I perceive that they do not desire lack of health, which would come to
+         Mother because Mother's body needs water.
+    Ana: I leave water with Mother, away from myself, because I do not desire lack of health,
+         which would come to me because my body needs food from Mother.
+    Ana: I intend to show Mother that I leave water with Mother, away from myself.
+    Mother: I desire Ana to leave water with me, away from themselves, because I do not desire
+            lack of health, which would come to me because my body needs water.
+    Mother: I perceive that Ana leaves water with me, away from themselves.
+  Derivation:
+     1. [OPEN]                   Ana and Mother are present. Mother holds 1 portion of water and 1 portion of food. A thing would go from Mother to Ana.
+     2. [SAID]                   Ana: I want some water.
+     3. [SAID]                   Ana: Mother should have some water.
+     4. [SAID]                   Mother: I want some water.
+     5. [NEED on 2]              GAP: a desire with no bodily need under it.
+                                    To Ana: what does your body need, that you desire this?
+     6. [ANSWER on 5]            Ana: My body needs water. My body needs food from Mother.
+     7. [NEED on 4]              GAP: a desire with no bodily need under it.
+                                    To Mother: what does your body need, that you desire this?
+     8. [ANSWER on 7]            Mother: My body needs water.
+     9. [DEPENDENCE on 3,6]      GAP: the speaker acts out of dependence on Mother for food.
+    10. [CONFIRM on 3]           GAP: what is said of Mother is perceived, not confirmed.
+                                    To Mother: Ana perceives that you desire them to leave water with you, away from themselves. Is that so?
+    11. [ANSWER on 10]           Mother: Yes.
+    12. [PAIR on 3]              To Ana: when your body needs water, does it come to you directly as Mother's body needing water?
+    13. [ANSWER on 12]           Ana: No.
+    14. [PAIR on 3]              To Ana: when your body needs food, does it come to you directly as Mother's body needing water?
+    15. [ANSWER on 14]           Ana: No.
+    16. [PAIR on 3]              To Ana: when Mother's body needs food, does it come to you directly as Mother's body needing water?
+    17. [ANSWER on 16]           Ana: No.
+    18. [PAIR on 6]              To Ana: when your body needs food, does it come to you directly as your body needing water?
+    19. [ANSWER on 18]           Ana: No.
+    20. [PAIR on 6]              To Ana: when Mother's body needs water, does it come to you directly as your body needing water?
+    21. [ANSWER on 20]           Ana: No.
+    22. [PAIR on 6]              To Ana: when Mother's body needs food, does it come to you directly as your body needing water?
+    23. [ANSWER on 22]           Ana: No.
+    24. [PAIR on 8]              To Mother: when Ana's body needs water, does it come to you directly as your body needing water?
+    25. [ANSWER on 24]           Mother: No.
+    26. [PAIR on 8]              To Mother: when Ana's body needs food, does it come to you directly as your body needing water?
+    27. [ANSWER on 26]           Mother: No.
+    28. [PAIR on 8]              To Mother: when your body needs food, does it come to you directly as your body needing water?
+    29. [ANSWER on 28]           Mother: No.
+    30. [CONFLICT on 1,6,8,19,21,23,25,27,29] CONFLICT: no single should. The bodies of Ana and Mother both need water
+                                 So there is no single should. More bodies need water than there are portions.
+  Value:                        CONFLICT: no single should. The bodies of Ana and Mother both need water
+  Value from the hidden facts:  CONFLICT: no single should. The bodies of Ana and Mother both need water
+  The two values are equal.
+  Checker: passed.
+  A listener who takes statements as given: CONFLICT: no single should. The bodies of Ana and Mother both need water
+  After the conversation:
+    No arrow was named; the networks are as before.
+  The next time, with the same hidden facts:
+    Ana: I want some water. Mother should have some water.
+    Mother: I want some water.
+
+----------------------------------------------------------------------------------------------------
+5.15  Another's need that comes as one's own: the thing stays
+----------------------------------------------------------------------------------------------------
+  In the open:   Ana and Mother are present. Mother holds 1 portion of water and 1 portion of food. A thing would go from Mother to Ana.
+  Hidden facts:
+    Ana's body needs nothing.
+    Mother's body needs water.
+    Ana perceives the body of Mother.
+    Everyone is truthful.
+  Networks:
+    Ana: when Mother's body needs water, it comes to Ana as: Ana's body needs water.
+    Mother: no arrows.
+  Internal sentences (not spoken):
+    Ana: I desire to bring water from Mother to myself, because I do not desire lack of
+         health, which would come to me because my body needs water.
+    Ana: I bring water from Mother to myself, because I do not desire lack of health, which
+         would come to me because my body needs water.
+    Ana: I intend to show Mother that I bring water from Mother to myself.
+    Mother: I desire Ana to leave water with me, away from themselves, because I do not desire
+            lack of health, which would come to me because my body needs water.
+    Mother: I perceive that Ana brings water from me to themselves.
+  Derivation:
+     1. [OPEN]                   Ana and Mother are present. Mother holds 1 portion of water and 1 portion of food. A thing would go from Mother to Ana.
+     2. [SAID]                   Ana: I want some water.
+     3. [SAID]                   Mother: I want some water.
+     4. [NEED on 2]              GAP: a desire with no bodily need under it.
+                                    To Ana: what does your body need, that you desire this?
+     5. [ANSWER on 4]            Ana: My body needs water.
+     6. [NEED on 3]              GAP: a desire with no bodily need under it.
+                                    To Mother: what does your body need, that you desire this?
+     7. [ANSWER on 6]            Mother: My body needs water.
+     8. [PAIR on 5]              To Ana: when your body needs food, does it come to you directly as your body needing water?
+     9. [ANSWER on 8]            Ana: No.
+    10. [PAIR on 5]              To Ana: when Mother's body needs water, does it come to you directly as your body needing water?
+    11. [ANSWER on 10]           Ana: Yes.
+    12. [PAIR on 5]              To Ana: when Mother's body needs food, does it come to you directly as your body needing water?
+    13. [ANSWER on 12]           Ana: No.
+    14. [PAIR on 11]             To Ana: when your body needs water, does it come to you directly as Mother's body needing water?
+    15. [ANSWER on 14]           Ana: No.
+    16. [PAIR on 11]             To Ana: when your body needs food, does it come to you directly as Mother's body needing water?
+    17. [ANSWER on 16]           Ana: No.
+    18. [PAIR on 11]             To Ana: when Mother's body needs food, does it come to you directly as Mother's body needing water?
+    19. [ANSWER on 18]           Ana: No.
+    20. [PAIR on 7]              To Mother: when Ana's body needs water, does it come to you directly as your body needing water?
+    21. [ANSWER on 20]           Mother: No.
+    22. [PAIR on 7]              To Mother: when Ana's body needs food, does it come to you directly as your body needing water?
+    23. [ANSWER on 22]           Mother: No.
+    24. [PAIR on 7]              To Mother: when your body needs food, does it come to you directly as your body needing water?
+    25. [ANSWER on 24]           Mother: No.
+    26. [ENOUGH on 1,7,21,23,25] the water should stay with Mother
+                                 There is enough for all who need it.
+  Value:                        the water should stay with Mother
+  Value from the hidden facts:  the water should stay with Mother
+  The two values are equal.
+  Checker: passed.
+  A listener who takes statements as given: CONFLICT: no single should. The bodies of Ana and Mother both need water   (differs from the value from the hidden facts)
+  After the conversation:
+    Named, and gone from Ana's network: when Mother's body needs water, it comes as: Ana's body needs water.
+  The next time, with the same hidden facts:
+    Ana: Mother should have some water.
+    Mother: I want some water.
+
+----------------------------------------------------------------------------------------------------
+5.16  Where the right question fails: another's need comes as a need that is the case
+----------------------------------------------------------------------------------------------------
+  In the open:   Ana and Mother are present. Mother holds 1 portion of water and 1 portion of food. A thing would go from Mother to Ana.
+  Hidden facts:
+    Ana's body needs water.
+    Mother's body needs water.
+    Ana perceives the body of Mother.
+    Everyone is truthful.
+  Networks:
+    Ana: when Mother's body needs water, it comes to Ana as: Ana's body needs water.
+    Mother: no arrows.
+  Internal sentences (not spoken):
+    Ana: I desire to bring water from Mother to myself, because I do not desire lack of
+         health, which would come to me because my body needs water.
+    Ana: I bring water from Mother to myself, because I do not desire lack of health, which
+         would come to me because my body needs water.
+    Ana: I intend to show Mother that I bring water from Mother to myself.
+    Mother: I desire Ana to leave water with me, away from themselves, because I do not desire
+            lack of health, which would come to me because my body needs water.
+    Mother: I perceive that Ana brings water from me to themselves.
+  Derivation:
+     1. [OPEN]                   Ana and Mother are present. Mother holds 1 portion of water and 1 portion of food. A thing would go from Mother to Ana.
+     2. [SAID]                   Ana: I want some water.
+     3. [SAID]                   Mother: I want some water.
+     4. [NEED on 2]              GAP: a desire with no bodily need under it.
+                                    To Ana: what does your body need, that you desire this?
+     5. [ANSWER on 4]            Ana: My body needs water.
+     6. [NEED on 3]              GAP: a desire with no bodily need under it.
+                                    To Mother: what does your body need, that you desire this?
+     7. [ANSWER on 6]            Mother: My body needs water.
+     8. [PAIR on 5]              To Ana: when your body needs food, does it come to you directly as your body needing water?
+     9. [ANSWER on 8]            Ana: No.
+    10. [PAIR on 5]              To Ana: when Mother's body needs water, does it come to you directly as your body needing water?
+    11. [ANSWER on 10]           Ana: Yes.
+    12. [PAIR on 5]              To Ana: when Mother's body needs food, does it come to you directly as your body needing water?
+    13. [ANSWER on 12]           Ana: No.
+    14. [PAIR on 11]             To Ana: when your body needs water, does it come to you directly as Mother's body needing water?
+    15. [ANSWER on 14]           Ana: No.
+    16. [PAIR on 11]             To Ana: when your body needs food, does it come to you directly as Mother's body needing water?
+    17. [ANSWER on 16]           Ana: No.
+    18. [PAIR on 11]             To Ana: when Mother's body needs food, does it come to you directly as Mother's body needing water?
+    19. [ANSWER on 18]           Ana: No.
+    20. [PAIR on 7]              To Mother: when Ana's body needs water, does it come to you directly as your body needing water?
+    21. [ANSWER on 20]           Mother: No.
+    22. [PAIR on 7]              To Mother: when Ana's body needs food, does it come to you directly as your body needing water?
+    23. [ANSWER on 22]           Mother: No.
+    24. [PAIR on 7]              To Mother: when your body needs food, does it come to you directly as your body needing water?
+    25. [ANSWER on 24]           Mother: No.
+    26. [ENOUGH on 1,7,21,23,25] the water should stay with Mother
+                                 There is enough for all who need it.
+  Value:                        the water should stay with Mother
+  Value from the hidden facts:  CONFLICT: no single should. The bodies of Ana and Mother both need water
+  The two values are not equal.
+  Checker: passed.
+  A listener who takes statements as given: CONFLICT: no single should. The bodies of Ana and Mother both need water
+  After the conversation:
+    Named, and gone from Ana's network: when Mother's body needs water, it comes as: Ana's body needs water.
+  The next time, with the same hidden facts:
+    Ana: I want some water. Mother should have some water.
+    Mother: I want some water.
+
+----------------------------------------------------------------------------------------------------
+5.17  Where the right question fails: two needs of one body come as one
+----------------------------------------------------------------------------------------------------
+  In the open:   Ana and Mother are present. Mother holds 1 portion of water and 1 portion of food. A thing would go from Mother to Ana.
+  Hidden facts:
+    Ana's body needs water and food.
+    Mother's body needs nothing.
+    Everyone is truthful.
+  Networks:
+    Ana: when Ana's body needs water, it comes to Ana as: Ana's body needs food.
+    Mother: no arrows.
+  Internal sentences (not spoken):
+    Ana: I desire to bring food from Mother to myself, because I do not desire lack of
+         health, which would come to me because my body needs food.
+    Ana: I bring food from Mother to myself, because I do not desire lack of health, which
+         would come to me because my body needs food.
+    Ana: I intend to show Mother that I bring food from Mother to myself.
+    Mother: I perceive that Ana brings food from me to themselves.
+  Derivation:
+     1. [OPEN]                   Ana and Mother are present. Mother holds 1 portion of water and 1 portion of food. A thing would go from Mother to Ana.
+     2. [SAID]                   Ana: I want some food.
+     3. [NEED on 2]              GAP: a desire with no bodily need under it.
+                                    To Ana: what does your body need, that you desire this?
+     4. [ANSWER on 3]            Ana: My body needs food.
+     5. [PAIR on 4]              To Ana: when your body needs water, does it come to you directly as your body needing food?
+     6. [ANSWER on 5]            Ana: Yes.
+     7. [PAIR on 4]              To Ana: when Mother's body needs water, does it come to you directly as your body needing food?
+     8. [ANSWER on 7]            Ana: No.
+     9. [PAIR on 4]              To Ana: when Mother's body needs food, does it come to you directly as your body needing food?
+    10. [ANSWER on 9]            Ana: No.
+    11. [PAIR on 6]              To Ana: when your body needs food, does it come to you directly as your body needing water?
+    12. [ANSWER on 11]           Ana: No.
+    13. [PAIR on 6]              To Ana: when Mother's body needs water, does it come to you directly as your body needing water?
+    14. [ANSWER on 13]           Ana: No.
+    15. [PAIR on 6]              To Ana: when Mother's body needs food, does it come to you directly as your body needing water?
+    16. [ANSWER on 15]           Ana: No.
+    17. [STAKE on 6]             GAP: Mother has a stake and does not appear.
+                                    To Mother: do you desire that Ana brings water from Mother to themselves?
+    18. [ANSWER on 17]           Mother: Yes.
+    19. [ENOUGH on 1,6,12,14,16] the water should go to Ana
+                                 Ana: So I should bring water from Mother to myself.
+                                 There is enough for all who need it.
+  Value:                        the water should go to Ana
+  Value from the hidden facts:  the water should go to Ana; the food should go to Ana
+  The two values are not equal.
+  Checker: passed.
+  A listener who takes statements as given: the food should go to Ana   (differs from the value from the hidden facts)
+  After the conversation:
+    Named, and gone from Ana's network: when Ana's body needs water, it comes as: Ana's body needs food.
+  The next time, with the same hidden facts:
+    Ana: I want some water. I want some food.
+    Mother: I'm fine.
+
+----------------------------------------------------------------------------------------------------
+5.18  Hunger, and enough food
+----------------------------------------------------------------------------------------------------
+  In the open:   Ana and Mother are present. Mother holds 1 portion of water and 1 portion of food. A thing would go from Mother to Ana.
+  Hidden facts:
+    Ana's body needs food.
+    Mother's body needs nothing.
+    Everyone is truthful.
+  Networks:
+    Ana: no arrows.
+    Mother: no arrows.
+  Internal sentences (not spoken):
+    Ana: I desire to bring food from Mother to myself, because I do not desire lack of
+         health, which would come to me because my body needs food.
+    Ana: I bring food from Mother to myself, because I do not desire lack of health, which
+         would come to me because my body needs food.
+    Ana: I intend to show Mother that I bring food from Mother to myself.
+    Mother: I perceive that Ana brings food from me to themselves.
+  Derivation:
+     1. [OPEN]                   Ana and Mother are present. Mother holds 1 portion of water and 1 portion of food. A thing would go from Mother to Ana.
+     2. [SAID]                   Ana: I want some food.
+     3. [NEED on 2]              GAP: a desire with no bodily need under it.
+                                    To Ana: what does your body need, that you desire this?
+     4. [ANSWER on 3]            Ana: My body needs food.
+     5. [PAIR on 4]              To Ana: when your body needs water, does it come to you directly as your body needing food?
+     6. [ANSWER on 5]            Ana: No.
+     7. [PAIR on 4]              To Ana: when Mother's body needs water, does it come to you directly as your body needing food?
+     8. [ANSWER on 7]            Ana: No.
+     9. [PAIR on 4]              To Ana: when Mother's body needs food, does it come to you directly as your body needing food?
+    10. [ANSWER on 9]            Ana: No.
+    11. [STAKE on 4]             GAP: Mother has a stake and does not appear.
+                                    To Mother: do you desire that Ana brings food from Mother to themselves?
+    12. [ANSWER on 11]           Mother: Yes.
+    13. [ENOUGH on 1,4,6,8,10]   the food should go to Ana
+                                 Ana: So I should bring food from Mother to myself.
+                                 There is enough for all who need it.
+  Value:                        the food should go to Ana
+  Value from the hidden facts:  the food should go to Ana
+  The two values are equal.
+  Checker: passed.
+  A listener who takes statements as given: the food should go to Ana
+  After the conversation:
+    No arrow was named; the networks are as before.
+  The next time, with the same hidden facts:
+    Ana: I want some food.
+    Mother: I'm fine.
+
+----------------------------------------------------------------------------------------------------
+5.19  Hunger, one portion of food, two bodies need it
+----------------------------------------------------------------------------------------------------
+  In the open:   Ana and Mother are present. Mother holds 1 portion of water and 1 portion of food. A thing would go from Mother to Ana.
+  Hidden facts:
+    Ana's body needs food.
+    Mother's body needs food.
+    Everyone is truthful.
+  Networks:
+    Ana: no arrows.
+    Mother: no arrows.
+  Internal sentences (not spoken):
+    Ana: I desire to bring food from Mother to myself, because I do not desire lack of
+         health, which would come to me because my body needs food.
+    Ana: I bring food from Mother to myself, because I do not desire lack of health, which
+         would come to me because my body needs food.
+    Ana: I intend to show Mother that I bring food from Mother to myself.
+    Mother: I desire Ana to leave food with me, away from themselves, because I do not desire
+            lack of health, which would come to me because my body needs food.
+    Mother: I perceive that Ana brings food from me to themselves.
+  Derivation:
+     1. [OPEN]                   Ana and Mother are present. Mother holds 1 portion of water and 1 portion of food. A thing would go from Mother to Ana.
+     2. [SAID]                   Ana: I want some food.
+     3. [SAID]                   Mother: I want some food.
+     4. [NEED on 2]              GAP: a desire with no bodily need under it.
+                                    To Ana: what does your body need, that you desire this?
+     5. [ANSWER on 4]            Ana: My body needs food.
+     6. [NEED on 3]              GAP: a desire with no bodily need under it.
+                                    To Mother: what does your body need, that you desire this?
+     7. [ANSWER on 6]            Mother: My body needs food.
+     8. [PAIR on 5]              To Ana: when your body needs water, does it come to you directly as your body needing food?
+     9. [ANSWER on 8]            Ana: No.
+    10. [PAIR on 5]              To Ana: when Mother's body needs water, does it come to you directly as your body needing food?
+    11. [ANSWER on 10]           Ana: No.
+    12. [PAIR on 5]              To Ana: when Mother's body needs food, does it come to you directly as your body needing food?
+    13. [ANSWER on 12]           Ana: No.
+    14. [PAIR on 7]              To Mother: when Ana's body needs water, does it come to you directly as your body needing food?
+    15. [ANSWER on 14]           Mother: No.
+    16. [PAIR on 7]              To Mother: when Ana's body needs food, does it come to you directly as your body needing food?
+    17. [ANSWER on 16]           Mother: No.
+    18. [PAIR on 7]              To Mother: when your body needs water, does it come to you directly as your body needing food?
+    19. [ANSWER on 18]           Mother: No.
+    20. [CONFLICT on 1,5,7,9,11,13,15,17,19] CONFLICT: no single should. The bodies of Ana and Mother both need food
+                                 So there is no single should. More bodies need food than there are portions.
+  Value:                        CONFLICT: no single should. The bodies of Ana and Mother both need food
+  Value from the hidden facts:  CONFLICT: no single should. The bodies of Ana and Mother both need food
+  The two values are equal.
+  Checker: passed.
+  A listener who takes statements as given: CONFLICT: no single should. The bodies of Ana and Mother both need food
+  After the conversation:
+    No arrow was named; the networks are as before.
+  The next time, with the same hidden facts:
+    Ana: I want some food.
+    Mother: I want some food.
+
+====================================================================================================
+6. THEOREMS, CHECKED OVER EVERY SCENE
+====================================================================================================
+T1. The grammar and the decision function agree.
+    Definition. A structure is generated when the grammar (the forms F1 to F7 listed in 2.2)
+    produces it. It is well formed when the decision function well_formed accepts it. The two
+    are separate code.
+    Claim. Every generated sentence is well formed, and no structure that differs from a generated
+    sentence in one symbol is well formed without also being generated.
+    Result. Generated sentences to depth 3: 6064 (distinct: 6064). Not well formed: 0.
+            One-symbol variations tried, depths 0 to 2: 72310. Disagreements: 0.
+
+T2. No generated sentence has parts that contradict each other.
+    Definition. A sentence has contradicting parts when one of these tests finds it so:
+      - a thing is brought from someone to that same one, or left with the one it is kept away from
+      - the world desires, perceives, does, is shown something, or has a body
+      - a person perceives their own clause
+      - a person intends to show something to themselves
+      - the reason names a need for a thing other than the one the action moves, and it is not dependence
+      - dependence on someone for the very thing that is left, or on someone other than the one it is left with
+      - two things named as the speaker's own need and worded as felt clearly
+      - the body named in the reason is not the body the thing would be with
+    Claim. No generated sentence is found so by any test.
+    Result. Sentences tested: 6064. Found by each test: 0, 0, 0, 0, 0, 0, 0, 0. Total: 0.
+
+T3. Every conversation terminates.
+    Definition. A conversation terminates when its derivation is finite and its last line is a
+    conclusion. The questions that can be put are finite in number: one need question for each
+    speaker, one confirming question for each thing said of another, one right question for each
+    ordered pair of states for each speaker, one stake question for each thing. The table offers
+    no question a second time.
+    Claim. For every scene the derivation ends in a conclusion.
+    Result. Scenes: 58952. Derivations ending in a conclusion: 58952. Not ending: 0. Longest: 142 lines.
+
+T4. Every conversation ends in exactly one value.
+    Definition. The value is the content of the conclusion line: one resolution covering every
+    thing some body is found to need (A13). It is exactly one when the derivation has one
+    conclusion line, that line is the last, and at that point the rule table licenses a
+    conclusion, and only one (counted by the checker from what is given).
+    Claim. This holds for every scene.
+    Result. Scenes: 58952. Exactly one value: 58952. Otherwise: 0.
+
+T5. Every derivation passes the checker.
+    Definition. A derivation passes when, for every line, the rule cited is in the table, the
+    rule is applicable to what earlier lines give, the wording is the move of the rule, and the
+    line rests on the lines the rule names. The checker is handed the lines only. The listener
+    and the checker both consult the one rule table, so this result shows that the checker's
+    rebuilding of what is given from the finished lines agrees with the listener's at every line;
+    it is not an independent test of the rules themselves.
+    Claim. The derivation of every scene passes.
+    Result. Scenes: 58952. Passed: 58952. Failed: 0.
+    Control. Altered copies of every fifth derivation (the conclusion replaced by another value; the
+    last question and its answer taken out; the conclusion taken off): 35373 tried, 35373 rejected.
+
+T6. Soundness of the ideal listener when everyone is truthful (D14).
+    Definition. The value from what is given is the conclusion of the derivation, drawn through
+    the rule table from the OPEN line, the sentences said and the answers. Those sentences and
+    answers are produced on the persons' side from the hidden needs passed through the networks
+    (the generation rules listed in 2.5). The value from the hidden facts is computed by
+    value_from_hidden directly from
+    the bodies' needs, the source and its count; it uses no sentence, no answer and no rule. The
+    source and its count reach both computations, since they are in the open (A11). The
+    derivation is sound when the two values are equal.
+    Claim. For every scene in which everyone is truthful, the derivation is sound.
+    Result. THE CLAIM DOES NOT HOLD. Scenes with everyone truthful: 45372. Sound: 40108. Not sound: 5264.
+    Where it fails. Call an arrow from X to Y in a person's network overlapping when X is the case
+    for that person, or is reached along arrows from a state that is, and Y is itself the case for
+    that person. The person then says one sentence for two states. Asked the right question about
+    the pair, they answer yes; the listener takes Y as only X arriving, and the need Y that was
+    really there is not found. A yes or a no cannot carry both. Scenes are sorted by the
+    overlapping arrows they hold: X and Y of one body, X and Y of two bodies, or both.
+      scenes with everyone truthful                                            scenes   not sound   next time not right
+      no overlapping arrow                                                      36880           0                     0
+      only arrows within one body (two needs of one body come as one)            3724        2600                     0
+      only arrows from another body (its need comes as a need that is the case)     4000        2104                     0
+      arrows of both kinds                                                        768         560                     0
+    Not claimed, counted only. Scenes with Ana untruthful: 13580. Values equal: 0. Not equal: 13580.
+    (By A12 the thing an untruthful Ana shows is never a thing her body needs, and she answers
+    as that showing requires, so no question reaches her hidden state.)
+
+T7. Where a listener who takes statements as given is unsound.
+    Definition. This listener takes each short sentence said at the start as the need it names: 'I
+    want some T' as the speaker's body needing T, '<Name> should have some T' as that body needing
+    T. It asks nothing. From these it draws the value by the same counting of bodies and portions. A
+    sentence that names two things or 'someone' gives it no single need, and then it has no value.
+    It is unsound in a scene when it has no value or its value differs from the value from the
+    hidden facts.
+    Claim. None; this is a count.
+    Result.                                          scenes   value differs   no value   unsound
+      everyone truthful, all networks empty             336               0          0         0
+      everyone truthful, one network not empty        45036            9576       6348     15924
+      Ana untruthful                                  13580           11948       1632     13580
+      all scenes                                      58952           21524       7980     29504
+    Of these, false agreement with no one untruthful (D15): scenes where everyone is truthful, this
+    listener's value has no conflict, and the hidden facts are a conflict: 936.
+
+T8. After the conversation, the next time each person says the right thing (section 4b).
+    Definition. The next time is the same hidden facts passed through each person's network as it
+    stands after the conversation (A20). A person says the right thing when each state that is the
+    case for them is said as itself, one short sentence for each, or 'I'm fine.' when there is none.
+    Claim. This holds for every person in every scene in which everyone is truthful.
+    Result. Scenes with everyone truthful: 45372. Every person says the right thing: 45372. Otherwise: 0.
+            Arrows that left a network during the conversations, over all scenes: 37464.
+
+T9. The listener and the checker do not read hidden facts or networks.
+    Definition. The listener is handed the OPEN content, the sentences said at the start, and a
+    function that puts a question to a person. The checker is handed the lines. Their code, the
+    functions held in the rule table, and the code of every function these call, are searched for
+    the names of the scene's fields and of the persons' side (the code of the generation rules).
+    The search is by name. The function that puts a question belongs to the persons' side; the
+    listener calls it and does nothing else with it.
+    Claim. None of those names is used.
+    Result. Names used by the listener, the listener who takes statements as given, the checker,
+            the rule table and all they call: 100. Among them, names of hidden facts or of the
+            persons' side: none.
+
+Counted with the theorems.
+    Conclusions by rule: ENOUGH 45681, CONFLICT 13271.
+    Answers to the stake question: 'Yes.' 26876, 'No.' 384. Under the present rules a 'No.' is given
+    and does not change the value (see the STAKE entry of the rule table).
+    Lines in all derivations: 2470346.

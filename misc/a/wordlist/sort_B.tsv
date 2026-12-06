@@ -1,0 +1,759 @@
+sexy	1	1	3	8	fashionable, attractive research topic
+pleasure	1	1	2	8	
+pleasures	1	1	2	8	
+pleased	1	1	1	3	
+pleases	1	1	1	8	
+please	1	1	1	0	politeness marker
+painfully	1	2	3	0	used as intensifier (painfully slow)
+painstaking	1	2	1	4	
+hurts	1	2	2	0	hurts performance or a bound
+suffered	1	2	2	0	suffers from a defect or limitation
+suffering	1	2	2	0	suffers from a defect or limitation
+suffers	1	2	2	0	suffers from a defect or limitation
+trauma	1	2	2	9	
+traumatic	1	2	2	9	
+bleeding	1	2	1	0	bleeding edge
+burn	1	2	1	0	
+burned	1	2	1	0	
+burden	1	2	1	0	burden of proof
+abuse	1	2	1	7	abuse of notation
+victim	1	2	1	6	
+oppressed	1	2	1	6	
+exhausted	1	2	1	4	exhaust all cases
+exhausting	1	2	1	4	exhaust all cases
+exhaustion	1	2	1	4	proof by exhaustion
+strain	1	2	1	6	mechanical strain
+clean	2	1	3	8	clean proof or statement, tidy
+cleaner	2	1	3	8	cleaner proof or formulation
+clear	2	1	1	9	clear = obvious, understandable
+clearly	2	1	1	9	clearly = obviously
+pure	2	1	2	8	pure mathematics
+purely	2	1	1	0	purely = only
+purity	2	1	2	8	
+purists	2	1	1	0	
+neat	2	1	2	8	neat = nice, clever
+polish	2	1	1	0	polish a proof; Polish nationality
+wash	2	1	2	0	a wash = no net difference
+sparkling	2	1	1	8	
+dirty	2	2	3	8	quick and dirty method
+mess	2	2	3	8	complicated, disorganised mathematics
+messier	2	2	3	8	complicated, disorganised mathematics
+messiness	2	2	3	8	complicated, disorganised mathematics
+messy	2	2	3	8	complicated, disorganised mathematics
+garbage	2	2	2	8	garbage output or data
+rubbish	2	2	2	7	
+slop	2	2	2	8	AI slop; slack in bounds
+sloppy	2	2	2	0	non-rigorous argument
+contamination	2	2	2	0	benchmark or training data contamination
+pollute	2	2	2	0	
+corruptions	2	2	1	0	data corruptions
+mucking	2	2	1	0	mucking around = tinkering
+gritty	2	2	1	0	nitty-gritty details
+nitty	2	2	1	0	nitty-gritty details
+waste	2	2	1	0	waste of time
+wasting	2	2	1	0	wasting time
+satisfaction	3	1	2	1	
+satisfactory	3	1	2	0	
+satisfied	3	1	2	0	condition or equation is satisfied
+satisfies	3	1	1	0	satisfies an equation or condition
+satisfy	3	1	1	0	satisfy an equation or condition
+satisfying	3	1	2	8	satisfying a condition
+fulfilled	3	1	1	0	condition fulfilled
+fulfilling	3	1	2	0	
+fulfillment	3	1	2	0	
+fulfills	3	1	1	0	fulfills a condition
+full	3	1	1	0	full = complete, entire
+fed	3	1	1	0	fed into a model or machine
+feed	3	1	1	0	feed input into a model
+digest	3	1	1	0	digest an idea or paper
+digesting	3	1	1	0	digest an idea or paper
+swallow	3	1	1	7	hard to swallow = hard to accept
+deliciousness	3	1	2	8	
+gratified	3	1	2	1	
+content	3	1	1	0	content = subject matter
+reward	3	1	1	4	reinforcement learning reward
+rewarding	3	1	2	4	
+eat	3	2	1	0	
+salivating	3	2	2	4	
+greedy	3	2	2	0	greedy algorithm
+desire	3	2	2	1	
+urge	3	2	1	1	urge = recommend
+temptation	3	2	1	1	
+tantalizing	3	2	2	4	
+empty	3	2	1	5	empty set
+unsatisfying	3	2	2	7	
+dissatisfied	3	2	2	7	
+excited	4	1	3	0	excited state in physics
+exciting	4	1	3	0	
+enthusiasm	4	1	3	0	
+enthusiastic	4	1	3	0	
+enthusiasts	4	1	2	5	
+curious	4	1	2	9	curious = odd
+curiosity	4	1	2	9	
+interest	4	1	2	0	of interest = relevant; interest rate
+interested	4	1	2	0	
+interesting	4	1	2	9	
+interestingly	4	1	2	9	
+interests	4	1	1	0	
+intrigued	4	1	3	9	
+intriguing	4	1	3	9	
+fascinated	4	1	3	9	
+fascinating	4	1	3	9	
+keen	4	1	2	0	
+engaging	4	1	2	0	
+lively	4	1	2	0	
+vibrant	4	1	2	8	
+cool	4	1	2	8	temperature
+fun	4	1	2	7	
+enjoy	4	1	2	1	
+enjoyable	4	1	2	1	
+enjoyed	4	1	2	1	
+enjoying	4	1	2	1	
+enjoys	4	1	2	1	enjoys a property = has it
+joy	4	1	2	5	
+joyful	4	1	2	5	
+happy	4	1	1	3	happy to = willing
+glad	4	1	1	3	
+celebrate	4	1	2	0	
+celebrated	4	1	1	0	celebrated theorem = famous
+celebration	4	1	2	0	
+celebrations	4	1	2	0	
+dramatic	4	1	1	9	dramatic = large
+dramatically	4	1	1	9	dramatically = greatly
+galvanize	4	1	1	0	
+frenetic	4	1	2	6	
+rush	4	1	1	6	rush = hurry
+cliffhangers	4	1	1	0	
+jackpot	4	1	1	0	
+hyping	4	1	1	7	
+piques	4	1	2	0	
+obsessed	4	1	2	5	
+fanatic	4	1	2	5	
+addicted	4	1	1	3	
+afficionados	4	1	1	5	
+absorbed	4	1	1	0	absorbed into a constant or term
+refreshing	4	1	2	2	
+bored	4	2	3	0	
+boredom	4	2	3	0	
+boring	4	2	3	0	
+dull	4	2	3	0	
+tedious	4	2	3	0	
+uninteresting	4	2	3	0	
+repetitive	4	2	2	0	
+rote	4	2	2	0	
+routine	4	2	1	0	routine = standard procedure or argument
+routines	4	2	1	0	routines = procedures
+trite	4	2	2	0	
+dry	4	2	1	0	
+grind	4	2	2	1	grind through a computation
+grinding	4	2	2	1	grind through a computation
+lengthy	4	2	1	0	
+lazy	4	2	1	0	lazy evaluation
+asleep	4	2	1	0	
+shallow	4	2	1	9	shallow circuit or network
+trivial	4	2	1	0	trivial = immediate, technical term
+vacuous	4	2	1	0	vacuously true
+yada	4	2	1	7	
+love	5	1	3	0	
+loved	5	1	3	0	
+loves	5	1	3	0	
+fond	5	1	3	0	
+favorite	5	1	2	0	
+friend	5	1	2	0	
+friendly	5	1	2	0	
+friends	5	1	2	0	
+friendship	5	1	2	0	
+friendships	5	1	2	0	
+care	5	1	2	0	care about = consider relevant
+cared	5	1	2	0	care about = consider relevant
+cares	5	1	2	0	care about = consider relevant
+dear	5	1	2	0	oh dear, exclamation
+devoted	5	1	2	0	devoted to = about
+devote	5	1	1	0	devote time to
+dedicated	5	1	1	0	dedicated = special-purpose
+embrace	5	1	2	0	embrace an approach
+empathy	5	1	2	0	
+supportive	5	1	2	0	
+welcome	5	1	2	0	you're welcome
+welcomed	5	1	2	0	
+kindly	5	1	1	0	
+generous	5	1	1	0	generous = loose bound
+warm	5	1	1	0	temperature
+grateful	5	1	1	0	
+romantic	5	1	2	1	
+kissing	5	1	1	1	kissing number of spheres
+married	5	1	1	0	
+marry	5	1	1	0	marry = combine two ideas
+bonded	5	1	1	0	chemical bond
+attached	5	1	1	0	attached = glued, joined
+belong	5	1	1	0	element belongs to a set
+belongs	5	1	1	0	element belongs to a set
+heart	5	1	1	0	heart of the matter
+hearts	5	1	1	0	
+liked	5	1	1	0	
+likes	5	1	1	0	
+fan	5	1	1	4	fan of = enthusiast
+passion	5	1	2	4	
+passionate	5	1	2	4	
+fraternal	5	1	1	0	
+touching	5	1	1	0	touching = in contact, tangent
+resonated	5	1	1	9	
+abandon	5	2	3	0	abandon an approach or problem
+alone	5	2	2	0	taken alone, stands alone
+lonely	5	2	3	0	
+lone	5	2	1	0	
+solitary	5	2	2	0	
+solitude	5	2	2	0	
+isolated	5	2	2	0	isolated point or singularity
+isolation	5	2	2	0	in isolation = separately
+isolates	5	2	1	0	isolates = singles out
+neglect	5	2	2	0	neglect a term
+neglecting	5	2	2	0	neglect a term
+negligent	5	2	1	0	
+unrequited	5	2	3	0	
+unwelcome	5	2	2	0	
+divorce	5	2	2	0	
+evict	5	2	1	0	
+discard	5	2	1	0	discard terms or cases
+ignore	5	2	1	0	ignore a term
+ignoring	5	2	1	0	ignore a term
+leave	5	2	1	0	leave out; leave as exercise
+leaving	5	2	1	0	leaving out, leaving aside
+left	5	2	1	0	direction left; left-hand side
+loss	5	2	1	0	loss function; loss of generality
+lost	5	2	1	7	lost = confused
+miss	5	2	1	0	miss = overlook
+misses	5	2	1	0	misses = overlooks
+missing	5	2	1	0	missing = absent piece
+plaintively	5	2	2	0	
+sad	5	2	1	9	
+sadly	5	2	1	9	
+cry	5	2	1	1	far cry from
+heartbreaking	5	2	2	9	
+departed	5	2	1	0	departed from = deviated
+safe	6	1	3	0	
+safest	6	1	3	0	
+safety	6	1	3	0	AI safety
+secure	6	1	2	0	cryptographically secure
+securely	6	1	2	0	cryptographically secure
+security	6	1	2	0	cryptographic security
+protect	6	1	2	0	
+protecting	6	1	2	0	
+protective	6	1	2	0	
+calm	6	1	2	0	
+calms	6	1	2	0	
+comfortable	6	1	2	0	
+comforting	6	1	2	5	
+consolations	6	1	1	5	
+relax	6	1	2	0	relax a condition
+relief	6	1	2	0	
+relieve	6	1	2	0	
+peace	6	1	2	0	
+health	6	1	1	0	
+healthier	6	1	1	0	
+healthy	6	1	1	0	
+alive	6	1	1	4	
+survives	6	1	2	0	survives in the limit
+saved	6	1	1	0	save time or files
+saves	6	1	1	0	save time or files
+guard	6	1	1	0	
+guarantee	6	1	1	0	guarantee = ensure a bound
+guaranteed	6	1	1	0	guarantee = ensure a bound
+guarantees	6	1	1	0	guarantee = ensure a bound
+defense	6	1	1	0	thesis defense
+escape	6	1	1	0	escape to infinity
+unbreakable	6	1	1	0	unbreakable cipher
+indestructible	6	1	1	0	indestructible cardinal in set theory
+indestructibility	6	1	1	0	indestructible cardinal in set theory
+fearlessness	6	1	2	0	
+bravado	6	1	1	0	
+boldly	6	1	1	0	
+confidence	6	1	1	0	confidence in correctness; confidence interval
+confident	6	1	1	0	confident a proof is correct
+confidently	6	1	1	0	
+trust	6	1	1	5	trust a proof or computer
+trustable	6	1	1	5	trust a proof or computer
+trustworthiness	6	1	1	5	
+trustworthy	6	1	1	5	
+ease	6	1	1	0	ease = easiness
+afraid	6	2	3	0	
+fear	6	2	3	0	
+scary	6	2	3	0	
+worried	6	2	3	0	
+worry	6	2	3	0	
+worrying	6	2	3	0	
+anxiety	6	2	3	0	
+nervous	6	2	3	0	
+nerve	6	2	1	0	nerve cell
+panic	6	2	3	0	
+paranoid	6	2	3	7	
+alarmed	6	2	3	9	
+alarming	6	2	3	9	
+danger	6	2	3	0	
+dangerous	6	2	3	0	
+dangers	6	2	3	0	
+threat	6	2	3	0	
+risk	6	2	2	0	
+dread	6	2	3	9	
+dreaded	6	2	3	9	
+concern	6	2	2	0	concerns = is about
+concerned	6	2	2	0	concerned with = about
+concerns	6	2	2	0	concerns = is about
+intimidating	6	2	2	9	
+death	6	2	3	0	
+deathbed	6	2	2	0	
+dead	6	2	2	0	dead end
+die	6	2	2	0	die out; singular of dice
+died	6	2	2	0	
+kill	6	2	2	0	kill a term = cancel it
+perish	6	2	2	0	publish or perish
+doomed	6	2	2	9	
+cancer	6	2	1	0	
+tumor	6	2	1	0	
+cemetery	6	2	1	0	
+ghost	6	2	1	0	ghost particles in physics
+ghosts	6	2	1	0	ghost particles in physics
+demon	6	2	1	0	Maxwell's demon
+dark	6	2	1	9	dark matter, dark energy
+minefield	6	2	1	0	
+pitfalls	6	2	1	0	
+paralysis	6	2	1	0	
+trapped	6	2	2	7	trapped trajectory or surface
+vulnerable	6	2	2	0	vulnerable to attack in cryptography
+fragile	6	2	1	0	
+harmful	6	2	2	0	
+crisis	6	2	2	0	foundational crisis in mathematics
+crises	6	2	2	0	foundational crisis in mathematics
+desperate	6	2	2	3	
+hopeless	6	2	1	5	
+stress	6	2	2	0	stress = emphasise; mechanical stress
+tension	6	2	1	7	tension between ideas; physical tension
+troubled	6	2	2	7	
+trouble	6	2	1	7	run into trouble = difficulty
+uncomfortable	6	2	2	8	
+shaken	6	2	2	9	
+shake	6	2	1	0	
+shy	6	2	1	0	shy of = just short of
+wracking	6	2	2	1	
+war	6	2	1	7	
+wars	6	2	1	7	
+breach	6	2	1	0	security breach
+unsecured	6	2	1	0	
+imposter	6	2	1	7	
+existential	6	2	1	0	existential quantifier
+choking	6	2	1	1	
+brooding	6	2	1	7	
+cautious	6	2	2	7	
+caution	6	2	2	7	
+careful	6	2	1	0	careful = rigorous
+carefully	6	2	1	0	carefully = rigorously
+spectre	6	2	1	0	Spectre aperiodic tile
+amuse	7	1	3	0	
+amusing	7	1	3	0	
+funny	7	1	3	0	funny = odd
+joke	7	1	3	0	
+kidding	7	1	3	0	
+laughs	7	1	3	0	
+laughter	7	1	3	0	
+pun	7	1	3	0	
+quip	7	1	3	0	
+playful	7	1	2	4	
+plaything	7	1	1	4	
+tease	7	1	2	0	tease apart = separate
+hysterical	7	1	2	6	
+silly	7	1	2	0	
+irony	7	1	2	0	
+ironically	7	1	2	0	
+wacky	7	1	2	9	
+grin	7	1	2	0	
+jolly	7	1	2	4	
+meme	7	1	1	0	
+riffing	7	1	1	0	
+entertaining	7	1	2	4	
+frivolous	7	1	1	0	
+flippantly	7	1	1	0	
+mocked	7	1	1	0	
+ridiculed	7	1	1	0	
+trolled	7	1	1	0	
+skeptic	7	2s	3	0	
+skeptical	7	2s	3	0	
+skepticism	7	2s	3	0	
+doubt	7	2s	3	0	
+doubters	7	2s	3	0	
+suspicion	7	2s	3	0	suspicion = conjecture
+suspicious	7	2s	3	0	
+suspect	7	2s	2	0	suspect = conjecture that
+suspecting	7	2s	2	0	suspect = conjecture that
+debatable	7	2s	2	0	
+debate	7	2s	1	0	
+debates	7	2s	1	0	
+dispute	7	2s	2	0	
+disputed	7	2s	2	0	
+disagree	7	2s	1	0	
+critical	7	2s	1	0	critical point or exponent
+critically	7	2s	1	0	critically = crucially
+criticism	7	2s	2	0	
+critique	7	2s	2	0	
+contrarian	7	2s	2	0	
+absurd	7	2s	2	9	reductio ad absurdum
+bullshit	7	2s	2	8	
+nonsense	7	2s	2	8	
+overblown	7	2s	2	0	
+purported	7	2s	2	0	
+pooh	7	2s	2	0	
+poohed	7	2s	2	0	
+panned	7	2s	1	0	
+dismissively	7	2s	2	0	
+objecting	7	2s	2	0	
+disabuse	7	2s	1	0	
+deny	7	2s	1	0	
+fake	7	2s	1	0	
+illusion	7	2s	1	0	
+misleading	7	2s	1	0	
+hallucinated	7	2s	1	0	AI model fabricating output
+hallucinating	7	2s	1	0	AI model fabricating output
+rumors	7	2s	1	0	
+uncertain	7	2s	2	6	
+uncertainty	7	2s	2	6	uncertainty principle; statistical uncertainty
+unclear	7	2s	1	0	
+unlikely	7	2s	1	0	low probability
+improbable	7	2s	1	0	low probability
+unrealistic	7	2s	1	0	
+unreliable	7	2s	1	0	
+speculative	7	2s	1	0	
+speculate	7	2s	1	0	
+speculation	7	2s	1	0	
+hedge	7	2s	1	0	hedge fund
+circumspect	7	2s	2	6	
+luddite	7	2s	1	0	
+resist	7	2s	1	0	
+resistance	7	2s	1	0	electrical resistance
+trustless	7	2s	1	0	trustless cryptographic protocol
+crank	7	2s	1	0	turn the crank; crank = amateur
+confused	7	2s	1	9	
+confusing	7	2s	1	9	
+confusion	7	2s	1	9	
+disillusioned	7	2s	2	5	
+huh	7	2s	1	9	
+hmm	7	2s	1	0	
+ridiculous	7	2s	2	9	
+ridiculously	7	2s	1	9	used as intensifier
+unquote	7	2s	1	0	quote unquote
+conspiracy	7	2s	1	0	numbers conspiring
+conspiracies	7	2s	1	0	numbers conspiring
+annoy	7	2a	3	0	
+annoying	7	2a	3	0	
+frustrated	7	2a	3	0	
+frustrating	7	2a	3	0	
+frustration	7	2a	3	0	
+bother	7	2a	2	0	bother to = take the trouble
+bothered	7	2a	2	0	
+bothers	7	2a	2	0	
+agitated	7	2a	2	6	
+upset	7	2a	2	5	
+unhappy	7	2a	1	5	
+damn	7	2a	2	0	used as intensifier
+darn	7	2a	2	0	used as intensifier
+heck	7	2a	1	0	used as intensifier
+blame	7	2a	2	0	
+blasted	7	2a	1	0	
+hate	7	2a	2	8	
+insult	7	2a	2	0	
+insulted	7	2a	3	0	
+insulting	7	2a	2	0	
+offense	7	2a	2	0	no offense
+rude	7	2a	2	0	
+obnoxious	7	2a	2	8	
+obnoxiousness	7	2a	2	8	
+patronizing	7	2a	2	0	
+belittling	7	2a	1	8	
+denigrating	7	2a	1	8	
+derogatory	7	2a	1	0	
+antagonism	7	2a	2	0	
+adversarial	7	2a	1	0	adversarial example or model
+enemy	7	2a	1	6	
+enemies	7	2a	1	6	
+fight	7	2a	1	0	
+fighting	7	2a	1	0	
+fights	7	2a	1	0	
+fought	7	2a	1	0	
+battling	7	2a	1	0	
+clash	7	2a	1	0	
+conflicting	7	2a	1	0	
+contention	7	2a	1	0	
+contentious	7	2a	2	0	
+controversial	7	2a	1	0	
+controversy	7	2a	1	0	
+divisive	7	2a	1	0	
+rebellion	7	2a	1	0	
+opposed	7	2a	1	0	as opposed to
+pitchforks	7	2a	1	0	
+yell	7	2a	2	0	
+yelling	7	2a	2	0	
+vociferously	7	2a	2	0	
+fuss	7	2a	2	0	
+finicky	7	2a	1	0	
+picky	7	2a	1	0	
+pedantic	7	2a	1	4	
+pedantically	7	2a	1	4	
+stubborn	7	2a	1	0	
+stuck	7	2a	2	0	stuck on a problem
+struggle	7	2a	2	1	
+struggled	7	2a	2	1	
+struggles	7	2a	2	1	
+struggling	7	2a	2	1	
+wrestle	7	2a	1	0	wrestle with a problem
+temper	7	2a	1	0	temper = moderate
+stupid	7	2a	1	0	
+stupider	7	2a	1	0	
+dumb	7	2a	1	0	
+bonehead	7	2a	1	0	
+snobbery	7	2a	1	8	
+disappointed	7	2a	1	5	
+disappointment	7	2a	1	5	
+letdown	7	2a	1	5	
+jealously	7	2a	1	5	
+attack	7	2a	1	6	attack a problem; cryptographic attack
+attacks	7	2a	1	6	attack a problem; cryptographic attack
+attacker	7	2a	1	6	cryptographic adversary
+attackers	7	2a	1	6	cryptographic adversary
+argue	7	2a	1	0	argue = reason, give a proof
+argued	7	2a	1	0	argue = reason, give a proof
+arguing	7	2a	1	0	argue = reason, give a proof
+ass	7	2a	1	0	vulgar intensifier
+beautiful	8	1	3	0	
+beautifully	8	1	3	0	
+beauty	8	1	3	0	
+elegance	8	1	3	0	
+elegant	8	1	3	0	
+aesthetic	8	1	3	0	
+aesthetical	8	1	3	0	
+aesthetically	8	1	3	0	
+aesthetics	8	1	3	0	
+graceful	8	1	3	0	
+gracefully	8	1	3	0	
+lovely	8	1	2	5	
+pretty	8	1	2	0	used as intensifier (pretty much)
+cute	8	1	2	7	
+nice	8	1	2	0	nice = well-behaved object
+attractive	8	1	3	1	attractive force
+attract	8	1	2	5	attracting fixed point or force
+attracted	8	1	2	5	
+appealing	8	1	2	0	
+appeal	8	1	2	0	appeal to a theorem
+appealed	8	1	2	0	appeal to a theorem
+pleasing	8	1	2	1	
+pleasant	8	1	2	1	
+harmony	8	1	2	0	musical harmony
+harmonies	8	1	2	0	musical harmony
+taste	8	1	2	3	mathematical taste = judgment
+artistic	8	1	1	0	
+art	8	1	1	0	state of the art
+poetry	8	1	1	0	
+eloquent	8	1	1	0	
+fancy	8	1	1	0	fancy = elaborate, advanced
+fancier	8	1	1	0	fancy = elaborate, advanced
+exotic	8	1	1	9	exotic sphere or structure
+colorful	8	1	1	0	
+shining	8	1	1	0	
+flawless	8	1	1	2	
+perfect	8	1	1	0	perfect number, perfect matching
+perfectly	8	1	1	0	used as intensifier
+rich	8	1	1	3	rich structure = much content
+richer	8	1	1	3	rich structure = much content
+richness	8	1	1	3	
+simplicity	8	1	1	0	
+inviting	8	1	1	5	
+paradise	8	1	2	9	Cantor's paradise
+utopia	8	1	1	0	
+compelling	8	1	1	4	compelling argument = convincing
+appreciate	8	1	1	5	appreciate = understand
+appreciated	8	1	1	5	
+appreciation	8	1	1	5	
+disgusting	8	2	3	0	
+ugly	8	2	3	0	
+nasty	8	2	2	7	
+crap	8	2	2	7	
+lousy	8	2	2	7	
+clunky	8	2	2	0	
+crude	8	2	1	2	crude estimate = rough
+abhors	8	2	2	7	
+cockroaches	8	2	1	0	
+slime	8	2	1	0	slime mold
+smell	8	2	1	0	smell = intuition, hint
+smelt	8	2	1	0	
+spit	8	2	1	0	spit out an answer
+spits	8	2	1	0	spits out an answer
+repel	8	2	1	0	repelling force or fixed point
+repelling	8	2	1	0	repelling force or fixed point
+pathological	8	2	1	0	pathological example = badly behaved
+taboos	8	2	1	0	
+contrived	8	2	1	7	
+embarrassing	8	2	1	0	
+shame	8	2	1	5	a shame = a pity
+bad	8	2	1	9	
+deep	9	1	3	0	deep learning; depth of nesting
+deepened	9	1	2	0	
+deeper	9	1	3	0	deeper network or recursion
+deepest	9	1	3	0	
+deeply	9	1	3	0	
+depth	9	1	3	0	circuit or network depth
+aha	9	1	3	0	
+amazed	9	1	3	0	
+amazing	9	1	3	0	
+amazingly	9	1	3	0	
+awesome	9	1	3	0	
+astronomical	9	1	1	0	astronomy; astronomically large number
+bewildering	9	1	2	7	
+bizarre	9	1	2	8	
+blew	9	1	1	0	blow up = diverge
+blow	9	1	1	0	blow up = diverge
+blowing	9	1	1	0	blow up = diverge
+blows	9	1	1	0	blow up = diverge
+breakthrough	9	1	2	4	
+breakthroughs	9	1	2	4	
+brilliant	9	1	2	8	
+clever	9	1	1	0	
+click	9	1	1	0	mouse click
+clicked	9	1	2	0	mouse click
+colossal	9	1	2	0	
+counterintuitive	9	1	1	0	
+crazy	9	1	2	7	used as intensifier
+dawn	9	1	1	0	dawn = beginning
+divine	9	1	2	0	
+enigma	9	1	1	0	Enigma cipher machine
+enormous	9	1	1	0	
+enormously	9	1	1	0	
+eternal	9	1	1	0	
+eureka	9	1	3	0	
+exceptional	9	1	1	0	exceptional group or case
+exceptionally	9	1	1	0	
+extraordinarily	9	1	2	0	
+fantastic	9	1	2	0	
+fantastically	9	1	2	0	
+fathom	9	1	1	0	
+flashes	9	1	1	0	
+floored	9	1	2	0	
+genius	9	1	2	0	
+gigantic	9	1	1	0	
+god	9	1	1	0	exclamation
+goodness	9	1	1	0	my goodness; goodness of fit
+gosh	9	1	2	0	
+grand	9	1	1	0	grand unified theory
+grander	9	1	1	0	
+greatness	9	1	1	0	
+heaven	9	1	1	8	
+heavens	9	1	1	8	the heavens = sky
+huge	9	1	1	0	
+hugely	9	1	1	0	
+humble	9	1	1	0	
+humility	9	1	1	0	
+humongous	9	1	1	0	
+illuminating	9	1	3	0	
+immense	9	1	1	0	
+impressed	9	1	2	0	
+incomprehensible	9	1	1	7	
+inconceivable	9	1	2	7	
+incredible	9	1	3	0	
+incredibly	9	1	2	0	used as intensifier
+ingenious	9	1	2	0	
+ingenuity	9	1	2	0	
+insane	9	1	2	7	used as intensifier
+insight	9	1	3	0	
+insightful	9	1	3	0	
+insights	9	1	3	0	
+inspire	9	1	2	4	
+inspired	9	1	2	4	inspired by = modelled on
+inspiring	9	1	2	4	
+inspirations	9	1	2	4	
+legendary	9	1	1	0	
+lionizing	9	1	1	5	
+magic	9	1	3	0	magic = unexplained trick
+magical	9	1	3	0	
+massive	9	1	1	0	massive particle
+miracle	9	1	3	0	
+momentous	9	1	2	0	
+monumental	9	1	2	0	
+mysteries	9	1	2	0	
+mysterious	9	1	2	0	
+mystery	9	1	2	0	
+odd	9	1	1	8	odd number
+overwhelming	9	1	2	6	overwhelming majority
+paradoxical	9	1	1	0	logical paradox
+pinnacle	9	1	1	0	
+profound	9	1	3	0	
+puzzling	9	1	1	7	
+realization	9	1	2	0	realization = concrete instance
+realize	9	1	1	0	realize = construct, implement
+realized	9	1	1	0	realize = construct, implement
+realizes	9	1	1	0	realize = construct, implement
+realizing	9	1	1	0	realize = construct, implement
+remarkable	9	1	2	0	
+remarkably	9	1	2	0	
+reveal	9	1	1	0	
+revealing	9	1	2	0	
+revolutionary	9	1	1	0	
+spectacular	9	1	3	0	
+spectacularly	9	1	3	0	
+strange	9	1	1	8	strange attractor; strange quark
+strikes	9	1	1	0	strikes me as
+striking	9	1	2	0	
+struck	9	1	1	0	
+stunning	9	1	3	8	
+subtle	9	1	1	0	subtle = delicate technical point
+superhuman	9	1	1	0	superhuman AI performance
+surprise	9	1	2	0	
+surprised	9	1	2	0	
+surprises	9	1	2	0	
+surprising	9	1	2	0	
+surprisingly	9	1	2	0	
+surreal	9	1	2	0	surreal numbers
+towering	9	1	2	0	
+transcended	9	1	1	0	
+transcending	9	1	1	0	
+transfixed	9	1	2	4	
+tremendous	9	1	2	0	
+tremendously	9	1	2	0	
+unexpected	9	1	1	0	
+unexpectedly	9	1	1	0	
+unheard	9	1	1	0	
+unreasonable	9	1	1	7	unreasonable effectiveness of mathematics
+unreasonably	9	1	1	7	unreasonable effectiveness of mathematics
+vast	9	1	1	0	
+weird	9	1	1	8	
+weirdly	9	1	1	8	
+wisdom	9	1	1	0	
+wise	9	1	1	0	-wise suffix (pointwise)
+wisest	9	1	1	0	
+wizards	9	1	1	0	
+wonder	9	1	2	0	I wonder = I ask
+wondered	9	1	1	0	wondered = asked
+wondering	9	1	1	0	wondering = asking
+wonderful	9	1	3	0	
+wonderfulness	9	1	3	0	
+worship	9	1	2	5	
+wow	9	1	3	0	
+admire	9	1	2	5	
+clarified	9	1	1	0	
+clarifying	9	1	1	0	
+meaningful	9	1	1	0	
+meaningfully	9	1	1	0	
+horrible	9	2	3	8	
+horrendous	9	2	3	8	
+terrible	9	2	2	8	
+awful	9	2	2	8	
+awfully	9	2	1	8	used as intensifier
+shock	9	2	2	0	shock wave
+shocked	9	2	2	0	
+shocking	9	2	2	0	
+shocks	9	2	2	0	shock waves in PDE
+devastating	9	2	2	6	
+disaster	9	2	2	6	
+disastrous	9	2	2	6	
+abject	9	2	1	8	
+bleak	9	2	1	6	
+chaos	9	2	1	6	chaos theory
+chaotic	9	2	1	6	chaotic dynamical system
+monsters	9	2	2	6	pathological functions called monsters
+hell	9	2	1	7	used as expletive
+nothingness	9	2	1	5	

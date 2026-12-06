@@ -1,0 +1,62 @@
+food	-	food	-	Hospitality rule: householder and wife eat only what remains after guests, kin and servants have been fed (Manusmriti 3.116)	Brahmanical Hindu law, India	3	O
+food	-	food	-	One may not eat before feeding one's animals (Talmud, Berakhot 40a, derived from Deuteronomy 11:15)	Rabbinic Judaism	3	O
+food	+	food	-	Hadith: he is not a believer who eats his fill while his neighbour beside him goes hungry (al-Adab al-Mufrad)	Islam	3	O
+food	+	food	-	Shraddha: Brahmins are feasted, and crows fed, as proxies for ancestors (pitr) who depend on offerings for food	Hindu, India	3	O
+food	+	food	-	Eating is held especially exposed to the evil eye of hungry onlookers; food is pressed on anyone present	Middle East, Mediterranean, South Asia	2	S
+food	-	health	-	Mourners abstain from meat: Book of Rites (Liji) prescribes gruel, no meat or wine; Japanese meatless mourning ends with shojin-otoshi meal	Classical China; Japan (Buddhist)	3	S
+food	-	health	-	David fasts and lies on the ground while his child is sick (2 Samuel 12); Mishnah Ta'anit 3 orders public fasts against pestilence	Ancient Israel; rabbinic Judaism	3	O
+food	-	health	-	No cooking fire is lit in a house of death until the cremation; kin and neighbours bring the food	Hindu, South Asia	3	O
+food	+	health	-	Memorial meals after a death: Greek makaria (fish), Russian pominki with kutia, Toraja rambu solo buffalo feasts, Tlingit memorial potlatch	Greece; Russia; Toraja (Sulawesi); Tlingit (Alaska)	3	W
+food	+	health	-	Seudat havra'ah: the mourners' first meal after burial, which neighbours must provide; eggs and lentils are customary	Judaism	3	O
+food	+	health	-	Sin-eater: a poor man ate bread and drank beer passed over the corpse, taking on the dead person's sins (John Aubrey)	Welsh Marches, 17th century	2	O
+food	-	health	+	Wives fast sunrise to moonrise for husbands' long life (Karva Chauth); mothers fast for children's welfare (Jivitputrika)	North India; Nepal	3	O
+food	+	health	+	Feasts when an infant survives its first weeks: Chinese full-month (manyue) red eggs; Korean 100th-day (baek-il) rice cakes	China; Korea	3	S
+food	+	sexual	+	Wedding feasts marking a newly sanctioned sexual union	near-universal	3	W
+food	-	sight	-	No eating during a solar or lunar eclipse (grahan), when Rahu is said to swallow the sun or moon	Hindu, India	3	O
+food	+	smell	+	Greek sacrifice: worshippers feast on the meat while the gods receive the savour of burning fat and bones (Hesiod's Mekone story)	Ancient Greece	3	O
+smell	+	food	+	The returning dead are said to take the aroma or essence of ofrenda food, which the living eat afterwards	Dia de Muertos, Mexico	2	O
+smell	+	food	-	Hadith: the breath of a fasting person is more fragrant to God than musk	Islam (Bukhari, Muslim)	3	O
+smell	-	food	+	Bans on eating or carrying pungent durian on public transport and in hotels	Singapore; Malaysia; Thailand	3	S
+smell	+	health	-	Aromatic smoke at a death: incense at Chinese and Catholic funerals; Aboriginal Australian smoking ceremonies cleanse the dead person's home	China; Catholic Europe; Aboriginal Australia	3	W
+smell	+	health	-	Plague-time nosegays, pomanders and herb-filled plague-doctor masks carried against the air around the sick	Early modern Europe	3	O
+smell	-	health	-	Mourners forgo perfume and anointing: 2 Samuel 14:2; Jewish shiva; Islamic widow's ihdad bars perfume for four months ten days	Ancient Israel; Judaism; Islam	3	S
+sight	-	health	-	Mirrors are covered in a house of mourning	Jewish shiva; Victorian Britain; Russian and other Slavic traditions	3	S
+sight	+	health	-	Lights kindled for the sick and dead: votive candles, Jewish yahrzeit and shiva candles, Tibetan butter lamps through the 49 days	Christianity; Judaism; Tibetan Buddhism	3	W
+sight	+	health	+	London illuminated its windows in March 1789 to celebrate George III's recovery from illness	Georgian Britain	3	O
+sight	+	sight	-	Fires and lights guide returning spirits through the dark: Obon mukaebi and okuribi fires; Dia de Muertos candles	Japan; Mexico	3	S
+hearing	-	sight	-	Drums, gongs and clashing bronze raised during eclipses to rescue the darkened sun or moon	China; ancient Rome (Tacitus, Annals 1.28); widespread elsewhere	3	W
+hearing	-	health	-	Loud wailing at a death: Irish keening (caoineadh), Chinese funeral wailing (ku sang), hired mourning women (Jeremiah 9:17)	Ireland; China; ancient Israel	3	W
+hearing	+	health	-	Healing songs sung over the sick, a song type recognisable across societies: Navajo chantways, San healing dance, Apulian tarantella	Navajo; San; southern Italy; cross-cultural (Mehr et al. 2019)	3	W
+hearing	+	health	-	Jazz funeral: a brass band escorts the dead, dirges on the way out, joyful music returning	New Orleans	3	O
+hearing	+	sleep	-	Lullabies sung to tired infants, recognisable as lullabies across societies	universal (Mehr et al. 2019)	3	W
+hearing	-	food	-	Cacerolazo: banging empty pots against food shortages, from Chile's 1971 March of the Empty Pots	Chile; Argentina; Latin America and beyond	3	S
+hearing	+	food	-	Souling: the poor went door to door at All Souls singing for soul cakes	England	3	O
+hearing	+	smell	+	Tale of the cook who charges for the smell of his roast and is paid with the clink of coins (ATU 1804B)	Rabelais; Nasreddin Hodja tales; Europe to Asia	3	W
+hearing	-	sexual	+	Charivari: neighbours make 'rough music' with pans and horns at a disapproved couple's house, often on the wedding night	France; England; Germany (Katzenmusik); North America (shivaree)	3	S
+hearing	+	sexual	+	Epithalamium: wedding songs sung by youths and maidens outside the bridal chamber; bawdy Roman Fescennine verses	Ancient Greece and Rome	3	O
+elimination	+	hearing	-	Toilet sound-maskers (Otohime) spare others the sound of one's relief, replacing repeated flushing	Japan	3	O
+elimination	+	sight	-	Where toilets are lacking, women relieve themselves only before dawn or after dark, unseen	Rural South Asia	3	O
+elimination	-	sight	+	Women without toilets hold on through daylight, waiting for darkness	Rural South Asia	3	O
+sleep	-	health	-	All-night wakes beside the dead: Chinese shouling, Filipino lamay, Ghanaian wake-keeping	China; Philippines; Ghana	3	W
+sleep	-	health	-	Mourner for a parent sleeps on a straw mat with an earth clod for pillow, in a mourning hut	Classical Chinese ritual (Liji)	3	O
+sleep	-	health	-	Wachnacht: kin stay awake studying beside the infant the night before his circumcision, to guard him	Ashkenazi Judaism	3	O
+sleep	-	health	-	The bantay (watcher): a relative stays day and night in hospital, sleeping on the floor beside the patient	Philippines	3	O
+sleep	-	touch	-	The body must not be left alone before burial: Jewish shemira watchers; the Irish wake	Judaism; Ireland	3	S
+sleep	-	food	-	Ramadan drummers walk the streets before dawn to wake people for the pre-dawn meal: Turkish davulcu, Egyptian mesaharati	Turkey; Egypt; Arab world	3	S
+sleep	-	hearing	+	All-night performances kept up until dawn: Javanese wayang kulit shadow plays; North Indian jagran devotional singing	Java; North India	3	S
+sleep	+	health	-	Couvade: after his wife gives birth the father lies resting in his hammock and keeps food taboos	Lowland South America (e.g., Carib peoples)	3	S
+touch	+	sleep	+	Parents sleep either side of the child in 'kawa no ji' (the river-character shape); mother-infant co-sleeping is the norm in most societies	Japan; cross-cultural	3	W
+touch	+	sexual	-	Bundling or night courting: a courting couple share a bed clothed, without intercourse	Wales; New England; Scandinavia	3	S
+touch	-	health	-	Those who touch the dead become untouchable for a time: Numbers 19 (seven days); Maori and Samoan mourners fed by others; Hindu ashaucha	Ancient Israel; Polynesia; Hindu	3	W
+touch	+	health	-	Kin or a burial society wash and handle the dead: Jewish tahara, Islamic ghusl al-mayyit, Hindu bathing of the body	Judaism; Islam; Hinduism	3	W
+touch	-	sexual	+	Islamic qasm: a husband must divide nights equally among his wives, guarding against neglect of a co-wife	Islamic law	3	O
+sexual	-	sexual	+	Co-wife named from jealousy or harm: Hausa kishiya (kishi 'jealousy'), Arabic darra (root 'harm')	Hausa; Arabic	3	S
+sexual	+	health	-	Levirate: a dead man's brother takes his widow to raise children in his name (Deuteronomy 25, yibbum); Nuer ghost marriage	Ancient Israel; Nuer; widespread in Africa and Asia	3	W
+sexual	+	health	-	Widow 'cleansing': intercourse prescribed after a husband's death (e.g., kulowa kufa, Malawi); also reported in Zambia and Kenya	Southern and Eastern Africa	2	S
+sexual	-	health	-	Sexual abstinence in mourning: Jewish shiva bars marital relations; Islamic widow's 'idda bars remarriage for four months ten days	Judaism; Islam	3	S
+sexual	-	health	-	Husband abstains through the mother's postpartum period: Islamic nifas (up to 40 days); Latin American cuarentena	Islam; Latin America	3	S
+sexual	-	food	+	Postpartum sex taboo while a child is breastfed, believed to protect the milk: Yoruba; Dani of New Guinea, for years	Yoruba; Dani; widespread in sub-Saharan Africa	3	W
+sexual	-	food	-	Fast days also forbid intercourse: Yom Kippur; the daylight hours of Ramadan	Judaism; Islam	3	S
+sexual	-	sleep	-	Uriah refuses to lie with his wife while his comrades camp in the open field (2 Samuel 11:11)	Ancient Israel	3	O
+health	-	health	-	Self-wounding in mourning: Dani women's finger amputation; Aboriginal Australian head-gashing; forbidden in Leviticus 19:28	Dani (Papua); Aboriginal Australia; ancient Near East	3	W
+energy	+	health	-	Healers dance and drum vigorously over the sick: San healing dance, Siberian shamanic seance, Korean gut	San; Siberia; Korea	3	W
