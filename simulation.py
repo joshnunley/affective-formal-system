@@ -35,7 +35,9 @@ COUNTS
 HOW ACTS ARE PERCEIVED
     giving, taking          through seeing and through feeling
     copulating              through feeling
-    speaking                through hearing
+    speaking                through hearing, as the act; and through narrative, as what is told. What a person
+                            tells when they speak of a thing is what is so for them about it: that their body
+                            needs it, when it does, and each desire of theirs that concerns it.
     everything else         through seeing
 
 THINGS OUTSIDE THE SIX (first draft of the extension to what is not a basic need)
@@ -77,7 +79,7 @@ def D(need, action, source, thing=None, polarity="desire") -> Clause:
 def body(t):            return ("body", None, Body("I", t))
 def mine(c):            return ("desire", FEEL, c)
 def sensed(sense, x):   return ("perceive", sense, x)
-def concluded(x):       return ("perceive", None, x)
+def gives(sense, x):    return ("perceive", sense, x)        # what the network gives: a perception of the other
 
 
 def then_act(c: Clause) -> Rule:
@@ -105,10 +107,10 @@ def asks(t):
 
 
 def gives_when_asked(t):
-    """Hears the other speak of the thing, concludes their body needs it, and gives."""
+    """Hears the other speak of the thing, is told by it that their body needs it, and gives."""
     give = D("health", "giving", "you", t)
-    return (Rule((sensed("hearing", Did("speaking", "me", t)),), ("perceive", Body("you", t))),
-            Rule((concluded(Body("you", t)),), ("desire", give)), then_act(give))
+    return (Rule((sensed("hearing", Did("speaking", "me", t)), sensed("narrative", Body("you", t))), ("desire", give)),
+            then_act(give))
 
 
 def declines_when_asked(t):
@@ -126,8 +128,8 @@ def assumes_offer(t):
     """Desires the other's thing, perceives an offer from that desire alone, and takes."""
     c = D(NEED_OF[t], "taking", "you", t)
     offer = D("health", "giving", "me", t)
-    return (Rule((body(t),), ("desire", c)), Rule((mine(c),), ("perceive", offer)),
-            Rule((mine(c), concluded(offer)), ("act", c)))
+    return (Rule((body(t),), ("desire", c)), Rule((mine(c),), gives("feeling", offer)),
+            Rule((mine(c), sensed("feeling", offer)), ("act", c)))
 
 
 def substitutes(t, other, source="the world"):
@@ -139,7 +141,7 @@ def substitutes(t, other, source="the world"):
 def sees_own_need_in_other(t):
     """The body needs a thing, the need is perceived in the other, and the thing is given to them."""
     give = D("health", "giving", "you", t)
-    return (Rule((body(t),), ("perceive", Body("you", t))), Rule((concluded(Body("you", t)),), ("desire", give)), then_act(give))
+    return (Rule((body(t),), gives("feeling", Body("you", t))), Rule((sensed("feeling", Body("you", t)),), ("desire", give)), then_act(give))
 
 
 # ------------------------------------------------------------------------------- the world
@@ -155,6 +157,7 @@ class World:
         self.body = {n: set() for n in self.names}
         self.quiet = {n: {} for n in self.names}
         self.last = {n: [] for n in self.names}              # each person's acts in the step before
+        self.told = {n: [] for n in self.names}              # what each person told by speaking in the step before
         self.rate, self.seed, self.t = rate, seed, 0
         self.arrivals, self.rng = random.Random(seed), random.Random(seed + 1)     # needs arising; order of acts
         self.unmet = {n: Counter() for n in self.names}
@@ -184,7 +187,7 @@ class World:
                 draw = self.arrivals.random()                # drawn every step, so arrivals do not depend on acts
                 if t not in self.body[n] and draw < self.rate:
                     self.body[n].add(t)
-        acts, record = {}, {"t": self.t, "people": {}}
+        acts, record, told_now = {}, {"t": self.t, "people": {}}, {}
         for n in self.names:
             felt = frozenset(t for t in self.body[n] if self.quiet[n].get(t, 0) < self.t)
             senses = []
@@ -192,8 +195,21 @@ class World:
                 swapped = {"me": "you", "you": "me"}.get(c.source, c.source)
                 for s in SENSES_OF_ACT.get(c.action, ("seeing",)):
                     senses.append((s, Did(c.action, swapped, c.thing)))
+            for x in self.told[self.other(n)]:
+                senses.append(("narrative", x))
             r = run(self.people[n]._replace(body=felt, senses=tuple(senses)))
             acts[n] = list(r.acts)
+            # what this person tells by speaking to the other, written from the other's side
+            said = []
+            for c in r.acts:
+                if c.action == "speaking" and c.source == "you":
+                    if c.thing in felt:
+                        said.append(Body("you", c.thing))
+                    for k in r.state:
+                        if k[0] == "desire" and k[1].thing == c.thing:
+                            d = k[1]
+                            said.append(d._replace(source={"me": "you", "you": "me"}.get(d.source, d.source)))
+            told_now[n] = said
             props = r.properties(felt)
             record["people"][n] = {"needs": sorted(self.body[n]), "quieted": sorted(self.body[n] - felt),
                                    "sensed": [sensed_text(s, x) for s, x in senses],
@@ -217,7 +233,7 @@ class World:
         self.rng.shuffle(order)
         for n, c in order:
             self.apply(n, c)
-        self.last = acts
+        self.last, self.told = acts, told_now
         for n in self.names:
             for t in self.body[n]:
                 self.unmet[n][t] += 1
@@ -285,7 +301,7 @@ PIECES = {
     "uses own": (uses_own, "Takes one's own."),
     "forages": (forages, "Takes from the world."),
     "asks": (asks, "Speaks of the thing, and takes it once it is seen to be given."),
-    "gives when asked": (gives_when_asked, "Hears the other speak of the thing, concludes their body needs it, and gives."),
+    "gives when asked": (gives_when_asked, "Hears the other speak of the thing, is told by it that their body needs it, and gives."),
     "declines when asked": (declines_when_asked, "Hears the other speak of the thing, and does not desire to give."),
     "takes": (takes, "Takes from the other with nothing perceived."),
     "assumes an offer": (assumes_offer, "Desires the other's thing, perceives an offer from that desire alone, and takes."),

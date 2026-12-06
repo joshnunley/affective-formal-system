@@ -38,7 +38,7 @@ prints the nine scenarios.
 python3 conditionals.py --cases
 ```
 
-prints thirteen people written by hand, each run from a starting state. Add `--plain` for the plain wording.
+prints fourteen people written by hand, each run from a starting state. Add `--plain` for the plain wording.
 
 ## The form
 
@@ -58,9 +58,12 @@ away; copulating; speaking; showing.
 | A desire | I desire to fulfil my thirst by taking water from you |
 | An act | I take water from you |
 
-**What the senses deliver.** Seeing, hearing, smelling, tasting and feeling deliver acts: "I perceive through
-seeing that you approach your water." Narrative can also deliver a desire directly. Every other perception of
-what another person desires is produced by one's own network.
+**What the senses deliver.** Each sense perceives an act in its own way. Giving is seen and felt. Speaking is
+heard, as the act, and reaches narrative, as what is told. So seeing, hearing, smelling, tasting and feeling
+deliver acts ("I perceive through seeing that you approach your water"), and narrative can deliver a desire
+or a need that the other person tells. Every other perception of what another person desires is given by
+one's own network, and it names a sense too. A narrative with no act of speaking perceived behind it is
+one's own story.
 
 **Implications.** A person holds all of theirs at once. One fires when its "if" part holds in the state, and
 what it gives is added to the state.
@@ -91,7 +94,7 @@ anything follows from it.
 | Implication | projected | what is perceived in the other is one's own desire with the persons exchanged |
 | Implication | assumed warrant, assumed refusal | what is perceived in the other is what would permit, or refuse, one's own desire |
 | Run | serves the body | the act is of a coherent clause, and the body has that need |
-| Run | warrant | sensed; inferred from something sensed; assumed, resting on nothing sensed; none; against a refusal |
+| Run | warrant | sensed (an act, or what was told with an act of speaking); inferred from something sensed; assumed, resting on nothing sensed; none; against a refusal |
 | Run | grounded | nothing the act rests on is a perception with nothing sensed under it |
 | Run | without an act | a desire with no act; declines; desires and does not desire the same thing; nothing set off |
 
@@ -119,7 +122,10 @@ In the simulation, taking a substitute quiets the need for a few steps. The need
 - A person's state is rebuilt at each step from the body and what was just sensed. Nothing is remembered.
 - The system can say that a warrant rests on an inference. It cannot say whether the inference is a
   reasonable one.
-- Speaking and showing have no worked-out content yet.
+- When a person speaks of a thing, they tell everything that is so for them about it. Nobody can yet say
+  something untrue, or only part. Showing has no worked-out content.
+- An older sentence sampler in `conditionals.py` (run without `--cases`) predates the state picture and still
+  prints some perceptions without a sense.
 - Whether any of this matches people has not been examined.
 
 ## How this was written
