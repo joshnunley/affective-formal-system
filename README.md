@@ -14,7 +14,7 @@ This is version 1, tagged `v1`. Extensions go into a later version, and version 
 | File | Contents |
 |---|---|
 | [conditionals.py](conditionals.py) | The form: clauses, implications, a person's state, how a run is classified |
-| [simulation.py](simulation.py) | Two people and a world, in steps. Eleven example scenarios |
+| [simulation.py](simulation.py) | Two people and a world, in steps. Thirteen example scenarios |
 | [viewer.py](viewer.py) | A page for running the simulation with different choices and seeing each step |
 | [conversational/](conversational/) | An earlier formal system for conversations about needs, with its specification and output |
 
@@ -34,13 +34,13 @@ step you select, and a summary. The wording can be switched between plain and fo
 python3 simulation.py
 ```
 
-prints the eleven scenarios.
+prints the thirteen scenarios.
 
 ```bash
 python3 conditionals.py --cases
 ```
 
-prints seventeen people written by hand, each run from a starting state. Add `--plain` for the plain wording.
+prints twenty-two people written by hand, each run from a starting state. Add `--plain` for the plain wording.
 
 ## The form
 
@@ -50,19 +50,22 @@ the sexual need (sex), health (care), physical touch (touch).
 **Six senses:** seeing, hearing, smelling, tasting, feeling, narrative.
 
 **Six kinds of action:** approaching and avoiding; giving and taking; turning toward and staying but turning
-away; copulating; speaking; showing.
+away; copulating; speaking; showing. A further act, displaying, concerns the object of a need.
 
 **Clauses.**
 
 | Clause | Example |
 |---|---|
 | A body's need | my body needs water |
+| Having | I have water / I do not have water |
 | A desire | I desire to fulfil my thirst by taking water from you |
 | An act | I take water from you |
+| An act not done | I do not give water to you |
 
 **What the senses deliver.** Each sense perceives an act in its own way. Giving is seen and felt. Speaking is
 heard, as the act, and reaches narrative, as what is told. Showing is seen, as the act, and reaches feeling,
-as what is shown. So seeing, hearing, smelling and tasting deliver acts ("I perceive through seeing that you
+as what is shown. Showing is of a desire or a need, in the way language is, and not of the object. So seeing,
+hearing, smelling and tasting deliver acts ("I perceive through seeing that you
 approach your water"), and narrative and feeling can also deliver a desire or a need that the other person
 tells or shows. Every other perception of what another person desires is given by one's own network, and it
 names a sense too. A narrative or a feeling with no act of speaking or showing perceived behind it is one's own.
@@ -76,6 +79,26 @@ each other, and from what is so for the person:
 
 The other person then holds two perceptions that disagree, each with its act behind it, and their network goes
 by one or the other.
+
+**The need and the object.** Each has a state, which stands alone as a condition for oneself, and an act,
+through which it reaches the other person.
+
+| | State | Act |
+|---|---|---|
+| The need | my body needs water | showing or telling it |
+| The object | I have water | displaying it |
+
+That another person has a thing is never delivered by a sense as such. It is concluded from a display, or told,
+or shown:
+
+> If I perceive through seeing that you display water to me, then I perceive through narrative that you have water.
+
+**Acts not done.** An act not done can be what a sense delivers, and what an implication ends in:
+
+> I perceive through seeing that you do not give water to me.
+>
+> If I perceive through feeling that I do not desire to fulfil my health by giving water to you, then I do not
+> give water to you.
 
 **Implications.** A person holds all of theirs at once. One fires when its "if" part holds in the state, and
 what it gives is added to the state.
@@ -137,6 +160,7 @@ In the simulation, taking a substitute quiets the need for a few steps. The need
 - The system records when what is told or shown is not so for the person. Nothing on the receiving side
   detects it.
 - That what is shown reaches feeling, and not narrative, is a choice.
+- "I perceive that you do not give" can be said. "I do not perceive that you give" cannot.
 - An older sentence sampler in `conditionals.py` (run without `--cases`) predates the state picture and still
   prints some perceptions without a sense.
 - Whether any of this matches people has not been examined.

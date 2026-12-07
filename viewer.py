@@ -203,7 +203,7 @@ function chart() {
     c.onclick = () => { SEL = i; $("#sel").setAttribute("x", left + i * cell); detail(i); }; });
 }
 function brief(i) { const h = RES.history[i]; return `Step ${h.t}\n` + RES.names.map(n => { const p = h.people[n];
-  return `${n}: ${p.needs.length ? "needs " + p.needs.join(", ") : "needs nothing"}. ` + ([...p.acts.map(a => `${a.text} (${wname(a.warrant)})`), ...(p.spoke || []).map(x => x.plain)].join(" ") || (p.no_act ? "No act: " + p.no_act + "." : "No act.")); }).join("\n"); }
+  return `${n}: ${p.needs.length ? "needs " + p.needs.join(", ") : "needs nothing"}. ` + ([...p.acts.map(a => `${a.text} (${wname(a.warrant)})`), ...(p.spoke || []).map(x => x.plain), ...(p.not_done || [])].join(" ") || (p.no_act ? "No act: " + p.no_act + "." : "No act.")); }).join("\n"); }
 function detail(i) {
   const h = RES.history[i], d = $("#detail"); d.innerHTML = ""; d.append(el("h3", {textContent:"Step " + h.t}));
   for (const n of RES.names) { const p = h.people[n]; d.append(el("div", {className:"who", textContent:n}));
@@ -212,7 +212,8 @@ function detail(i) {
     sec("What the senses deliver", plain() ? p.sensed_plain : p.sensed); sec("Implications that fire", plain() ? p.fired_plain : p.fired);
     sec("Acts", p.acts.map(a => `${a.text}  ${wname(a.warrant)[0].toUpperCase() + wname(a.warrant).slice(1)}. Serves the body: ${a.serves ? "yes" : "no"}. Grounded: ${a.grounded ? "yes" : "no"}.`));
     sec("Telling and showing", (p.spoke || []).map(x => (plain() ? x.plain : x.text) + (x.so ? "  This is so." : "  This is not so.")));
-    if (!p.acts.length && !(p.spoke || []).length) sec("Acts", [p.no_act ? "No act: " + p.no_act + "." : "No act."]);
+    sec("Acts not done", p.not_done || []);
+    if (!p.acts.length && !(p.spoke || []).length && !(p.not_done || []).length) sec("Acts", [p.no_act ? "No act: " + p.no_act + "." : "No act."]);
     sec("Still unmet after this step", p.unmet_after); }
   const st = Object.entries(h.stock).map(([k, v]) => { const e = Object.entries(v); return e.length ? `${k}: ` + e.map(([t, c]) => `${t} ${c}`).join(", ") : null; }).filter(Boolean);
   if (st.length) { d.append(el("div", {className:"who", textContent:"Stocks after this step"})); d.append(el("div", {textContent:st.join(". ") + "."})); }
