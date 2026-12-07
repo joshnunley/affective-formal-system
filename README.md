@@ -160,7 +160,6 @@ In the simulation, taking a substitute quiets the need for a few steps. The need
 - The system records when what is told or shown is not so for the person. Nothing on the receiving side
   detects it.
 - That what is shown reaches feeling, and not narrative, is a choice.
-- "I perceive that you do not give" can be said. "I do not perceive that you give" cannot.
 - An older sentence sampler in `conditionals.py` (run without `--cases`) predates the state picture and still
   prints some perceptions without a sense.
 - Whether any of this matches people has not been examined.
